@@ -21,8 +21,8 @@ header{background:var(--blue);color:#fff;padding:clamp(28px,5vw,64px) 0 clamp(28
 h1{font-size:clamp(34px,5vw,52px);line-height:1.08;margin:14px 0 12px;font-weight:900;text-wrap:balance}
 h1 b{color:var(--lem);font-family:Inter}
 .lead{opacity:.92;max-width:34em;margin:0}
-.stats{display:flex;flex-wrap:wrap;gap:10px 28px;margin-top:22px}
-.stats div{font-size:14px;opacity:.9}.stats b{display:block;font:800 30px/1.1 Inter;color:var(--lem)}
+.stats{display:grid;grid-template-columns:repeat(4,auto);justify-content:start;gap:14px 40px;margin-top:26px}
+.stats div{font-size:18px;font-weight:700;opacity:.95}.stats b{display:block;font:900 clamp(44px,5vw,60px)/1.05 Inter;color:var(--lem)}
 .today{display:grid;gap:12px}
 .today h2{font-size:16px;margin:0;font-weight:700;display:flex;justify-content:space-between;align-items:center}
 .pc{background:var(--card);color:var(--ink);border-radius:18px;padding:16px 64px 16px 20px;position:relative;box-shadow:0 14px 30px rgba(8,16,80,.28)}
@@ -121,7 +121,7 @@ nav a i{font-style:normal;display:none}nav a .s{display:none}
   nav a.on{background:none;color:var(--blue)}nav a.on .s{font-weight:900}
   header{padding:22px 0 24px}
   h1{font-size:32px}
-  .stats{gap:8px 18px;margin-top:16px}.stats b{font-size:24px}
+  .stats{grid-template-columns:repeat(2,1fr);gap:14px 18px;margin-top:20px}.stats div{font-size:16px}.stats b{font-size:44px}
   .today .pc{transform:none!important}
   .pc{padding:14px 58px 14px 16px}
   .scene h3{font-size:19px}
@@ -225,7 +225,7 @@ function renderScenes(){
 }
 function renderAll(){
   const P=allPhrases();
-  $('#stats').innerHTML=[[D.scenes.length,'会议场景'],[P.length,'句句可听'],[D.dialogues.length,'段完整对话'],[D.fillers.length,'条口头禅']].map(([n,l])=>`<div><b>${n}</b>${l}</div>`).join('')+`<div><b class="num" style="font-size:20px;line-height:1.9">v${esc(D.version)}</b>更新于 ${esc(D.updated)}</div>`;
+  $('#stats').innerHTML=[[D.scenes.length,'会议场景'],[P.length,'句句可听'],[D.dialogues.length,'段完整对话'],[D.fillers.length,'条口头禅']].map(([n,l])=>`<div><b>${n}</b>${l}</div>`).join('');
   $('#sceneChips').innerHTML=`<button class="chip on" data-sc="all">全部</button>`+D.scenes.map(s=>`<button class="chip" data-sc="${esc(s.id)}">${esc(s.name)}</button>`).join('');
   $('#dialogues').innerHTML=D.dialogues.map((d,i)=>`<div class="dlg"><h3>${esc(d.title)}<button class="solid" data-dlg="${i}">▶ 播放整段</button></h3>${d.lines.map(l=>`<div class="ln${l.s==='You'?' you':''}"><div class="s">${l.s==='You'?'你':esc(l.s)}</div><div><button class="en" data-say="${esc(l.a||'')}">${hl(l.en)}</button><div class="zh">${esc(l.zh)}</div></div></div>`).join('')}<div class="keys">${d.lines.flatMap(l=>keysOf(l.en)).map(k=>`<span>${esc(k)}</span>`).join('')}</div></div>`).join('');
   $('#fillers').innerHTML=D.fillers.map(f=>card({en:f.en,zh:f.zh+' · '+f.note},'口头禅')).join('');
