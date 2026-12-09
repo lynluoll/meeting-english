@@ -145,7 +145,7 @@ nav a i{font-style:normal;display:none}nav a .s{display:none}
   <div class="today" id="today"><h2>今日一练 · 跟读 3 句 <button class="ghost" id="shuffle">换一组</button></h2></div>
 </div></header>
 <nav><div class="wrap" id="tabs">
-  <a href="#scenes"><i aria-hidden="true">📚</i><span class="l">场景表达</span><span class="s">场景</span></a><a href="#quiz"><i aria-hidden="true">✍️</i><span class="l">中译英练习</span><span class="s">练习</span></a><a href="#audio"><i aria-hidden="true">🎧</i><span class="l">跟读音频</span><span class="s">跟读</span></a><a href="#videos"><i aria-hidden="true">🎬</i><span class="l">视频课</span><span class="s">视频</span></a><a href="#dialogues"><i aria-hidden="true">💬</i><span class="l">完整对话</span><span class="s">对话</span></a><a href="#fillers"><i aria-hidden="true">🗣️</i><span class="l">口头禅</span><span class="s">口头禅</span></a>
+  <a href="#scenes"><i aria-hidden="true">📚</i><span class="l">场景表达</span><span class="s">场景</span></a><a href="#quiz"><i aria-hidden="true">✍️</i><span class="l">中译英练习</span><span class="s">练习</span></a><a href="#dialogues"><i aria-hidden="true">💬</i><span class="l">完整对话</span><span class="s">对话</span></a><a href="#fillers"><i aria-hidden="true">🗣️</i><span class="l">口头禅</span><span class="s">口头禅</span></a>
 </div></nav>
 <main class="wrap">
   <section id="v-scenes">
@@ -174,12 +174,6 @@ nav a i{font-style:normal;display:none}nav a .s{display:none}
     </div>
     <p class="note">判分只看你有没有用上<mark>高亮的关键短语</mark>，其余部分说法不同也没关系。标“会了”的句子会少出现，“还不熟”的会很快再出。</p>
   </section>
-  <section id="v-audio" hidden>
-    <p class="note" style="margin-top:0">通勤时戴上耳机就能练。<b>场景跟读</b>：每句话播完后留出一段空白，你跟着说一遍。<b>对话整段</b>：完整对话，先听懂再跟读。播放器右侧菜单可以调速。</p>
-    <h3>场景跟读</h3><div class="tracks" id="drills"></div>
-    <h3>对话整段</h3><div class="tracks" id="dlgTracks"></div>
-  </section>
-  <section id="v-videos" hidden><p class="note" style="margin-top:0">每个场景一支 15 秒插画情景动画（先看场景、再听核心 3 句），右侧是精选 YouTube 教学视频，点击在 YouTube 打开。</p><div id="videos"></div><h3>综合对话练习</h3><div class="yts row" id="ytExtra"></div></section>
   <section id="v-dialogues" hidden><div id="dialogues"></div></section>
   <section id="v-fillers" hidden><p class="note" style="margin-top:0">开会时最常听到、最能“接住话”的短句。点卡片右上角可听发音。</p><div class="grid" id="fillers"></div></section>
 </main>
@@ -231,14 +225,8 @@ function renderScenes(){
 }
 function renderAll(){
   const P=allPhrases();
-  $('#stats').innerHTML=[[D.scenes.length,'会议场景'],[P.length,'句句可听'],[D.dialogues.length,'段完整对话'],[D.fillers.length,'条口头禅'],[Math.round((D.scenes.reduce((a,s)=>a+(s.drillLen||0),0)+D.dialogues.reduce((a,g)=>a+(g.fullLen||0),0))/60),'分钟跟读音频']].map(([n,l])=>`<div><b>${n}</b>${l}</div>`).join('')+`<div><b class="num" style="font-size:20px;line-height:1.9">v${esc(D.version)}</b>更新于 ${esc(D.updated)}</div>`;
+  $('#stats').innerHTML=[[D.scenes.length,'会议场景'],[P.length,'句句可听'],[D.dialogues.length,'段完整对话'],[D.fillers.length,'条口头禅']].map(([n,l])=>`<div><b>${n}</b>${l}</div>`).join('')+`<div><b class="num" style="font-size:20px;line-height:1.9">v${esc(D.version)}</b>更新于 ${esc(D.updated)}</div>`;
   $('#sceneChips').innerHTML=`<button class="chip on" data-sc="all">全部</button>`+D.scenes.map(s=>`<button class="chip" data-sc="${esc(s.id)}">${esc(s.name)}</button>`).join('');
-  const mmss=n=>`${Math.floor(n/60)}:${String(n%60).padStart(2,'0')}`;
-  const track=(t,sub,src,len)=>`<div class="trk"><div><b>${esc(t)}</b><small>${esc(sub)} · ${mmss(+len||0)}</small></div><audio controls preload="none" src="${esc(src)}"></audio></div>`;
-  $('#drills').innerHTML=D.scenes.filter(s=>s.drill).map(s=>track(s.name,`${s.en} · ${s.phrases.length} 句`,s.drill,s.drillLen)).join('');
-  $('#dlgTracks').innerHTML=D.dialogues.filter(g=>g.full).map(g=>track(g.title,`${g.lines.length} 句对话`,g.full,g.fullLen)).join('');
-  $('#videos').innerHTML=D.scenes.filter(s=>s.video).map(s=>`<div class="vc">${vid(s)}<div class="yts">${(s.yt||[]).map(ytCard).join('')}</div></div>`).join('');
-  $('#ytExtra').innerHTML=(D.ytExtra||[]).map(ytCard).join('');
   $('#dialogues').innerHTML=D.dialogues.map((d,i)=>`<div class="dlg"><h3>${esc(d.title)}<button class="solid" data-dlg="${i}">▶ 播放整段</button></h3>${d.lines.map(l=>`<div class="ln${l.s==='You'?' you':''}"><div class="s">${l.s==='You'?'你':esc(l.s)}</div><div><button class="en" data-say="${esc(l.a||'')}">${hl(l.en)}</button><div class="zh">${esc(l.zh)}</div></div></div>`).join('')}<div class="keys">${d.lines.flatMap(l=>keysOf(l.en)).map(k=>`<span>${esc(k)}</span>`).join('')}</div></div>`).join('');
   $('#fillers').innerHTML=D.fillers.map(f=>card({en:f.en,zh:f.zh+' · '+f.note},'口头禅')).join('');
   const nm=Object.fromEntries(D.scenes.map(s=>[s.id,s.name]));
@@ -246,7 +234,7 @@ function renderAll(){
   today(false);renderScenes();initQuiz();
 }
 function route(){
-  const v=(location.hash||'#scenes').slice(1);const ok=['scenes','quiz','audio','videos','dialogues','fillers'].includes(v)?v:'scenes';
+  const v=(location.hash||'#scenes').slice(1);const ok=['scenes','quiz','dialogues','fillers'].includes(v)?v:'scenes';
   document.querySelectorAll('main section').forEach(s=>s.hidden=s.id!=='v-'+ok);
   document.querySelectorAll('#tabs a').forEach(a=>a.classList.toggle('on',a.getAttribute('href')==='#'+ok));
 }
