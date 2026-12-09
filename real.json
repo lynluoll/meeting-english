@@ -1,0 +1,1883 @@
+[
+ {
+  "scene": "open",
+  "k": "get right into it",
+  "zh": "直接进入正题",
+  "note": "例会、站会最常用的开场句，省掉寒暄。",
+  "alt": [
+   "Let's dive right in.",
+   "Let's get started."
+  ],
+  "en": "We're going to [[get right into it]] — [[passing it off to you]], Dasha.",
+  "enZh": "我们直接进入正题，先交给你，Dasha。",
+  "long": false,
+  "src": "Editor Extensions 周会",
+  "a": "audio/r-3eecc0fd1d.mp3"
+ },
+ {
+  "scene": "open",
+  "k": "passing it off to you",
+  "zh": "交给你了",
+  "note": "把发言权交给下一个人。比 \"please start\" 自然得多。",
+  "alt": [
+   "Over to you.",
+   "Take it away."
+  ],
+  "en": "We're going to [[get right into it]] — [[passing it off to you]], Dasha.",
+  "enZh": "我们直接进入正题，先交给你，Dasha。",
+  "long": false,
+  "src": "Editor Extensions 周会",
+  "a": "audio/r-3eecc0fd1d.mp3"
+ },
+ {
+  "scene": "suggest",
+  "k": "One of the things we want to do is…",
+  "zh": "我们想做的一件事是……",
+  "note": "引出一个提议，比 \"I suggest\" 更柔和。",
+  "alt": [
+   "Something we'd like to try is…"
+  ],
+  "en": "So coming up, [[one of the things that we want to do is]] provide more transparency with our users as to what are the bugs that we're fixing, what are the smaller features that we're shipping,",
+  "enZh": "接下来，我们想做的一件事是让用户更清楚：我们在修哪些 bug、在上线哪些小功能，",
+  "long": true,
+  "src": "Editor Extensions 周会",
+  "a": "audio/r-db051ddec7.mp3"
+ },
+ {
+  "scene": "suggest",
+  "k": "The idea is…",
+  "zh": "我的想法是……",
+  "note": "直接给出方案的核心，后面跟一句话说清楚。",
+  "alt": [
+   "What I have in mind is…"
+  ],
+  "en": "And so [[the idea is]] let's put the changelog in our Duo menu.",
+  "enZh": "所以我的想法是：把更新日志放进 Duo 菜单里。",
+  "long": false,
+  "src": "Editor Extensions 周会",
+  "a": "audio/r-e2e8b4fa7e.mp3"
+ },
+ {
+  "scene": "suggest",
+  "k": "open up for discussion",
+  "zh": "拿出来讨论",
+  "note": "提了想法但不拍板，邀请大家给意见。",
+  "alt": [
+   "I'd love to hear what you all think.",
+   "Curious if anyone feels the same."
+  ],
+  "en": "Just going to want to [[open up for discussion]] if anybody else feels similarly, or [[how can we accommodate that]]?",
+  "enZh": "想拿出来讨论一下：有没有人也这么觉得？或者我们怎么才能做到？",
+  "long": false,
+  "src": "Editor Extensions 周会",
+  "a": "audio/r-4b03c40ae6.mp3"
+ },
+ {
+  "scene": "suggest",
+  "k": "How can we accommodate that?",
+  "zh": "我们怎么才能做到？",
+  "note": "把问题抛给懂技术的人，自然过渡到讨论。",
+  "alt": [
+   "What would it take to make that work?"
+  ],
+  "en": "Just going to want to [[open up for discussion]] if anybody else feels similarly, or [[how can we accommodate that]]?",
+  "enZh": "想拿出来讨论一下：有没有人也这么觉得？或者我们怎么才能做到？",
+  "long": false,
+  "src": "Editor Extensions 周会",
+  "a": "audio/r-4b03c40ae6.mp3"
+ },
+ {
+  "scene": "decide",
+  "k": "do me a solid",
+  "zh": "帮我个忙",
+  "note": "很口语，熟人同事之间用；对上级或客户换成 do me a favor。",
+  "alt": [
+   "Could you do me a favor?"
+  ],
+  "en": "Tristan, can you [[do me a solid]] when you have some time early next week?",
+  "enZh": "Tristan，下周初你有空的时候能帮我个忙吗？",
+  "long": false,
+  "src": "Editor Extensions 周会",
+  "a": "audio/r-66d5a3ffe7.mp3"
+ },
+ {
+  "scene": "decide",
+  "k": "flesh out",
+  "zh": "把粗略的想法补充完整",
+  "note": "flesh out an idea / a plan / an issue 都可以。",
+  "alt": [
+   "write up the details",
+   "fill in the details"
+  ],
+  "en": "Can you [[flesh out an issue]] for this, highlighting some of the bits that would need to be taken care of?",
+  "enZh": "把这件事整理成一个 issue，列出需要处理的几个点？",
+  "long": false,
+  "src": "Editor Extensions 周会",
+  "a": "audio/r-6f7c50d923.mp3"
+ },
+ {
+  "scene": "decide",
+  "k": "if bandwidth does not permit",
+  "zh": "如果人手 / 精力不够",
+  "note": "bandwidth 在职场 = 时间和精力。",
+  "alt": [
+   "I don't have the bandwidth this week."
+  ],
+  "en": "but let's give them something to work with [[if bandwidth does not permit us]] to do it.",
+  "enZh": "如果我们自己没精力做，至少给他们一个能接着做的东西。",
+  "long": false,
+  "src": "Editor Extensions 周会",
+  "a": "audio/r-26f311c43c.mp3"
+ },
+ {
+  "scene": "decide",
+  "k": "Does that make sense? / How does that sound?",
+  "zh": "这样可以吗？你觉得呢？",
+  "note": "分配完任务立刻确认，不让决定悬空。",
+  "alt": [
+   "Are we aligned?",
+   "Work for you?"
+  ],
+  "en": "[[Does that make sense?]]",
+  "enZh": "这样可以吗？",
+  "long": false,
+  "src": "Editor Extensions 周会",
+  "a": "audio/r-5cf522bbac.mp3"
+ },
+ {
+  "scene": "decide",
+  "k": "Would you mind if I…",
+  "zh": "我来……可以吗？",
+  "note": "主动接活，同时把对方拉进来把关。",
+  "alt": [
+   "Mind if I take the first pass?"
+  ],
+  "en": "And since I'm the one who introduced it, Tristan, [[would you mind if I]] create the issue tomorrow and [[tag you in it]],",
+  "enZh": "既然是我提的，Tristan，我明天来建这个 issue 然后 @ 你，可以吗？",
+  "long": false,
+  "src": "Editor Extensions 周会",
+  "a": "audio/r-e0cf8ca47b.mp3"
+ },
+ {
+  "scene": "jump",
+  "k": "Just adding that…",
+  "zh": "补充一下……",
+  "note": "插话最温和的开头，表示“我不是反驳，是补充”。",
+  "alt": [
+   "Just to build on that…",
+   "One thing to add…"
+  ],
+  "en": "Yeah, [[just adding that]] we do already use conventional commits in both the language server and VS Code,",
+  "enZh": "补充一下，我们在 language server 和 VS Code 里都已经用了 conventional commits，",
+  "long": false,
+  "src": "Editor Extensions 周会",
+  "a": "audio/r-723ac51e55.mp3"
+ },
+ {
+  "scene": "jump",
+  "k": "low effort on our side",
+  "zh": "对我们来说成本很低",
+  "note": "推方案时强调“不费事”，更容易被接受。",
+  "alt": [
+   "It's a quick win."
+  ],
+  "en": "That [[could probably be low effort on our side]] in terms of changing what we do day to day.",
+  "enZh": "这对我们日常工作的改动应该不大。",
+  "long": false,
+  "src": "Editor Extensions 周会",
+  "a": "audio/r-5f6ef2ad3a.mp3"
+ },
+ {
+  "scene": "jump",
+  "k": "Gotcha.",
+  "zh": "明白了",
+  "note": "= got you，口语版的 I understand。",
+  "alt": [
+   "Got it.",
+   "Makes sense."
+  ],
+  "en": "[[Gotcha.]] Yeah, that makes sense.",
+  "enZh": "明白，有道理。",
+  "long": false,
+  "src": "Editor Extensions 周会",
+  "a": "audio/r-62f594c3a0.mp3"
+ },
+ {
+  "scene": "jump",
+  "k": "box us into",
+  "zh": "把我们限制住",
+  "note": "box sb in / into sth：限定死、没有回旋余地。",
+  "alt": [
+   "I don't want to lock us into…"
+  ],
+  "en": "Yeah, [[I don't want to box us into]] doing something different technically if there's a different solution.",
+  "enZh": "如果有别的解法，我不想把大家限制在某个技术方案里。",
+  "long": false,
+  "src": "Editor Extensions 周会",
+  "a": "audio/r-4bf81dcd4b.mp3"
+ },
+ {
+  "scene": "jump",
+  "k": "keep me honest",
+  "zh": "请随时纠正我",
+  "note": "主动邀请别人挑错，显得开放、不固执。",
+  "alt": [
+   "Push back if this doesn't make sense."
+  ],
+  "en": "So [[keep me honest]] — be like, this is too much and we shouldn't do it this way.",
+  "enZh": "所以请随时纠正我，比如直接说“这太多了，不该这么做”。",
+  "long": false,
+  "src": "Editor Extensions 周会",
+  "a": "audio/r-b59c489376.mp3"
+ },
+ {
+  "scene": "jump",
+  "k": "over to you",
+  "zh": "交给你了",
+  "note": "交棒最短的说法。",
+  "alt": [
+   "Your turn.",
+   "Take it away."
+  ],
+  "en": "All right, Maverick, [[over to you]].",
+  "enZh": "好，Maverick，交给你。",
+  "long": false,
+  "src": "Editor Extensions 周会",
+  "a": "audio/r-b2942f6e58.mp3"
+ },
+ {
+  "scene": "deadline",
+  "k": "capacity planning",
+  "zh": "人力规划",
+  "note": "capacity = 团队能投入的人力和时间。",
+  "alt": [
+   "resource planning"
+  ],
+  "en": "So check those out, but this is the issue for 17.10 PTO for [[capacity planning]].",
+  "enZh": "大家去看一下。另外，这是 17.10 版本的休假登记 issue，用来做人力规划。",
+  "long": false,
+  "src": "Editor Extensions 周会",
+  "a": "audio/r-0f1790eb31.mp3"
+ },
+ {
+  "scene": "deadline",
+  "k": "kick off",
+  "zh": "启动",
+  "note": "kick off a project / planning / a meeting。",
+  "alt": [
+   "get started on"
+  ],
+  "en": "We're [[kicking off]] milestone planning a little bit earlier.",
+  "enZh": "这次版本规划会提前启动。",
+  "long": false,
+  "src": "Editor Extensions 周会",
+  "a": "audio/r-12c7d662a3.mp3"
+ },
+ {
+  "scene": "deadline",
+  "k": "by Monday, March 3rd",
+  "zh": "在 3 月 3 日周一之前",
+  "note": "截止时间用 by + 日期，最好带上星期几，避免歧义。",
+  "alt": [
+   "no later than…",
+   "EOD Friday"
+  ],
+  "en": "So in support of that, please submit your PTO from March 15th to April 15th [[by Monday, March 3rd]],",
+  "enZh": "所以请大家在 3 月 3 日周一之前，提交 3 月 15 日到 4 月 15 日的休假计划，",
+  "long": false,
+  "src": "Editor Extensions 周会",
+  "a": "audio/r-eb0a6b89a7.mp3"
+ },
+ {
+  "scene": "deadline",
+  "k": "what our capacity is",
+  "zh": "我们有多少人力",
+  "note": "",
+  "alt": [
+   "how much bandwidth we have"
+  ],
+  "en": "so I can have an understanding of [[what our capacity is]] so that we can begin our planning process a little bit earlier.",
+  "enZh": "这样我能知道我们有多少人力，好提前开始规划。",
+  "long": false,
+  "src": "Editor Extensions 周会",
+  "a": "audio/r-25ddb8327f.mp3"
+ },
+ {
+  "scene": "update",
+  "k": "Two final things",
+  "zh": "最后两件事",
+  "note": "先说数量，听的人知道还剩多少。",
+  "alt": [
+   "A couple more things…",
+   "Last but not least…"
+  ],
+  "en": "[[Two final things]]: technical roadmap status.",
+  "enZh": "最后两件事。第一，技术路线图的进展。",
+  "long": false,
+  "src": "Editor Extensions 周会",
+  "a": "audio/r-594fd82f89.mp3"
+ },
+ {
+  "scene": "update",
+  "k": "More to come soon on that.",
+  "zh": "后续很快同步",
+  "note": "事情还没定时用，避免被追问细节。",
+  "alt": [
+   "Stay tuned.",
+   "I'll share more once it's final."
+  ],
+  "en": "[[More to come soon on that.]]",
+  "enZh": "后续很快会同步。",
+  "long": false,
+  "src": "Editor Extensions 周会",
+  "a": "audio/r-558def7fbb.mp3"
+ },
+ {
+  "scene": "update",
+  "k": "please don't hesitate to…",
+  "zh": "请随时……",
+  "note": "礼貌邀请别人行动。",
+  "alt": [
+   "Feel free to…"
+  ],
+  "en": "If you have any amazing full-stack engineers who you know are searching for a new opportunity, [[please don't hesitate to]] share this link with your network and refer them.",
+  "enZh": "如果你认识优秀的全栈工程师在看机会，欢迎把这个链接转给他们、帮忙内推。",
+  "long": true,
+  "src": "Editor Extensions 周会",
+  "a": "audio/r-a750743e0c.mp3"
+ },
+ {
+  "scene": "update",
+  "k": "And that's it.",
+  "zh": "我就这些",
+  "note": "结束自己的发言，比 \"I'm done\" 自然。",
+  "alt": [
+   "That's all from me."
+  ],
+  "en": "Um, [[and that's it]]. I'm going to [[pass the baton to]] Angelo.",
+  "enZh": "嗯，我就这些。接力棒交给 Angelo。",
+  "long": false,
+  "src": "Editor Extensions 周会",
+  "a": "audio/r-5d5f3dd099.mp3"
+ },
+ {
+  "scene": "update",
+  "k": "pass the baton to",
+  "zh": "把接力棒交给",
+  "note": "比 over to you 稍正式。",
+  "alt": [
+   "Next up is…"
+  ],
+  "en": "Um, [[and that's it]]. I'm going to [[pass the baton to]] Angelo.",
+  "enZh": "嗯，我就这些。接力棒交给 Angelo。",
+  "long": false,
+  "src": "Editor Extensions 周会",
+  "a": "audio/r-5d5f3dd099.mp3"
+ },
+ {
+  "scene": "park",
+  "k": "We'll talk about that once…",
+  "zh": "等……之后再聊",
+  "note": "暂时搁置并说明什么时候再谈。",
+  "alt": [
+   "Let's take that offline.",
+   "Let's park that for now."
+  ],
+  "en": "So let's — [[we'll talk about that once the recording is concluded]]. [[We'll come back to you]], Angelo.",
+  "enZh": "好，那等录制结束我们再聊。Angelo，我们稍后回到你这。",
+  "long": false,
+  "src": "Editor Extensions 周会",
+  "a": "audio/r-7d15b05f6e.mp3"
+ },
+ {
+  "scene": "park",
+  "k": "We'll come back to you.",
+  "zh": "稍后回到你这",
+  "note": "跳过某人时说一句，对方不会觉得被忽略。",
+  "alt": [
+   "Let's circle back to you."
+  ],
+  "en": "So let's — [[we'll talk about that once the recording is concluded]]. [[We'll come back to you]], Angelo.",
+  "enZh": "好，那等录制结束我们再聊。Angelo，我们稍后回到你这。",
+  "long": false,
+  "src": "Editor Extensions 周会",
+  "a": "audio/r-7d15b05f6e.mp3"
+ },
+ {
+  "scene": "park",
+  "k": "You're up next.",
+  "zh": "下一个是你",
+  "note": "轮流发言时点名。",
+  "alt": [
+   "Next up, Dasha."
+  ],
+  "en": "Uh, Dasha, [[you're up next]].",
+  "enZh": "Dasha，下一个是你。",
+  "long": false,
+  "src": "Editor Extensions 周会",
+  "a": "audio/r-5756f68634.mp3"
+ },
+ {
+  "scene": "suggest",
+  "k": "This was on me.",
+  "zh": "这是我的问题 / 我的锅",
+  "note": "主动认领责任，很职场。",
+  "alt": [
+   "That's on me.",
+   "My bad."
+  ],
+  "en": "Um, I've been having chats with some of you, and one thing that has come up is — uh, [[this was on me]].",
+  "enZh": "我跟你们几位聊过，有件事冒出来了——嗯，这个是我的锅。",
+  "long": false,
+  "src": "Editor Extensions 周会",
+  "a": "audio/r-b2a108bbaf.mp3"
+ },
+ {
+  "scene": "suggest",
+  "k": "If any of you are interested in…",
+  "zh": "如果你们谁有兴趣……",
+  "note": "向一群人发出邀请，不点名不施压。",
+  "alt": [
+   "If anyone's keen on…"
+  ],
+  "en": "and that kind of sparked more of: [[if any of you are interested in]] evangelizing more of the work that you are doing, [[let's propose]] a blog post.",
+  "enZh": "这让我想到：如果你们谁有兴趣多宣传一下自己做的工作，我们就提一篇博客。",
+  "long": true,
+  "src": "Editor Extensions 周会",
+  "a": "audio/r-d2a7f9f12e.mp3"
+ },
+ {
+  "scene": "suggest",
+  "k": "No pressure.",
+  "zh": "不强求",
+  "note": "邀请别人做额外的事时补一句，对方更容易接受。",
+  "alt": [
+   "Totally optional.",
+   "Only if you're interested."
+  ],
+  "en": "So just think about it, [[no pressure]].",
+  "enZh": "大家考虑一下就好，不强求。",
+  "long": false,
+  "src": "Editor Extensions 周会",
+  "a": "audio/r-8ce1f777dc.mp3"
+ },
+ {
+  "scene": "suggest",
+  "k": "strikes your fancy",
+  "zh": "让你感兴趣",
+  "note": "口语，= catches your interest。",
+  "alt": [
+   "catches your eye"
+  ],
+  "en": "And if there's anything that [[strikes your fancy]], think about contributing.",
+  "enZh": "如果有你感兴趣的题目，可以考虑写一写。",
+  "long": false,
+  "src": "Editor Extensions 周会",
+  "a": "audio/r-837c8f50c2.mp3"
+ },
+ {
+  "scene": "close",
+  "k": "just a heads up",
+  "zh": "提前跟大家说一声",
+  "note": "请假、时差、变动都能用。",
+  "alt": [
+   "Just a quick FYI.",
+   "Wanted to flag that…"
+  ],
+  "en": "So I might not join some meetings depending on the time, but [[just a heads up]].",
+  "enZh": "所以看时间，有些会我可能参加不了，先跟大家说一声。",
+  "long": false,
+  "src": "Editor Extensions 周会",
+  "a": "audio/r-d25466296c.mp3"
+ },
+ {
+  "scene": "close",
+  "k": "I'll share in the channel.",
+  "zh": "我会发到群里",
+  "note": "channel = Slack / 飞书群。",
+  "alt": [
+   "I'll drop it in Slack."
+  ],
+  "en": "If there's anything funky or any cool restaurants, [[I'll share in the channel]].",
+  "enZh": "如果看到好玩的东西或者好吃的餐厅，我会发到群里。",
+  "long": false,
+  "src": "Editor Extensions 周会",
+  "a": "audio/r-8e6d1f7cc1.mp3"
+ },
+ {
+  "scene": "close",
+  "k": "Anything else before…?",
+  "zh": "……之前还有别的事吗？",
+  "note": "收尾时最后问一次，线下会换成 before we wrap up。",
+  "alt": [
+   "Anything else before we wrap up?"
+  ],
+  "en": "All right. [[Anything else before I stop recording?]]",
+  "enZh": "好，停止录制之前还有别的事吗？",
+  "long": false,
+  "src": "Editor Extensions 周会",
+  "a": "audio/r-5e4acefe44.mp3"
+ },
+ {
+  "scene": "open",
+  "k": "mid-sprint review",
+  "zh": "冲刺中期复盘",
+  "note": "sprint review / retro / sync 是最常见的几种会议名。",
+  "alt": [
+   "retro",
+   "check-in"
+  ],
+  "en": "This is our [[mid-sprint review]].",
+  "enZh": "这是我们的冲刺中期复盘。",
+  "long": false,
+  "src": "Team Tracking 冲刺中期复盘",
+  "a": "audio/r-f13fc8fb51.mp3"
+ },
+ {
+  "scene": "open",
+  "k": "Did you want to say anything before…?",
+  "zh": "在……之前你有什么想说的吗？",
+  "note": "开场时先把话筒递给对方一次，显得尊重。",
+  "alt": [
+   "Anything you'd like to add before we start?"
+  ],
+  "en": "[[Did you want to say anything before]] we share the agenda?",
+  "enZh": "在过议程之前，你有什么想先说的吗？",
+  "long": false,
+  "src": "Team Tracking 冲刺中期复盘",
+  "a": "audio/r-c30fea77f6.mp3"
+ },
+ {
+  "scene": "open",
+  "k": "I'll share my screen.",
+  "zh": "我来共享屏幕",
+  "note": "线上会议必备。",
+  "alt": [
+   "Let me share my screen."
+  ],
+  "en": "Perfect. [[I will share my screen]], and we can [[go through the agenda items]].",
+  "enZh": "好。我来共享屏幕，我们过一下议程。",
+  "long": false,
+  "src": "Team Tracking 冲刺中期复盘",
+  "a": "audio/r-6d8d0cb940.mp3"
+ },
+ {
+  "scene": "open",
+  "k": "go through the agenda items",
+  "zh": "过一下议程",
+  "note": "",
+  "alt": [
+   "walk through the agenda"
+  ],
+  "en": "Perfect. [[I will share my screen]], and we can [[go through the agenda items]].",
+  "enZh": "好。我来共享屏幕，我们过一下议程。",
+  "long": false,
+  "src": "Team Tracking 冲刺中期复盘",
+  "a": "audio/r-6d8d0cb940.mp3"
+ },
+ {
+  "scene": "decide",
+  "k": "Not terribly… / I do find it a little…",
+  "zh": "不算太……/ 确实有点……",
+  "note": "把抱怨说得很轻，先否定程度再说问题。",
+  "alt": [
+   "It's not a big deal, but…"
+  ],
+  "en": "[[Not terribly annoying.]] [[I do find it a little bothersome]] to always have to select the target branch,",
+  "enZh": "不算特别烦。只是每次都要选目标分支，确实有点麻烦，",
+  "long": false,
+  "src": "Team Tracking 冲刺中期复盘",
+  "a": "audio/r-05f9a95fa3.mp3"
+ },
+ {
+  "scene": "decide",
+  "k": "I would suggest we just…",
+  "zh": "我建议我们直接……",
+  "note": "“just” 让建议听起来简单、好执行。",
+  "alt": [
+   "How about we just…?"
+  ],
+  "en": "[[I would suggest we just]] make the V2 branch the default branch.",
+  "enZh": "我建议直接把 V2 分支设成默认分支。",
+  "long": false,
+  "src": "Team Tracking 冲刺中期复盘",
+  "a": "audio/r-f39e45ef9f.mp3"
+ },
+ {
+  "scene": "decide",
+  "k": "Seconded.",
+  "zh": "附议",
+  "note": "同意别人的提议，正式又简短。",
+  "alt": [
+   "I'm with you on that.",
+   "+1"
+  ],
+  "en": "[[Seconded.]] [[Hearing no objections]], we'll just [[make that an action item]].",
+  "enZh": "附议。没人反对的话，就把它列为待办。",
+  "long": false,
+  "src": "Team Tracking 冲刺中期复盘",
+  "a": "audio/r-4d146c0045.mp3"
+ },
+ {
+  "scene": "decide",
+  "k": "Hearing no objections",
+  "zh": "没人反对的话",
+  "note": "主持人宣布决定前的标准句。",
+  "alt": [
+   "If there are no objections…"
+  ],
+  "en": "[[Seconded.]] [[Hearing no objections]], we'll just [[make that an action item]].",
+  "enZh": "附议。没人反对的话，就把它列为待办。",
+  "long": false,
+  "src": "Team Tracking 冲刺中期复盘",
+  "a": "audio/r-4d146c0045.mp3"
+ },
+ {
+  "scene": "decide",
+  "k": "make that an action item",
+  "zh": "把它列为待办",
+  "note": "决定落地的关键一句，后面紧跟 who。",
+  "alt": [
+   "Let's add that to the action items."
+  ],
+  "en": "[[Seconded.]] [[Hearing no objections]], we'll just [[make that an action item]].",
+  "enZh": "附议。没人反对的话，就把它列为待办。",
+  "long": false,
+  "src": "Team Tracking 冲刺中期复盘",
+  "a": "audio/r-4d146c0045.mp3"
+ },
+ {
+  "scene": "decide",
+  "k": "Will you do that?",
+  "zh": "你来做吗？",
+  "note": "当场确认 owner。",
+  "alt": [
+   "Can you own that?"
+  ],
+  "en": "[[Will you do that?]]",
+  "enZh": "你来做吗？",
+  "long": false,
+  "src": "Team Tracking 冲刺中期复盘",
+  "a": "audio/r-95f6030d84.mp3"
+ },
+ {
+  "scene": "update",
+  "k": "How did things go?",
+  "zh": "进展怎么样？",
+  "note": "复盘最常用的开头问句。",
+  "alt": [
+   "How are we tracking?"
+  ],
+  "en": "Then I guess we're already at the final point. [[How did things go?]]",
+  "enZh": "那我们已经到最后一项了。进展怎么样？",
+  "long": false,
+  "src": "Team Tracking 冲刺中期复盘",
+  "a": "audio/r-516eac2363.mp3"
+ },
+ {
+  "scene": "update",
+  "k": "We made a lot of progress.",
+  "zh": "我们推进了很多",
+  "note": "先给总体评价，再讲细节。",
+  "alt": [
+   "We've moved things along nicely."
+  ],
+  "en": "I think things went extremely well. [[We made a lot of progress.]]",
+  "enZh": "我觉得非常顺利，推进了很多。",
+  "long": false,
+  "src": "Team Tracking 冲刺中期复盘",
+  "a": "audio/r-1b4bfbff4c.mp3"
+ },
+ {
+  "scene": "update",
+  "k": "Not quite, but almost.",
+  "zh": "还没有，但差不多了",
+  "note": "没完成时的得体回答。",
+  "alt": [
+   "We're close.",
+   "We're nearly there."
+  ],
+  "en": "I think we have — have we finished everything we had originally planned for this milestone? [[Not quite, I think, but almost.]]",
+  "enZh": "我们是不是完成了这个里程碑原定的所有事？我觉得还没有，但差不多了。",
+  "long": false,
+  "src": "Team Tracking 冲刺中期复盘",
+  "a": "audio/r-0072c451d7.mp3"
+ },
+ {
+  "scene": "update",
+  "k": "given what we knew",
+  "zh": "基于当时掌握的信息",
+  "note": "解释计划偏差，不推卸也不自责。",
+  "alt": [
+   "with the information we had at the time"
+  ],
+  "en": "I think it's fair. [[We did plan what we could, given what we knew.]]",
+  "enZh": "我觉得这很合理。我们是基于当时掌握的信息尽力做了计划。",
+  "long": false,
+  "src": "Team Tracking 冲刺中期复盘",
+  "a": "audio/r-39fe6d3f08.mp3"
+ },
+ {
+  "scene": "update",
+  "k": "We adapted quickly.",
+  "zh": "我们很快做了调整",
+  "note": "把“计划变了”说成正面的事。",
+  "alt": [
+   "We pivoted when we needed to."
+  ],
+  "en": "[[We adapted quickly]] once we learned new things as we started working on it. I think it's fine.",
+  "enZh": "开始做之后发现新情况，我们也很快调整了。我觉得没问题。",
+  "long": false,
+  "src": "Team Tracking 冲刺中期复盘",
+  "a": "audio/r-6ad9d3ccf5.mp3"
+ },
+ {
+  "scene": "risk",
+  "k": "The biggest thing we learned…",
+  "zh": "最大的发现是……",
+  "note": "复盘时引出关键结论。",
+  "alt": [
+   "Our main takeaway is…"
+  ],
+  "en": "All right, yeah, I think [[the biggest thing we learned]] once we started working on this is that I lied last time when I said, yeah, we're already getting all the issues.",
+  "enZh": "我觉得开始做之后最大的发现是：我上次说错了，我说我们已经拿到全部 issue 了。",
+  "long": true,
+  "src": "Team Tracking 冲刺中期复盘",
+  "a": "audio/r-b7a7419740.mp3"
+ },
+ {
+  "scene": "risk",
+  "k": "It's not a big problem.",
+  "zh": "问题不大",
+  "note": "先降低对方的担心，再讲细节。",
+  "alt": [
+   "It's not a blocker."
+  ],
+  "en": "Yeah, but [[it's not a big problem]].",
+  "enZh": "不过问题不大。",
+  "long": false,
+  "src": "Team Tracking 冲刺中期复盘",
+  "a": "audio/r-7590112f91.mp3"
+ },
+ {
+  "scene": "risk",
+  "k": "What we decided to do was… for now",
+  "zh": "我们目前的决定是……",
+  "note": "for now 表示这是暂时方案，以后可能会变。",
+  "alt": [
+   "For the time being, we're going to…"
+  ],
+  "en": "[[What we decided to do was]] to not switch to getting all the issues [[for now]].",
+  "enZh": "我们的决定是：暂时不改成拉取全部 issue。",
+  "long": false,
+  "src": "Team Tracking 冲刺中期复盘",
+  "a": "audio/r-eef55da857.mp3"
+ },
+ {
+  "scene": "risk",
+  "k": "I'm not sure how well it scales.",
+  "zh": "不确定能不能扩展",
+  "note": "提示潜在风险的标准句。",
+  "alt": [
+   "It might not hold up at scale."
+  ],
+  "en": "[[I'm not sure how well it scales]] linearly for now.",
+  "enZh": "但我不确定它能不能线性扩展。",
+  "long": false,
+  "src": "Team Tracking 冲刺中期复盘",
+  "a": "audio/r-9b3e432277.mp3"
+ },
+ {
+  "scene": "risk",
+  "k": "a good idea to keep in mind",
+  "zh": "值得记着",
+  "note": "提醒风险但不制造紧张。",
+  "alt": [
+   "Something to keep an eye on."
+  ],
+  "en": "It's something that's maybe like [[a good idea to keep in mind]] the next set of eight weeks.",
+  "enZh": "这件事接下来八周值得记着。",
+  "long": false,
+  "src": "Team Tracking 冲刺中期复盘",
+  "a": "audio/r-549fef33f6.mp3"
+ },
+ {
+  "scene": "credit",
+  "k": "for the record",
+  "zh": "正式说一下 / 记录在案",
+  "note": "把私下聊过的事在会上正式说一遍。",
+  "alt": [
+   "Just to put it on record…"
+  ],
+  "en": "We talked about this via Slack, but [[for the record]], I definitely did underestimate what I could do.",
+  "enZh": "我们在 Slack 上聊过，不过正式说一下：我确实低估了自己能做的量。",
+  "long": false,
+  "src": "Team Tracking 冲刺中期复盘",
+  "a": "audio/r-340c0e1c28.mp3"
+ },
+ {
+  "scene": "credit",
+  "k": "wound up being… than expected",
+  "zh": "结果比预想的更……",
+  "note": "wind up = 最后变成。",
+  "alt": [
+   "ended up being"
+  ],
+  "en": "I [[wound up being busier than expected]], so it was good because I was able to still get done what I needed to get done.",
+  "enZh": "我最后比预想的忙，但好在该做完的都做完了。",
+  "long": true,
+  "src": "Team Tracking 冲刺中期复盘",
+  "a": "audio/r-f1186b20df.mp3"
+ },
+ {
+  "scene": "credit",
+  "k": "I will say this:",
+  "zh": "我得说一句",
+  "note": "引出一句重要的话，常用来表扬或强调。",
+  "alt": [
+   "I have to say…"
+  ],
+  "en": "I mean, [[I will say this]]:",
+  "enZh": "不过我得说一句：",
+  "long": false,
+  "src": "Team Tracking 冲刺中期复盘",
+  "a": "audio/r-2142e09e6b.mp3"
+ },
+ {
+  "scene": "credit",
+  "k": "kept throwing at you",
+  "zh": "不停丢给你",
+  "note": "认可对方额外承担的工作。",
+  "alt": [
+   "Thanks for putting up with all my requests."
+  ],
+  "en": "You had a whole bunch more reviewing to do because of all the tiny little things I just [[kept throwing at you]].",
+  "enZh": "因为我不停丢给你各种小改动，你多做了一大堆代码审查。",
+  "long": false,
+  "src": "Team Tracking 冲刺中期复盘",
+  "a": "audio/r-fb30f1d63f.mp3"
+ },
+ {
+  "scene": "credit",
+  "k": "worked out fantastic for us",
+  "zh": "对我们效果特别好",
+  "note": "",
+  "alt": [
+   "worked really well for us"
+  ],
+  "en": "As I said above, async [[worked out fantastic for us]], I think.",
+  "enZh": "就像我上面写的，我觉得异步协作对我们来说效果特别好。",
+  "long": false,
+  "src": "Team Tracking 冲刺中期复盘",
+  "a": "audio/r-f61dee0ba4.mp3"
+ },
+ {
+  "scene": "ask",
+  "k": "One thing I would add to what we said earlier",
+  "zh": "对刚才说的补充一点",
+  "note": "回到之前的话题继续追问。",
+  "alt": [
+   "Going back to what we said earlier…"
+  ],
+  "en": "[[One thing I would add to what we said earlier]] — what was the wording I used?",
+  "enZh": "对刚才说的我补充一点——我当时怎么说的来着？",
+  "long": false,
+  "src": "Team Tracking 冲刺中期复盘",
+  "a": "audio/r-866fef831e.mp3"
+ },
+ {
+  "scene": "ask",
+  "k": "How do we determine that?",
+  "zh": "这个怎么判断？",
+  "note": "追问衡量标准，最有分量的问题之一。",
+  "alt": [
+   "How would we measure that?"
+  ],
+  "en": "[[How do we determine that?]]",
+  "enZh": "这个要怎么判断？",
+  "long": false,
+  "src": "Team Tracking 冲刺中期复盘",
+  "a": "audio/r-2913fb53da.mp3"
+ },
+ {
+  "scene": "ask",
+  "k": "Maybe that's something we should look into.",
+  "zh": "也许我们该研究一下",
+  "note": "提出待研究的事，不强推。",
+  "alt": [
+   "Worth exploring."
+  ],
+  "en": "[[Maybe that's something we should look into]], because I think we will probably continue being fairly flexible with our planning, and it would be nice to at the end be able to say how flexible we were.",
+  "enZh": "也许我们该研究一下，因为我们的计划大概会继续比较灵活，最后能说清到底灵活了多少会很好。",
+  "long": true,
+  "src": "Team Tracking 冲刺中期复盘",
+  "a": "audio/r-dde8f563b3.mp3"
+ },
+ {
+  "scene": "ask",
+  "k": "super boring solution",
+  "zh": "超级朴素的办法",
+  "note": "自嘲式提案，降低大家的预期，反而容易被接受。",
+  "alt": [
+   "Simple fix:"
+  ],
+  "en": "I think — I mean, [[super boring solution]]: we create a label.",
+  "enZh": "我想到一个超级朴素的办法：建一个标签。",
+  "long": false,
+  "src": "Team Tracking 冲刺中期复盘",
+  "a": "audio/r-1eceeba3d7.mp3"
+ },
+ {
+  "scene": "ask",
+  "k": "So it's…, right?",
+  "zh": "所以是……对吧？",
+  "note": "用自己的话复述一遍来确认。",
+  "alt": [
+   "Just to confirm, …?"
+  ],
+  "en": "Okay, [[so it's a label for]] added to this milestone subsequently?",
+  "enZh": "好，所以这个标签是用来标记后来才加进这个里程碑的事，对吧？",
+  "long": false,
+  "src": "Team Tracking 冲刺中期复盘",
+  "a": "audio/r-ea33f9341d.mp3"
+ },
+ {
+  "scene": "ask",
+  "k": "I will create it.",
+  "zh": "我来做",
+  "note": "当场认领。",
+  "alt": [
+   "I'll take that."
+  ],
+  "en": "Okay, [[I will create it]] and find a good hex color for it.",
+  "enZh": "好，我来建，再给它挑个好看的颜色。",
+  "long": false,
+  "src": "Team Tracking 冲刺中期复盘",
+  "a": "audio/r-50f26e8583.mp3"
+ },
+ {
+  "scene": "close",
+  "k": "Anything else…?",
+  "zh": "还有别的吗？",
+  "note": "收尾必问。",
+  "alt": [
+   "Anything else before we wrap up?"
+  ],
+  "en": "[[Anything else while we are recording?]]",
+  "enZh": "录制期间还有别的要说吗？",
+  "long": false,
+  "src": "Team Tracking 冲刺中期复盘",
+  "a": "audio/r-2b0c8f862c.mp3"
+ },
+ {
+  "scene": "close",
+  "k": "I will stop the recording.",
+  "zh": "我停止录制了",
+  "note": "线上会议的结束语。",
+  "alt": [
+   "Let's wrap it up there."
+  ],
+  "en": "Okay, cool. [[I will stop the recording.]]",
+  "enZh": "好，那我停止录制。",
+  "long": false,
+  "src": "Team Tracking 冲刺中期复盘",
+  "a": "audio/r-050b968097.mp3"
+ },
+ {
+  "scene": "smalltalk",
+  "k": "Welcome back",
+  "zh": "欢迎回来",
+  "note": "同事休假、出差回来时的标准寒暄。",
+  "alt": [
+   "Good to have you back."
+  ],
+  "en": "All right, [[let's kick off]].",
+  "enZh": "好，我们开始吧。",
+  "long": false,
+  "src": "产品团队周会",
+  "a": "audio/r-8dd40039f4.mp3"
+ },
+ {
+  "scene": "smalltalk",
+  "k": "It's great to be here.",
+  "zh": "能回来真好",
+  "note": "回应欢迎的万能句。",
+  "alt": [
+   "Glad to be back."
+  ],
+  "en": "Thanks so much. Yeah, [[it's great to be here]].",
+  "enZh": "非常感谢，能回来真好。",
+  "long": false,
+  "src": "产品团队周会",
+  "a": "audio/r-9969f7d398.mp3"
+ },
+ {
+  "scene": "smalltalk",
+  "k": "Let's kick off.",
+  "zh": "我们开始吧",
+  "note": "寒暄结束、进入正题的信号。",
+  "alt": [
+   "Let's get started.",
+   "Shall we?"
+  ],
+  "en": "All right, [[let's kick off]].",
+  "enZh": "好，我们开始吧。",
+  "long": false,
+  "src": "产品团队周会",
+  "a": "audio/r-8dd40039f4.mp3"
+ },
+ {
+  "scene": "online",
+  "k": "first off, I'm in…, so…",
+  "zh": "先说一下，我在……所以……",
+  "note": "开场先交代自己的环境。",
+  "alt": [
+   "Heads up, I'm in a noisy place."
+  ],
+  "en": "Looking at the agenda for today — first off, I'm in the co-working space, so [[I'm kind of whispering]].",
+  "enZh": "看今天的议程——先说一下，我在共享办公区，所以说话比较小声。",
+  "long": false,
+  "src": "Design System 双周会",
+  "a": "audio/r-e6ea678634.mp3"
+ },
+ {
+  "scene": "online",
+  "k": "Sorry if I'm too quiet.",
+  "zh": "如果太小声了抱歉",
+  "note": "",
+  "alt": [
+   "Let me know if you can't hear me."
+  ],
+  "en": "[[Sorry if I'm too quiet.]] I promise I won't yell suddenly.",
+  "enZh": "如果太小声了先说声抱歉。我保证不会突然大喊。",
+  "long": false,
+  "src": "Design System 双周会",
+  "a": "audio/r-a7a732d045.mp3"
+ },
+ {
+  "scene": "online",
+  "k": "turn the volume up",
+  "zh": "把音量调大",
+  "note": "",
+  "alt": [
+   "Can you hear me okay?"
+  ],
+  "en": "So [[if you need to turn the volume up]], you'll be safe.",
+  "enZh": "所以你们要是需要把音量调大，放心调。",
+  "long": false,
+  "src": "Design System 双周会",
+  "a": "audio/r-0ee594257b.mp3"
+ },
+ {
+  "scene": "online",
+  "k": "stitch these together",
+  "zh": "把两段拼起来",
+  "note": "录制或会议中断后的说法。",
+  "alt": [
+   "We got cut off, let me restart the recording."
+  ],
+  "en": "[[I will attempt to stitch these together]], these two recordings.",
+  "enZh": "我会试着把这两段录像拼起来。",
+  "long": false,
+  "src": "Plan 组周会（录制中断后）",
+  "a": "audio/r-3cfc01d6c1.mp3"
+ },
+ {
+  "scene": "online",
+  "k": "Where did you get to?",
+  "zh": "你们讲到哪了？",
+  "note": "掉线或迟到后接回会议最好用的一句。",
+  "alt": [
+   "Where were we?",
+   "What did I miss?"
+  ],
+  "en": "[[Where did you get to in the agenda?]]",
+  "enZh": "议程你们讲到哪了？",
+  "long": false,
+  "src": "Plan 组周会（录制中断后）",
+  "a": "audio/r-5e3072f365.mp3"
+ },
+ {
+  "scene": "online",
+  "k": "Are we on number five?",
+  "zh": "到第五项了吗？",
+  "note": "用议程编号确认进度。",
+  "alt": [],
+  "en": "Are we on number five? Are we still talking through your last?",
+  "enZh": "到第五项了吗？还在讲你上一项吗？",
+  "long": false,
+  "src": "Plan 组周会（录制中断后）",
+  "a": "audio/r-51db21e287.mp3"
+ },
+ {
+  "scene": "disagree",
+  "k": "I would maybe push back a little bit on that",
+  "zh": "这点我想稍微反驳一下",
+  "note": "maybe + a little bit 双重降调，反对得很客气。",
+  "alt": [
+   "I'm not sure I agree with that.",
+   "Can I offer a different view?"
+  ],
+  "en": "[[I would maybe push back a little bit on that]], because we don't typically put content like that in there.",
+  "enZh": "这点我想稍微反驳一下，因为我们一般不在那里放这类内容。",
+  "long": false,
+  "src": "Design System 双周会",
+  "a": "audio/r-c88b54efa5.mp3"
+ },
+ {
+  "scene": "disagree",
+  "k": "That's the only reason.",
+  "zh": "就这一个原因",
+  "note": "说明反对只针对这一点，不是全盘否定。",
+  "alt": [],
+  "en": "[[That's the only reason.]]",
+  "enZh": "就这一个原因。",
+  "long": false,
+  "src": "Design System 双周会",
+  "a": "audio/r-71aa0be582.mp3"
+ },
+ {
+  "scene": "disagree",
+  "k": "that feels like a mistake",
+  "zh": "感觉是个错误",
+  "note": "用 feels like 讲自己的判断，不绝对。",
+  "alt": [
+   "In hindsight, that wasn't ideal."
+  ],
+  "en": "But now that we're coming back a year later, [[that feels like a mistake]].",
+  "enZh": "但一年后回头看，那感觉是个错误。",
+  "long": false,
+  "src": "Design System 双周会",
+  "a": "audio/r-70c708d544.mp3"
+ },
+ {
+  "scene": "disagree",
+  "k": "That's my concern",
+  "zh": "这就是我担心的",
+  "note": "把反对说成“担心”，更容易被接受。",
+  "alt": [
+   "My worry is…"
+  ],
+  "en": "[[That's my concern]] — have you tried searching for an issue in GitLab? The information gets lost without being somewhere like the handbook or Pajamas.",
+  "enZh": "这就是我担心的——你试过在 GitLab 里搜 issue 吗？不放进手册或 Pajamas，信息就丢了。",
+  "long": true,
+  "src": "Design System 双周会",
+  "a": "audio/r-5a8bf64b93.mp3"
+ },
+ {
+  "scene": "disagree",
+  "k": "The one piece I would struggle with is…",
+  "zh": "我唯一纠结的一点是……",
+  "note": "只挑一个点提不同意见。",
+  "alt": [
+   "The only thing I'd flag is…"
+  ],
+  "en": "[[The one piece that I would struggle with is]] there's no opportunity then for threads or conversation around it.",
+  "enZh": "我唯一纠结的一点是：那样就没法围绕它讨论、留言了。",
+  "long": false,
+  "src": "Design System 双周会",
+  "a": "audio/r-d0debbe3b7.mp3"
+ },
+ {
+  "scene": "disagree",
+  "k": "I'm going to be somewhat contrarian.",
+  "zh": "我要唱个反调",
+  "note": "提前预告“我要说不同意见了”，听的人有心理准备。",
+  "alt": [
+   "Let me play devil's advocate."
+  ],
+  "en": "[[I'm going to be somewhat contrarian.]]",
+  "enZh": "我要唱个反调。",
+  "long": false,
+  "src": "13.9 版本复盘会",
+  "a": "audio/r-1ec104fabb.mp3"
+ },
+ {
+  "scene": "disagree",
+  "k": "I don't think I disagree with you from that perspective",
+  "zh": "从这个角度我不反对你",
+  "note": "先找共识，再讲分歧。",
+  "alt": [
+   "I agree in principle, but…"
+  ],
+  "en": "So I think it's an engineering principle, so [[I don't think I disagree with you from that perspective]].",
+  "enZh": "我认为这是一条工程原则，所以从这个角度我不反对你。",
+  "long": false,
+  "src": "13.9 版本复盘会",
+  "a": "audio/r-385ce32c85.mp3"
+ },
+ {
+  "scene": "disagree",
+  "k": "I think the challenge is that…",
+  "zh": "我觉得问题在于……",
+  "note": "把反对点说成“挑战”，不针对人。",
+  "alt": [
+   "Where I see a problem is…"
+  ],
+  "en": "[[I think the challenge that you have is that]], if you look at most open source projects and the way we're doing iteration, the reason why you're getting silence is because what most people think about is that you have to create the component first,",
+  "enZh": "我觉得你面临的挑战是：看看大多数开源项目和我们的迭代方式，大家没回应，是因为多数人觉得得先把组件做出来，",
+  "long": true,
+  "src": "13.9 版本复盘会",
+  "a": "audio/r-72526d0aba.mp3"
+ },
+ {
+  "scene": "disagree",
+  "k": "a much better way of thinking is",
+  "zh": "更好的思路是",
+  "note": "反对之后马上给替代方案。",
+  "alt": [
+   "What might work better is…"
+  ],
+  "en": "I think in our model, actually [[a much better way of thinking is]]: it's a principle still, but if a stage or team is seeing something that looks like it should be componentized, they should be able to get that work prioritized effectively,",
+  "enZh": "我觉得在我们的模式里，更好的思路是：原则不变，但如果某个团队发现某个东西该做成组件，他们应该能有效地把这件事排进优先级，",
+  "long": true,
+  "src": "13.9 版本复盘会",
+  "a": "audio/r-3ca86b006c.mp3"
+ },
+ {
+  "scene": "disagree",
+  "k": "Got it. Thank you.",
+  "zh": "明白了，谢谢",
+  "note": "被反驳时体面收下。",
+  "alt": [
+   "Fair point, thanks."
+  ],
+  "en": "[[Got it. Thank you.]]",
+  "enZh": "明白了，谢谢。",
+  "long": false,
+  "src": "13.9 版本复盘会",
+  "a": "audio/r-06545df869.mp3"
+ },
+ {
+  "scene": "clarify",
+  "k": "If I understand correctly, …",
+  "zh": "如果我理解得没错，……",
+  "note": "复述对方意思前的标准开头。",
+  "alt": [
+   "Just to make sure I've got this right…"
+  ],
+  "en": "So I already discussed in the issue that, [[if I understand correctly]], it's from when the merge request has been merged till the merge request has been deployed to production.",
+  "enZh": "我在 issue 里已经提过，如果我理解得没错，它是从合并请求被合并，到部署上线的这段时间。",
+  "long": true,
+  "src": "DORA 指标定义讨论",
+  "a": "audio/r-ed25b0e391.mp3"
+ },
+ {
+  "scene": "clarify",
+  "k": "Right? Is it correct?",
+  "zh": "对吧？是这样吗？",
+  "note": "复述完一定要问一句确认。",
+  "alt": [
+   "Does that sound right?"
+  ],
+  "en": "[[Right? Is it correct?]]",
+  "enZh": "对吧？是这样吗？",
+  "long": false,
+  "src": "DORA 指标定义讨论",
+  "a": "audio/r-36bc1fd902.mp3"
+ },
+ {
+  "scene": "clarify",
+  "k": "That's our take on it.",
+  "zh": "这是我们的理解",
+  "note": "take = 看法、理解。",
+  "alt": [
+   "That's how we see it."
+  ],
+  "en": "So [[that's our GitLab take on it]].",
+  "enZh": "这是我们 GitLab 的理解。",
+  "long": false,
+  "src": "DORA 指标定义讨论",
+  "a": "audio/r-536a087645.mp3"
+ },
+ {
+  "scene": "clarify",
+  "k": "we get into interpretation mode",
+  "zh": "这就要看怎么理解了",
+  "note": "指出定义有多种解读。",
+  "alt": [
+   "It's open to interpretation."
+  ],
+  "en": "So now [[we get into interpretation mode]].",
+  "enZh": "所以这就要看怎么理解了。",
+  "long": false,
+  "src": "DORA 指标定义讨论",
+  "a": "audio/r-296e5912dd.mp3"
+ },
+ {
+  "scene": "clarify",
+  "k": "So sorry, I missed part of that.",
+  "zh": "抱歉，刚才没听全",
+  "note": "比 I didn't hear you 更礼貌，也不怪对方。",
+  "alt": [
+   "Sorry, I zoned out for a second."
+  ],
+  "en": "Cool. [[So sorry, I missed part of that.]] [[So you want us to]] put in what we're signed up to, [[or]] you're putting them in based upon the requests?",
+  "enZh": "好。抱歉刚才没听全。你是想让我们自己填报名的场次，还是你根据需求来排？",
+  "long": true,
+  "src": "产品营销周会",
+  "a": "audio/r-6fa8bd10b8.mp3"
+ },
+ {
+  "scene": "clarify",
+  "k": "So you want us to…, or…?",
+  "zh": "你是想让我们……还是……？",
+  "note": "给出两种理解让对方选，确认最快。",
+  "alt": [
+   "Do you mean A or B?"
+  ],
+  "en": "Cool. [[So sorry, I missed part of that.]] [[So you want us to]] put in what we're signed up to, [[or]] you're putting them in based upon the requests?",
+  "enZh": "好。抱歉刚才没听全。你是想让我们自己填报名的场次，还是你根据需求来排？",
+  "long": true,
+  "src": "产品营销周会",
+  "a": "audio/r-6fa8bd10b8.mp3"
+ },
+ {
+  "scene": "clarify",
+  "k": "jammed with stuff",
+  "zh": "被事情塞满",
+  "note": "口语，表示很忙。",
+  "alt": [
+   "swamped",
+   "slammed"
+  ],
+  "en": "What I'd like to do, if I ever get like five minutes of extra time that I'm not just [[jammed with stuff]]…",
+  "enZh": "我想做的是——如果我能有五分钟不被各种事塞满的时间的话……",
+  "long": false,
+  "src": "产品营销周会",
+  "a": "audio/r-912f15c02a.mp3"
+ },
+ {
+  "scene": "data",
+  "k": "run through the highlights and lowlights",
+  "zh": "过一下亮点和不足",
+  "note": "讲数据开场的固定说法。",
+  "alt": [
+   "walk you through the numbers"
+  ],
+  "en": "[[I'll go ahead and share my screen]] and [[run through the highlights and lowlights]].",
+  "enZh": "我来共享屏幕，过一下亮点和不足。",
+  "long": false,
+  "src": "质量部门关键指标预告",
+  "a": "audio/r-b38f29349b.mp3"
+ },
+ {
+  "scene": "data",
+  "k": "the highest it's been in the past six months",
+  "zh": "过去六个月的最高点",
+  "note": "用时间范围做对比，数字更有意义。",
+  "alt": [
+   "a six-month high"
+  ],
+  "en": "and [[this is the highest it's been in the past six months]], [[though it's still under our target of 120]].",
+  "enZh": "这是过去六个月的最高点，不过还低于 120 的目标。",
+  "long": false,
+  "src": "质量部门关键指标预告",
+  "a": "audio/r-e49c8a9f5a.mp3"
+ },
+ {
+  "scene": "data",
+  "k": "though it's still under our target of…",
+  "zh": "不过还低于……的目标",
+  "note": "好消息之后诚实补一句差距。",
+  "alt": [
+   "still short of our target"
+  ],
+  "en": "and [[this is the highest it's been in the past six months]], [[though it's still under our target of 120]].",
+  "enZh": "这是过去六个月的最高点，不过还低于 120 的目标。",
+  "long": false,
+  "src": "质量部门关键指标预告",
+  "a": "audio/r-e49c8a9f5a.mp3"
+ },
+ {
+  "scene": "data",
+  "k": "dipped slightly",
+  "zh": "略有下降",
+  "note": "小幅下降的委婉说法。",
+  "alt": [
+   "went down a bit",
+   "edged down"
+  ],
+  "en": "Going into master pipeline stability, this has [[dipped slightly]] [[at 89%]], and this is due to us intentionally removing some retry mechanisms to accurately measure flaky tests.",
+  "enZh": "再看主干流水线稳定性，略降到 89%，原因是我们有意去掉了一些重试机制，好准确衡量不稳定的测试。",
+  "long": true,
+  "src": "质量部门关键指标预告",
+  "a": "audio/r-d46b783097.mp3"
+ },
+ {
+  "scene": "data",
+  "k": "it's proven that this is volatile",
+  "zh": "事实证明波动很大",
+  "note": "提醒大家别对单月数字过度解读。",
+  "alt": [
+   "It's quite noisy month to month."
+  ],
+  "en": "I have attached a screenshot in the agenda that shows [[a slight improvement]] in September, though [[it's proven that this is volatile]].",
+  "enZh": "我在议程里附了截图，9 月有小幅改善，不过事实证明这个指标波动很大。",
+  "long": false,
+  "src": "质量部门关键指标预告",
+  "a": "audio/r-777ab6916c.mp3"
+ },
+ {
+  "scene": "data",
+  "k": "We expect this to improve.",
+  "zh": "我们预计会回升",
+  "note": "讲完下滑一定给预期。",
+  "alt": [
+   "We should see a recovery."
+  ],
+  "en": "[[We expect this to improve]], and the team is continuing to fine-tune and optimize our stability.",
+  "enZh": "我们预计会回升，团队也在持续调优稳定性。",
+  "long": false,
+  "src": "质量部门关键指标预告",
+  "a": "audio/r-3729c229a8.mp3"
+ },
+ {
+  "scene": "retro",
+  "k": "lessons and learnings",
+  "zh": "经验教训",
+  "note": "复盘会最核心的词，也常说 lessons learned。",
+  "alt": [
+   "takeaways"
+  ],
+  "en": "We just completed the 13.10 milestone and release, and we'll be discussing [[the lessons and learnings]] from that milestone here today.",
+  "enZh": "我们刚完成 13.10 的里程碑和发布，今天来讨论这个阶段的经验教训。",
+  "long": false,
+  "src": "13.10 版本复盘会",
+  "a": "audio/r-38cf90e50c.mp3"
+ },
+ {
+  "scene": "retro",
+  "k": "I'll be the moderator today.",
+  "zh": "今天由我主持",
+  "note": "",
+  "alt": [
+   "I'll be facilitating today."
+  ],
+  "en": "I'm Sam Goldstein; [[I'll be the moderator today]].",
+  "enZh": "我是 Sam Goldstein，今天由我主持。",
+  "long": false,
+  "src": "13.10 版本复盘会",
+  "a": "audio/r-c0d25d1e4b.mp3"
+ },
+ {
+  "scene": "retro",
+  "k": "In terms of the time today",
+  "zh": "时间安排上",
+  "note": "开场说清时间分配，大家心里有数。",
+  "alt": [
+   "Here's how we'll use our time."
+  ],
+  "en": "[[In terms of the time today]], we're going to be spending about five minutes discussing the [[previous retrospective improvement tasks]], things that we talked about last time and want to follow up on.",
+  "enZh": "时间安排上，先花大约五分钟过一下上次复盘的改进事项，就是上次提到、需要跟进的事。",
+  "long": true,
+  "src": "13.10 版本复盘会",
+  "a": "audio/r-5b69bce8d4.mp3"
+ },
+ {
+  "scene": "retro",
+  "k": "previous retrospective improvement tasks",
+  "zh": "上次复盘的改进事项",
+  "note": "复盘先回顾上次的待办有没有落实。",
+  "alt": [
+   "follow-ups from last retro"
+  ],
+  "en": "[[In terms of the time today]], we're going to be spending about five minutes discussing the [[previous retrospective improvement tasks]], things that we talked about last time and want to follow up on.",
+  "enZh": "时间安排上，先花大约五分钟过一下上次复盘的改进事项，就是上次提到、需要跟进的事。",
+  "long": true,
+  "src": "13.10 版本复盘会",
+  "a": "audio/r-5b69bce8d4.mp3"
+ },
+ {
+  "scene": "retro",
+  "k": "what went well / what went poorly / ways we could improve",
+  "zh": "做得好的 / 做得不好的 / 可改进的",
+  "note": "复盘三问，几乎每场复盘都会出现。",
+  "alt": [
+   "what went wrong",
+   "what we'd do differently"
+  ],
+  "en": "So a great time to look back, and if people have thoughts about [[what went well]] there, [[what went poorly]], [[ways we could improve]], and kind of just how the organization responded, then yeah, this is the perfect time to discuss those.",
+  "enZh": "所以现在很适合回头看看：哪些做得好、哪些做得不好、哪里可以改进，以及团队是怎么应对的，正好在这里讨论。",
+  "long": true,
+  "src": "13.10 版本复盘会",
+  "a": "audio/r-e2ca661f8d.mp3"
+ },
+ {
+  "scene": "retro",
+  "k": "I just want to say thanks for everybody's efforts",
+  "zh": "先谢谢大家的付出",
+  "note": "复盘发言先感谢，再提问题。",
+  "alt": [
+   "Big shout-out to everyone involved."
+  ],
+  "en": "Yeah, [[I just want to say thanks for everybody's efforts]] in this, for the folks who have been involved. [[I really appreciate all the hard work there]].",
+  "enZh": "对，我想先谢谢参与的每一个人，非常感谢大家的辛苦付出。",
+  "long": true,
+  "src": "13.10 版本复盘会",
+  "a": "audio/r-b92080452a.mp3"
+ },
+ {
+  "scene": "retro",
+  "k": "I could also argue that…",
+  "zh": "也可以说……",
+  "note": "换个角度看问题，不否定别人。",
+  "alt": [
+   "Another way to look at it is…"
+  ],
+  "en": "The one thing, when I was reading through the retro, I thought to myself, gosh, this feels like what went wrong, but [[I could also argue that this is also what went right]].",
+  "enZh": "我读复盘文档时有个想法：这看起来是做砸了的地方，但也可以说这正是做对了的地方。",
+  "long": true,
+  "src": "13.10 版本复盘会",
+  "a": "audio/r-b453c14fc7.mp3"
+ },
+ {
+  "scene": "retro",
+  "k": "react quickly and adjust",
+  "zh": "快速反应、及时调整",
+  "note": "复盘里描述“应对得好”。",
+  "alt": [
+   "We adapted quickly."
+  ],
+  "en": "Certainly from a scheduling perspective it's not what went well, but we were able to [[react quickly and adjust]] and basically [[get these problems under control]].",
+  "enZh": "从排期看当然不算顺利，但我们反应很快、及时调整，基本把问题控制住了。",
+  "long": true,
+  "src": "13.10 版本复盘会",
+  "a": "audio/r-73e6b2e966.mp3"
+ },
+ {
+  "scene": "retro",
+  "k": "get these problems under control",
+  "zh": "把问题控制住",
+  "note": "",
+  "alt": [
+   "We stabilized things."
+  ],
+  "en": "Certainly from a scheduling perspective it's not what went well, but we were able to [[react quickly and adjust]] and basically [[get these problems under control]].",
+  "enZh": "从排期看当然不算顺利，但我们反应很快、及时调整，基本把问题控制住了。",
+  "long": true,
+  "src": "13.10 版本复盘会",
+  "a": "audio/r-73e6b2e966.mp3"
+ },
+ {
+  "scene": "retro",
+  "k": "still need attention",
+  "zh": "还需要关注",
+  "note": "先讲问题项，显得坦诚。",
+  "alt": [
+   "need some work"
+  ],
+  "en": "Those are the three areas that [[still need attention]], but we'll go through them one by one here really quickly.",
+  "enZh": "这三个方面还需要关注，我们很快逐个过一下。",
+  "long": false,
+  "src": "研发部门指标与 OKR 回顾",
+  "a": "audio/r-d285a7cafb.mp3"
+ },
+ {
+  "scene": "retro",
+  "k": "We've effectively reached our…plan",
+  "zh": "我们基本完成了……计划",
+  "note": "effectively = 实际上、基本上。",
+  "alt": [
+   "We've hit our hiring target."
+  ],
+  "en": "So, because of the hiring slowdown, we've [[effectively reached our hiring plan]] [[other than]] one hire, which is a critical hire, which is still currently open, so [[we're on track]] from a development perspective.",
+  "enZh": "由于招聘放缓，除了一个关键岗位还空着，我们基本完成了招聘计划，所以从研发角度看是按计划推进的。",
+  "long": true,
+  "src": "研发部门指标与 OKR 回顾",
+  "a": "audio/r-3f31ca04e4.mp3"
+ },
+ {
+  "scene": "retro",
+  "k": "other than…",
+  "zh": "除了……之外",
+  "note": "达成目标时说明例外。",
+  "alt": [
+   "with the exception of…"
+  ],
+  "en": "So, because of the hiring slowdown, we've [[effectively reached our hiring plan]] [[other than]] one hire, which is a critical hire, which is still currently open, so [[we're on track]] from a development perspective.",
+  "enZh": "由于招聘放缓，除了一个关键岗位还空着，我们基本完成了招聘计划，所以从研发角度看是按计划推进的。",
+  "long": true,
+  "src": "研发部门指标与 OKR 回顾",
+  "a": "audio/r-3f31ca04e4.mp3"
+ },
+ {
+  "scene": "retro",
+  "k": "We're on track.",
+  "zh": "按计划推进",
+  "note": "进度达成最常用的说法。",
+  "alt": [
+   "We're on schedule.",
+   "We're ahead of plan."
+  ],
+  "en": "So, because of the hiring slowdown, we've [[effectively reached our hiring plan]] [[other than]] one hire, which is a critical hire, which is still currently open, so [[we're on track]] from a development perspective.",
+  "enZh": "由于招聘放缓，除了一个关键岗位还空着，我们基本完成了招聘计划，所以从研发角度看是按计划推进的。",
+  "long": true,
+  "src": "研发部门指标与 OKR 回顾",
+  "a": "audio/r-3f31ca04e4.mp3"
+ },
+ {
+  "scene": "retro",
+  "k": "It hasn't been increasing at the trajectory we want.",
+  "zh": "增长没达到想要的速度",
+  "note": "委婉说“没达标”。",
+  "alt": [
+   "We're behind where we wanted to be."
+  ],
+  "en": "We were able to increase up to a hundred in October. Overall, [[it hasn't been increasing at the trajectory that we want]].",
+  "enZh": "10 月我们涨到了 100，但整体来看增长没达到我们想要的速度。",
+  "long": false,
+  "src": "质量部门关键指标预告",
+  "a": "audio/r-29619e6fc6.mp3"
+ },
+ {
+  "scene": "retro",
+  "k": "being overly ambitious",
+  "zh": "目标定得太激进",
+  "note": "主动承担计划失误，很真诚。",
+  "alt": [
+   "We bit off more than we could chew."
+  ],
+  "en": "And this is also due to us, or myself, [[being overly ambitious]].",
+  "enZh": "这也是因为我们——或者说我自己——目标定得太激进了。",
+  "long": false,
+  "src": "质量部门关键指标预告",
+  "a": "audio/r-07a2954bdd.mp3"
+ },
+ {
+  "scene": "retro",
+  "k": "We did not get the bandwidth to…",
+  "zh": "我们没有精力去……",
+  "note": "人力不够最地道的说法。",
+  "alt": [
+   "We didn't have the capacity.",
+   "We were stretched thin."
+  ],
+  "en": "[[We did not get the bandwidth]] to improve our coaches materials.",
+  "enZh": "我们没有精力去改进教练的培训材料。",
+  "long": false,
+  "src": "质量部门关键指标预告",
+  "a": "audio/r-cfe6e806ef.mp3"
+ },
+ {
+  "scene": "retro",
+  "k": "We aim to pick this up again in…",
+  "zh": "计划在……重新推进",
+  "note": "没做完一定补一句什么时候做。",
+  "alt": [
+   "We'll revisit this next quarter."
+  ],
+  "en": "[[We aim to pick this up again]] sometime in Q1.",
+  "enZh": "我们计划在 Q1 重新推进。",
+  "long": false,
+  "src": "质量部门关键指标预告",
+  "a": "audio/r-4195e7c4bb.mp3"
+ },
+ {
+  "scene": "retro",
+  "k": "though the team has been making progress",
+  "zh": "不过团队一直在进步",
+  "note": "没达标时给一句正面的。",
+  "alt": [
+   "We're moving in the right direction."
+  ],
+  "en": "[[though the team has been making progress]].",
+  "enZh": "不过团队一直在进步。",
+  "long": false,
+  "src": "质量部门关键指标预告",
+  "a": "audio/r-065f76041d.mp3"
+ },
+ {
+  "scene": "retro",
+  "k": "because of the priorities on the teams",
+  "zh": "因为各团队的优先级",
+  "note": "说没人力时先讲原因，不显得推脱。",
+  "alt": [
+   "given our current priorities"
+  ],
+  "en": "I will say, Christopher, currently, [[because of the priorities on the teams]], [[there probably isn't the capacity to finish it up right now]].",
+  "enZh": "Christopher，我得说，目前因为各团队的优先级，现在大概没有人力把它做完。",
+  "long": false,
+  "src": "版本复盘会 2021-09-07",
+  "a": "audio/r-30b160ecad.mp3"
+ },
+ {
+  "scene": "retro",
+  "k": "There isn't the capacity to…",
+  "zh": "没有人力去……",
+  "note": "capacity 是复盘里最常出现的“人力”说法。",
+  "alt": [
+   "We don't have the bandwidth to…"
+  ],
+  "en": "I will say, Christopher, currently, [[because of the priorities on the teams]], [[there probably isn't the capacity to finish it up right now]].",
+  "enZh": "Christopher，我得说，目前因为各团队的优先级，现在大概没有人力把它做完。",
+  "long": false,
+  "src": "版本复盘会 2021-09-07",
+  "a": "audio/r-30b160ecad.mp3"
+ },
+ {
+  "scene": "retro",
+  "k": "won't have capacity for a while",
+  "zh": "一段时间内都没人力",
+  "note": "",
+  "alt": [
+   "not until next quarter"
+  ],
+  "en": "So I'm not sure what you say to the contributor when [[you won't have capacity for a while]].",
+  "enZh": "所以我不知道，在一段时间内都没有人力的时候，该怎么跟贡献者说。",
+  "long": false,
+  "src": "版本复盘会 2021-09-07",
+  "a": "audio/r-1c9c0906ee.mp3"
+ },
+ {
+  "scene": "retro",
+  "k": "engage product",
+  "zh": "拉产品一起",
+  "note": "engage sb = 让某方参与进来。",
+  "alt": [
+   "loop in product"
+  ],
+  "en": "Yeah, that's why I think [[we need to engage product]] in that discussion, right?",
+  "enZh": "对，所以我觉得这个讨论需要拉产品一起。",
+  "long": false,
+  "src": "版本复盘会 2021-09-07",
+  "a": "audio/r-7529f20222.mp3"
+ },
+ {
+  "scene": "retro",
+  "k": "messaging is key",
+  "zh": "怎么沟通是关键",
+  "note": "messaging = 对外说法。",
+  "alt": [],
+  "en": "Because I think that's where [[messaging is kind of key]].",
+  "enZh": "因为我觉得这里怎么沟通是关键。",
+  "long": false,
+  "src": "版本复盘会 2021-09-07",
+  "a": "audio/r-07809496f6.mp3"
+ },
+ {
+  "scene": "retro",
+  "k": "missed deliverables",
+  "zh": "没交付的事项",
+  "note": "复盘里描述“没完成”的标准词。",
+  "alt": [
+   "things that slipped"
+  ],
+  "en": "I'm really only focusing on the 12.3 [[missed deliverables]] this time around.",
+  "enZh": "这次我只聚焦 12.3 没交付的事项。",
+  "long": false,
+  "src": "Package 组 12.3 复盘会",
+  "a": "audio/r-cbbd943e16.mp3"
+ },
+ {
+  "scene": "retro",
+  "k": "walk through the items we missed",
+  "zh": "逐项过一遍没完成的事",
+  "note": "",
+  "alt": [
+   "go through what slipped"
+  ],
+  "en": "What we're going to do is [[walk through the items we missed]], and then there's some [[action items]] and improvements to the process.",
+  "enZh": "我们会逐项过一遍没完成的事，然后是一些待办和流程改进。",
+  "long": false,
+  "src": "Package 组 12.3 复盘会",
+  "a": "audio/r-fdfd163390.mp3"
+ },
+ {
+  "scene": "retro",
+  "k": "what happened and why",
+  "zh": "发生了什么、为什么",
+  "note": "复盘追问的核心。",
+  "alt": [
+   "root cause"
+  ],
+  "en": "And I don't feel like I should necessarily be driving all of this, because the people who actually had those missed deliverables can speak more appropriately to [[what happened and why]].",
+  "enZh": "我觉得不该全由我来讲，因为负责这些事项的人更能说清楚发生了什么、为什么。",
+  "long": true,
+  "src": "Package 组 12.3 复盘会",
+  "a": "audio/r-36b96b9ec4.mp3"
+ },
+ {
+  "scene": "retro",
+  "k": "identifying areas where process is not working well",
+  "zh": "找出流程哪里不顺",
+  "note": "强调对事不对人。",
+  "alt": [
+   "It's about the process, not the people."
+  ],
+  "en": "But I think this is going to be helpful in terms of us [[identifying areas where]] process is not working well.",
+  "enZh": "但我觉得这能帮我们找出流程哪里不顺。",
+  "long": false,
+  "src": "Package 组 12.3 复盘会",
+  "a": "audio/r-f1b77c0da8.mp3"
+ },
+ {
+  "scene": "retro",
+  "k": "Do you want to vocalize your point?",
+  "zh": "你要不要把你的观点说一下？",
+  "note": "主持人请人把文档里写的内容口头讲出来。",
+  "alt": [
+   "Do you want to speak to this?"
+  ],
+  "en": "John, [[do you want to vocalize your point here]] in the agenda?",
+  "enZh": "John，你要不要把议程里你写的这点说一下？",
+  "long": false,
+  "src": "版本复盘会",
+  "a": "audio/r-7992ec6942.mp3"
+ },
+ {
+  "scene": "retro",
+  "k": "felt overworked and spread thin",
+  "zh": "觉得工作过量、人手太分散",
+  "note": "spread thin = 一个人同时顾太多事。",
+  "alt": [
+   "stretched too thin",
+   "burned out"
+  ],
+  "en": "And then we were just chatting a little bit afterwards, and she said, yeah, in the retro it had come up that people [[felt overworked and spread thin]].",
+  "enZh": "会后我们聊了一会儿，她说复盘里提到大家觉得工作过量、人手太分散。",
+  "long": true,
+  "src": "版本复盘会",
+  "a": "audio/r-fd52b70d7c.mp3"
+ },
+ {
+  "scene": "retro",
+  "k": "y'all just seem tired",
+  "zh": "你们看起来都很累",
+  "note": "美式口语，y'all = you all。",
+  "alt": [],
+  "en": "And she's like, yeah, [[y'all just seem tired]]. It's like, yeah, maybe we do.",
+  "enZh": "她说，你们看起来就是很累。我想，是啊，可能确实是。",
+  "long": false,
+  "src": "版本复盘会",
+  "a": "audio/r-fc70371779.mp3"
+ },
+ {
+  "scene": "retro",
+  "k": "Am I understanding correctly that…?",
+  "zh": "我理解得对吗……？",
+  "note": "复盘里追问事实前先确认。",
+  "alt": [
+   "Just to make sure I follow…"
+  ],
+  "en": "So [[am I understanding correctly that]] there are other retrospective meetings for each product group happening, and then information is not flowing into this one?",
+  "enZh": "所以我理解得对吗：每个产品组都有自己的复盘会，但信息没有流到这个会里？",
+  "long": true,
+  "src": "版本复盘会",
+  "a": "audio/r-2c4446a44a.mp3"
+ },
+ {
+  "scene": "retro",
+  "k": "Please help me understand.",
+  "zh": "请帮我理解一下",
+  "note": "礼貌地请对方解释。",
+  "alt": [
+   "Can you walk me through it?"
+  ],
+  "en": "Or is — [[please help me understand]].",
+  "enZh": "还是说——请帮我理解一下。",
+  "long": false,
+  "src": "版本复盘会",
+  "a": "audio/r-883a0eb5ab.mp3"
+ }
+]
