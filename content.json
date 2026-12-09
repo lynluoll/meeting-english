@@ -1,0 +1,2363 @@
+{
+ "version": "2.0",
+ "updated": "2026-12-09",
+ "scenes": [
+  {
+   "id": "open",
+   "name": "开场与破冰",
+   "en": "Opening",
+   "tip": "会议前 2 分钟，用一句话定调，别急着进议题。",
+   "phrases": [
+    {
+     "en": "[[Shall we get started?]] I know we've got a packed agenda.",
+     "zh": "我们开始吧？今天议程挺满的。",
+     "core": true,
+     "yt": true,
+     "a": "audio/f-c49086ac7f.mp3"
+    },
+    {
+     "en": "[[Quick round of updates first]], then we'll [[dive into]] the main item.",
+     "zh": "先快速过一下进展，然后进入主要议题。",
+     "core": true,
+     "a": "audio/f-d2b2a74973.mp3"
+    },
+    {
+     "en": "[[The goal for today is to]] land on a decision about the launch date.",
+     "zh": "今天的目标是把上线日期定下来。",
+     "core": true,
+     "yt": true,
+     "a": "audio/f-59bc4e1e3f.mp3"
+    },
+    {
+     "en": "Let's [[give it another minute]] for people to join.",
+     "zh": "再等一分钟，等大家进来。",
+     "yt": true,
+     "a": "audio/f-01b81c3bd7.mp3"
+    },
+    {
+     "en": "[[Can everyone hear me okay?]]",
+     "zh": "大家都能听清吗？",
+     "a": "audio/f-40d5bab233.mp3"
+    },
+    {
+     "en": "I'll [[keep this to]] thirty minutes, promise.",
+     "zh": "我保证控制在 30 分钟内。",
+     "a": "audio/f-9321b469fb.mp3"
+    },
+    {
+     "en": "Before we begin, I'd like to [[quickly go over]] today's agenda.",
+     "zh": "开始前，我先快速过一下今天的议程。",
+     "yt": true,
+     "a": "audio/f-79c4d6e6fa.mp3"
+    },
+    {
+     "en": "We have about forty-five minutes, so [[let's try to stay focused]].",
+     "zh": "我们大概有 45 分钟，尽量聚焦。",
+     "yt": true,
+     "a": "audio/f-98006ed33d.mp3"
+    },
+    {
+     "en": "Today [[I'd like to cover three things]].",
+     "zh": "今天我想讲三件事。",
+     "yt": true,
+     "a": "audio/f-d4401cee9f.mp3"
+    },
+    {
+     "en": "Okay, [[let's get down to business]].",
+     "zh": "好，我们进入正题。",
+     "yt": true,
+     "a": "audio/f-d4a3c9dc27.mp3"
+    }
+   ],
+   "video": "video/open.mp4",
+   "poster": "video/open.jpg",
+   "yt": [
+    {
+     "id": "PLhAzAymMsY",
+     "t": "40 English Phrases You Need for Online Meetings",
+     "c": "Maria Sheeran",
+     "len": "5:15"
+    },
+    {
+     "id": "9iO29NsoYWw",
+     "t": "Setting an agenda – English at Work",
+     "c": "BBC Learning English",
+     "len": "3:40"
+    }
+   ],
+   "drill": "audio/drill-open.mp3",
+   "drillLen": 74
+  },
+  {
+   "id": "smalltalk",
+   "name": "会前寒暄",
+   "en": "Small talk",
+   "tip": "等人入会的 1 分钟最尴尬，准备两句轻松的话。",
+   "phrases": [
+    {
+     "en": "[[How's your week going]] so far?",
+     "zh": "这周过得怎么样？",
+     "core": true,
+     "a": "audio/f-2b23bbe724.mp3"
+    },
+    {
+     "en": "[[Did you get up to anything]] nice at the weekend?",
+     "zh": "周末有做什么好玩的吗？",
+     "core": true,
+     "a": "audio/f-544ae7afce.mp3"
+    },
+    {
+     "en": "[[Good to see you all]], it's been a while.",
+     "zh": "很高兴见到大家，好久没碰了。",
+     "core": true,
+     "a": "audio/f-4ff523c9bb.mp3"
+    },
+    {
+     "en": "[[Busy week?]] Same here, it's been non-stop.",
+     "zh": "这周很忙？我也是，一直没停。",
+     "a": "audio/f-e349b95eb8.mp3"
+    },
+    {
+     "en": "[[How was the trip back]] from Singapore?",
+     "zh": "从新加坡回来路上还顺利吗？",
+     "a": "audio/f-5f8c83fe18.mp3"
+    },
+    {
+     "en": "[[I hear congratulations are in order]]!",
+     "zh": "听说要恭喜你了！",
+     "a": "audio/f-52d24e0a49.mp3"
+    },
+    {
+     "en": "[[Grab a coffee]], we'll start in a minute.",
+     "zh": "先拿杯咖啡，我们一分钟后开始。",
+     "a": "audio/f-8b80f169ed.mp3"
+    },
+    {
+     "en": "[[Is it still raining]] over there?",
+     "zh": "你那边还在下雨吗？",
+     "a": "audio/f-04cc3344c1.mp3"
+    },
+    {
+     "en": "[[Anyone doing anything]] for the holidays?",
+     "zh": "大家假期有什么安排吗？",
+     "a": "audio/f-d4646acdb9.mp3"
+    },
+    {
+     "en": "[[Right, I think that's everyone]]. Let's kick off.",
+     "zh": "好，人应该到齐了，我们开始。",
+     "a": "audio/f-ecfec8f9dc.mp3"
+    }
+   ],
+   "yt": [
+    {
+     "id": "L0wye4RzMJk",
+     "t": "Successful English Small Talk at Work",
+     "c": "Speak Confident English",
+     "len": "11:44"
+    },
+    {
+     "id": "8vPXIsAqmjg",
+     "t": "100 Small Talk Questions and Answers - Real English Conversation",
+     "c": "English with Lucy",
+     "len": "30:44"
+    }
+   ],
+   "drill": "audio/drill-smalltalk.mp3",
+   "drillLen": 59
+  },
+  {
+   "id": "online",
+   "name": "线上会议状况",
+   "en": "Call hiccups",
+   "tip": "断网、静音、共享屏幕：线上会议必备救场句。",
+   "phrases": [
+    {
+     "en": "[[You're on mute]], Tom.",
+     "zh": "Tom，你静音了。",
+     "core": true,
+     "a": "audio/f-56dac0ae52.mp3"
+    },
+    {
+     "en": "[[Can you see my screen?]]",
+     "zh": "能看到我的屏幕吗？",
+     "core": true,
+     "a": "audio/f-a816139b7a.mp3"
+    },
+    {
+     "en": "[[Sorry, my connection is a bit unstable]], I'll turn my camera off.",
+     "zh": "抱歉网络不太稳，我先关掉摄像头。",
+     "core": true,
+     "a": "audio/f-8caf4d0a17.mp3"
+    },
+    {
+     "en": "[[You froze for a second]]. Could you repeat the last part?",
+     "zh": "你卡了一下，能重复最后那部分吗？",
+     "a": "audio/f-4d836e087c.mp3"
+    },
+    {
+     "en": "[[I think we lost Sarah]]. Let's give her a moment.",
+     "zh": "Sarah 好像掉线了，等她一下。",
+     "a": "audio/f-27a7e984ff.mp3"
+    },
+    {
+     "en": "[[Bear with me]], I'm just pulling up the file.",
+     "zh": "稍等，我在找文件。",
+     "a": "audio/f-c8230f6786.mp3"
+    },
+    {
+     "en": "[[There's a bit of an echo]]. Could whoever's not speaking go on mute?",
+     "zh": "有点回音，不讲话的同事能静音一下吗？",
+     "a": "audio/f-2d780d05b2.mp3"
+    },
+    {
+     "en": "[[Let me stop sharing]] and come back to you.",
+     "zh": "我先停止共享，回到你这边。",
+     "a": "audio/f-54f82c602e.mp3"
+    },
+    {
+     "en": "[[I'll drop the link in the chat]].",
+     "zh": "我把链接发到聊天框里。",
+     "a": "audio/f-3c272e5160.mp3"
+    },
+    {
+     "en": "[[Sorry, I was talking on mute]]!",
+     "zh": "抱歉，我刚刚一直在静音状态说话！",
+     "a": "audio/f-5f90df2df4.mp3"
+    }
+   ],
+   "yt": [
+    {
+     "id": "QOUOsneeB-w",
+     "t": "Speak More Confidently in English Meetings (36 Phrases You Can Use)",
+     "c": "Learn English with Harry",
+     "len": "19:29"
+    },
+    {
+     "id": "LQxYLLdixQo",
+     "t": "Business English for Video Calls and Meetings",
+     "c": "High Level Listening",
+     "len": "32:30"
+    }
+   ],
+   "drill": "audio/drill-online.mp3",
+   "drillLen": 69
+  },
+  {
+   "id": "update",
+   "name": "同步进度",
+   "en": "Status update",
+   "tip": "结构：结论 → 进展 → 下一步，三句说完。",
+   "phrases": [
+    {
+     "en": "[[Short version:]] we're [[on track]] for Friday.",
+     "zh": "简单说：周五能按时交。",
+     "core": true,
+     "yt": true,
+     "a": "audio/f-b30af15d62.mp3"
+    },
+    {
+     "en": "We've [[wrapped up]] the design, and we're [[halfway through]] testing.",
+     "zh": "设计已经收尾，测试做了一半。",
+     "core": true,
+     "yt": true,
+     "a": "audio/f-eb9b023144.mp3"
+    },
+    {
+     "en": "[[Next up is]] the client review on Thursday.",
+     "zh": "下一步是周四的客户评审。",
+     "core": true,
+     "a": "audio/f-94e5b86105.mp3"
+    },
+    {
+     "en": "[[Nothing major to report]] this week.",
+     "zh": "这周没有大的变化。",
+     "a": "audio/f-9c72f6d470.mp3"
+    },
+    {
+     "en": "We're [[slightly behind]], but nothing we can't recover.",
+     "zh": "进度稍慢，但追得回来。",
+     "yt": true,
+     "a": "audio/f-bb6441313c.mp3"
+    },
+    {
+     "en": "I'll [[keep it brief]] since we're short on time.",
+     "zh": "时间紧，我简短说。",
+     "a": "audio/f-1de8e264dd.mp3"
+    },
+    {
+     "en": "We're [[well ahead of schedule]] on the backend.",
+     "zh": "后端进度远超预期。",
+     "yt": true,
+     "a": "audio/f-954c86deed.mp3"
+    },
+    {
+     "en": "We're [[mostly on track]], but we're [[running into an issue]] with the data feed.",
+     "zh": "基本按计划，但数据接入遇到点问题。",
+     "yt": true,
+     "a": "audio/f-a970ec5621.mp3"
+    },
+    {
+     "en": "[[Let me fill you in on]] the latest.",
+     "zh": "我给你同步一下最新情况。",
+     "yt": true,
+     "a": "audio/f-45f8e4c5c3.mp3"
+    },
+    {
+     "en": "[[Our next steps are]] to finish QA and get sign-off.",
+     "zh": "接下来是完成测试并拿到确认。",
+     "yt": true,
+     "a": "audio/f-f8c2ac0c3b.mp3"
+    }
+   ],
+   "video": "video/update.mp4",
+   "poster": "video/update.jpg",
+   "yt": [
+    {
+     "id": "-5q6tNovay8",
+     "t": "How to Give a Project Update in English at Work",
+     "c": "Speak Confident English",
+     "len": "15:23"
+    },
+    {
+     "id": "Wb6Oc1_SdJw",
+     "t": "Business English B1–B2: Participating in meetings 1",
+     "c": "Elena Adamova",
+     "len": "3:41"
+    }
+   ],
+   "drill": "audio/drill-update.mp3",
+   "drillLen": 74
+  },
+  {
+   "id": "risk",
+   "name": "提示风险",
+   "en": "Flagging a risk",
+   "tip": "先点出风险，再给影响，最后给建议，不要只抛问题。",
+   "phrases": [
+    {
+     "en": "I want to [[flag something early]] so it doesn't [[catch us off guard]].",
+     "zh": "我想早点提出一个问题，免得之后措手不及。",
+     "core": true,
+     "a": "audio/f-c63ebc69b9.mp3"
+    },
+    {
+     "en": "[[If this slips]], it'll [[push the whole timeline back]] by a week.",
+     "zh": "如果这个延期，整个排期会推后一周。",
+     "core": true,
+     "a": "audio/f-2aa5196449.mp3"
+    },
+    {
+     "en": "[[My suggestion would be to]] lock the scope now.",
+     "zh": "我的建议是现在就把范围锁定。",
+     "core": true,
+     "a": "audio/f-42cb056460.mp3"
+    },
+    {
+     "en": "This is something [[we need to keep an eye on]].",
+     "zh": "这一点我们需要持续关注。",
+     "a": "audio/f-daf88b27ed.mp3"
+    },
+    {
+     "en": "[[It's not a blocker yet]], but it could become one.",
+     "zh": "现在还不算卡点，但可能会变成卡点。",
+     "a": "audio/f-908b977289.mp3"
+    },
+    {
+     "en": "[[I'd rather raise it now]] than be sorry later.",
+     "zh": "宁可现在提，也别事后后悔。",
+     "yt": true,
+     "a": "audio/f-02ffab8d2e.mp3"
+    },
+    {
+     "en": "[[It's not serious at the moment]], but [[it could affect the deadline]].",
+     "zh": "目前不严重，但可能影响截止时间。",
+     "yt": true,
+     "a": "audio/f-f68dcab324.mp3"
+    },
+    {
+     "en": "[[I'm concerned that]] we may not meet the deadline.",
+     "zh": "我担心我们赶不上截止时间。",
+     "yt": true,
+     "a": "audio/f-73790323a6.mp3"
+    },
+    {
+     "en": "[[The biggest risk here is]] the vendor dependency.",
+     "zh": "这里最大的风险是对供应商的依赖。",
+     "a": "audio/f-5f2abb6ea4.mp3"
+    },
+    {
+     "en": "[[What can we do to prevent this]] from happening again?",
+     "zh": "怎么避免这种情况再次发生？",
+     "yt": true,
+     "a": "audio/f-8f77978fd8.mp3"
+    }
+   ],
+   "video": "video/risk.mp4",
+   "poster": "video/risk.jpg",
+   "yt": [
+    {
+     "id": "dwZb0DXcNdU",
+     "t": "Business English for Project Managers | 100 Essential Phrases & Real Meeting Conversations",
+     "c": "English express99",
+     "len": "33:09"
+    },
+    {
+     "id": "Fzi4T94QCjw",
+     "t": "5 Rules for Communicating Effectively with Executives",
+     "c": "Dr. Grace Lee",
+     "len": "10:24"
+    }
+   ],
+   "drill": "audio/drill-risk.mp3",
+   "drillLen": 78
+  },
+  {
+   "id": "ask",
+   "name": "提问与追问",
+   "en": "Asking questions",
+   "tip": "问题要具体，先说你想知道什么，再问为什么。",
+   "phrases": [
+    {
+     "en": "[[Quick question]] on the budget —",
+     "zh": "关于预算有个小问题——",
+     "core": true,
+     "a": "audio/f-ccc14862e6.mp3"
+    },
+    {
+     "en": "[[Could you walk us through]] the latest numbers?",
+     "zh": "能带我们过一下最新的数字吗？",
+     "core": true,
+     "yt": true,
+     "a": "audio/f-6d63787db4.mp3"
+    },
+    {
+     "en": "[[What are you working on]] at the moment?",
+     "zh": "你目前在忙什么？",
+     "core": true,
+     "yt": true,
+     "a": "audio/f-73929402e4.mp3"
+    },
+    {
+     "en": "[[What's driving]] the delay?",
+     "zh": "延期的主要原因是什么？",
+     "a": "audio/f-76946f932f.mp3"
+    },
+    {
+     "en": "[[How confident are we]] in that estimate?",
+     "zh": "我们对这个估算有多大把握？",
+     "a": "audio/f-854dd19278.mp3"
+    },
+    {
+     "en": "[[Do you think we can meet the deadline]]?",
+     "zh": "你觉得我们能赶上截止时间吗？",
+     "yt": true,
+     "a": "audio/f-05b600b72f.mp3"
+    },
+    {
+     "en": "[[Are we behind on every task]], or only the testing stage?",
+     "zh": "是每项都落后，还是只有测试阶段？",
+     "yt": true,
+     "a": "audio/f-2211a62ccd.mp3"
+    },
+    {
+     "en": "[[What would it take to]] get this done by Friday?",
+     "zh": "要怎样才能周五前完成？",
+     "a": "audio/f-ca3448c0fd.mp3"
+    },
+    {
+     "en": "[[Who's the best person to ask]] about this?",
+     "zh": "这个问谁最合适？",
+     "a": "audio/f-044cc1e7f9.mp3"
+    },
+    {
+     "en": "[[I'd love your input on]] this, Jack.",
+     "zh": "Jack，这个想听听你的意见。",
+     "yt": true,
+     "a": "audio/f-7bf4d5d2e6.mp3"
+    }
+   ],
+   "yt": [
+    {
+     "id": "DLFPQb4cWuo",
+     "t": "100 Common Business English Questions",
+     "c": "English with Lucy",
+     "len": "15:51"
+    },
+    {
+     "id": "XeJ03dDGlCk",
+     "t": "How to Ask Good Questions in Conversations",
+     "c": "Alexander Lyon",
+     "len": "3:48"
+    }
+   ],
+   "drill": "audio/drill-ask.mp3",
+   "drillLen": 64
+  },
+  {
+   "id": "suggest",
+   "name": "提建议",
+   "en": "Making suggestions",
+   "tip": "用问句提建议，比直接说“我们应该”更容易被接受。",
+   "phrases": [
+    {
+     "en": "[[What if we]] tried it with one team first?",
+     "zh": "要不先在一个团队试试？",
+     "core": true,
+     "yt": true,
+     "a": "audio/f-1a34ffbbff.mp3"
+    },
+    {
+     "en": "[[I'd suggest]] starting with a small change.",
+     "zh": "我建议先从小改动开始。",
+     "core": true,
+     "yt": true,
+     "a": "audio/f-3cb68daac7.mp3"
+    },
+    {
+     "en": "[[Can I make a suggestion?]]",
+     "zh": "我可以提个建议吗？",
+     "core": true,
+     "yt": true,
+     "a": "audio/f-46f1c5e6bd.mp3"
+    },
+    {
+     "en": "[[How about]] we split the work by region?",
+     "zh": "要不按区域分工？",
+     "a": "audio/f-cab42fde60.mp3"
+    },
+    {
+     "en": "[[Let's try it for a month and see how it works]].",
+     "zh": "先试一个月看看效果。",
+     "yt": true,
+     "a": "audio/f-4c581397e2.mp3"
+    },
+    {
+     "en": "[[Let's treat it as a trial]], not a final solution.",
+     "zh": "把它当作试点，而不是最终方案。",
+     "yt": true,
+     "a": "audio/f-8d18850e8f.mp3"
+    },
+    {
+     "en": "[[It might be worth]] checking with legal first.",
+     "zh": "也许值得先跟法务确认一下。",
+     "a": "audio/f-7388327cf0.mp3"
+    },
+    {
+     "en": "[[I'd recommend]] delaying it by one week.",
+     "zh": "我建议推迟一周。",
+     "yt": true,
+     "a": "audio/f-4bfc7b70b1.mp3"
+    },
+    {
+     "en": "[[One option could be to]] outsource the design.",
+     "zh": "一个选项是把设计外包。",
+     "a": "audio/f-d7def022dc.mp3"
+    },
+    {
+     "en": "[[I'd rather]] start small [[than]] commit to a big project too early.",
+     "zh": "我宁愿先小步走，也不要太早投入大项目。",
+     "yt": true,
+     "a": "audio/f-76c09d8834.mp3"
+    }
+   ],
+   "yt": [
+    {
+     "id": "jCYLhRKMk8A",
+     "t": "Business English Meetings: Responding to Suggestions",
+     "c": "Business English Pod",
+     "len": "10:51"
+    },
+    {
+     "id": "18nwywmeCH0",
+     "t": "English for Business Meetings - Interactive Lesson",
+     "c": "Derek Callan",
+     "len": "11:22"
+    }
+   ],
+   "drill": "audio/drill-suggest.mp3",
+   "drillLen": 70
+  },
+  {
+   "id": "disagree",
+   "name": "委婉表达不同意见",
+   "en": "Pushing back",
+   "tip": "先认可一点，再说 but，再给替代方案。",
+   "phrases": [
+    {
+     "en": "[[I see where you're coming from]], but I'm not sure it'll work for us.",
+     "zh": "我理解你的出发点，但不确定适合我们。",
+     "core": true,
+     "a": "audio/f-1e8c886880.mp3"
+    },
+    {
+     "en": "[[Can I offer a slightly different view?]]",
+     "zh": "我可以说一个稍微不同的看法吗？",
+     "core": true,
+     "a": "audio/f-610465fc48.mp3"
+    },
+    {
+     "en": "[[What if we tried it on a smaller scale first?]]",
+     "zh": "要不先小范围试一下？",
+     "core": true,
+     "yt": true,
+     "a": "audio/f-e104211c93.mp3"
+    },
+    {
+     "en": "[[I'd push back a little]] on that.",
+     "zh": "这一点我想稍微提一下反对意见。",
+     "yt": true,
+     "a": "audio/f-a0c1563148.mp3"
+    },
+    {
+     "en": "[[That's a fair point.]] [[My concern is]] the cost.",
+     "zh": "有道理。我担心的是成本。",
+     "yt": true,
+     "a": "audio/f-5293089fe4.mp3"
+    },
+    {
+     "en": "[[I'm not fully convinced yet.]] Can you walk me through it?",
+     "zh": "我还没完全被说服，能具体讲讲吗？",
+     "a": "audio/f-ce7c0dadf9.mp3"
+    },
+    {
+     "en": "[[I see your point, but]] the client really wants April.",
+     "zh": "我明白你的意思，但客户真的想要四月。",
+     "yt": true,
+     "a": "audio/f-2ea5c25b7f.mp3"
+    },
+    {
+     "en": "[[I understand your point, but I'm not sure]] that's the best option right now.",
+     "zh": "我理解，但不确定这是目前最好的选择。",
+     "yt": true,
+     "a": "audio/f-c374987c3f.mp3"
+    },
+    {
+     "en": "Hmm, [[I'm not sure about that]]. Can we look at the numbers again?",
+     "zh": "嗯，这个我不太确定，能再看一下数字吗？",
+     "yt": true,
+     "a": "audio/f-705f8cc401.mp3"
+    },
+    {
+     "en": "[[I'm with you on]] the goal, [[just not]] the timing.",
+     "zh": "目标我同意，只是时间点不同意。",
+     "a": "audio/f-86589b8de8.mp3"
+    }
+   ],
+   "video": "video/disagree.mp4",
+   "poster": "video/disagree.jpg",
+   "yt": [
+    {
+     "id": "F5h3tLtgVrI",
+     "t": "Disagreeing – English at Work",
+     "c": "BBC Learning English",
+     "len": "3:59"
+    },
+    {
+     "id": "xaATRvmu3Ms",
+     "t": "Sound Polite, Professional & Helpful at Work",
+     "c": "mmmEnglish",
+     "len": "15:54"
+    }
+   ],
+   "drill": "audio/drill-disagree.mp3",
+   "drillLen": 81
+  },
+  {
+   "id": "jump",
+   "name": "插话与接话",
+   "en": "Jumping in",
+   "tip": "母语者语速快，插话要有一个“抢话启动词”。",
+   "phrases": [
+    {
+     "en": "[[Sorry to jump in]], but just on that point —",
+     "zh": "抱歉插一句，就这一点——",
+     "core": true,
+     "yt": true,
+     "a": "audio/f-95cffc26e0.mp3"
+    },
+    {
+     "en": "[[Building on what]] Sarah said,",
+     "zh": "接着 Sarah 刚才说的，",
+     "core": true,
+     "yt": true,
+     "a": "audio/f-210f5eae53.mp3"
+    },
+    {
+     "en": "[[Can I just add something quickly?]]",
+     "zh": "我可以快速补充一点吗？",
+     "core": true,
+     "yt": true,
+     "a": "audio/f-2f5bc44fdc.mp3"
+    },
+    {
+     "en": "Sorry, [[go ahead]] — you finish first.",
+     "zh": "抱歉，你先说完。",
+     "a": "audio/f-8f08ca00a7.mp3"
+    },
+    {
+     "en": "[[Just to come back to]] your earlier point,",
+     "zh": "回到你刚才那个点，",
+     "a": "audio/f-664ebc9b38.mp3"
+    },
+    {
+     "en": "That [[ties in with]] what we discussed last week.",
+     "zh": "这和我们上周讨论的有关。",
+     "a": "audio/f-445e6950c2.mp3"
+    },
+    {
+     "en": "[[Can I jump in here for a second?]]",
+     "zh": "我能插一句吗？",
+     "yt": true,
+     "a": "audio/f-314503ee56.mp3"
+    },
+    {
+     "en": "Sorry, [[can I come in here?]]",
+     "zh": "抱歉，我能说两句吗？",
+     "yt": true,
+     "a": "audio/f-6b6aeeb1cd.mp3"
+    },
+    {
+     "en": "Sorry, [[can I just finish this point?]]",
+     "zh": "抱歉，我能先把这点说完吗？",
+     "yt": true,
+     "a": "audio/f-3dd92f644e.mp3"
+    },
+    {
+     "en": "[[Sorry to interrupt, but]] could I add something?",
+     "zh": "抱歉打断，我能补充一点吗？",
+     "yt": true,
+     "a": "audio/f-2658a13504.mp3"
+    }
+   ],
+   "video": "video/jump.mp4",
+   "poster": "video/jump.jpg",
+   "yt": [
+    {
+     "id": "LAGLxkrsUxM",
+     "t": "Conversation Skills: Interrupting politely in English",
+     "c": "English with Emma · engVid",
+     "len": "11:33"
+    },
+    {
+     "id": "4V21SWg1V9Q",
+     "t": "How to Interrupt Politely in English (Without Sounding Rude!)",
+     "c": "Learn English with Harry",
+     "len": "19:11"
+    }
+   ],
+   "drill": "audio/drill-jump.mp3",
+   "drillLen": 58
+  },
+  {
+   "id": "clarify",
+   "name": "没听懂与确认",
+   "en": "Clarifying",
+   "tip": "没听懂不丢人，丢人的是会后做错。用复述代替“Pardon?”。",
+   "phrases": [
+    {
+     "en": "Sorry, could you say that again? [[You cut out]] for a second.",
+     "zh": "抱歉能再说一遍吗？刚才信号断了一下。",
+     "core": true,
+     "a": "audio/f-696fb99d4d.mp3"
+    },
+    {
+     "en": "[[Just so I'm clear]], you mean we move it to Q2?",
+     "zh": "我确认一下，你的意思是挪到第二季度？",
+     "core": true,
+     "yt": true,
+     "a": "audio/f-2a204e575b.mp3"
+    },
+    {
+     "en": "When you say 'soon', [[roughly what timeframe are we talking]]?",
+     "zh": "你说“尽快”，大概是什么时间范围？",
+     "core": true,
+     "a": "audio/f-9751d7e56b.mp3"
+    },
+    {
+     "en": "[[Could you give me an example?]]",
+     "zh": "能举个例子吗？",
+     "a": "audio/f-c210edb9e8.mp3"
+    },
+    {
+     "en": "[[I'm not sure I followed]] the last part.",
+     "zh": "最后那部分我没太跟上。",
+     "a": "audio/f-29983b2ba6.mp3"
+    },
+    {
+     "en": "[[Let me play that back]] to make sure I've got it.",
+     "zh": "我复述一遍，确保没理解错。",
+     "a": "audio/f-85a25f6998.mp3"
+    },
+    {
+     "en": "[[Just to make sure I understand]], are you saying everyone will use the new system?",
+     "zh": "确认一下，你是说所有人都用新系统？",
+     "yt": true,
+     "a": "audio/f-17a12d8f82.mp3"
+    },
+    {
+     "en": "[[Just to clarify]], if testing is done by Friday, do we keep the original plan?",
+     "zh": "澄清一下，如果周五测完，我们还按原计划？",
+     "yt": true,
+     "a": "audio/f-a2c5efa480.mp3"
+    },
+    {
+     "en": "[[Is Thursday a firm deadline]]?",
+     "zh": "周四是硬性截止吗？",
+     "yt": true,
+     "a": "audio/f-d24fe43a45.mp3"
+    },
+    {
+     "en": "[[What do you mean by]] 'phase two'?",
+     "zh": "你说的“第二阶段”具体指什么？",
+     "a": "audio/f-5b24554d4f.mp3"
+    }
+   ],
+   "video": "video/clarify.mp4",
+   "poster": "video/clarify.jpg",
+   "yt": [
+    {
+     "id": "ENCnqouZgyQ",
+     "t": "925 English Lesson 24: Asking for Clarification",
+     "c": "Business English Pod",
+     "len": "8:37"
+    },
+    {
+     "id": "dWjJNK2uW9E",
+     "t": "Learn English Correctly: Asking for Clarification",
+     "c": "ESLgold.com",
+     "len": "4:09"
+    }
+   ],
+   "drill": "audio/drill-clarify.mp3",
+   "drillLen": 75
+  },
+  {
+   "id": "park",
+   "name": "把话题往后放",
+   "en": "Parking a topic",
+   "tip": "会议跑题时最体现掌控力的一句话。",
+   "phrases": [
+    {
+     "en": "Good point. [[Let's take that offline]].",
+     "zh": "好问题，我们会后单独聊。",
+     "core": true,
+     "a": "audio/f-31f0e01c5b.mp3"
+    },
+    {
+     "en": "[[Can we park that for now]] and [[come back to it at the end]]?",
+     "zh": "这个先放一放，最后再回来讨论？",
+     "core": true,
+     "a": "audio/f-af9ef5df91.mp3"
+    },
+    {
+     "en": "[[I'm conscious of time]], so let's move on.",
+     "zh": "考虑到时间，我们继续下一项。",
+     "core": true,
+     "a": "audio/f-508ded7fa9.mp3"
+    },
+    {
+     "en": "[[That deserves its own meeting]].",
+     "zh": "这个值得单独开个会。",
+     "a": "audio/f-0bf85daf58.mp3"
+    },
+    {
+     "en": "[[Let me note that down]] so we don't lose it.",
+     "zh": "我先记下来，免得忘了。",
+     "a": "audio/f-4fceb719ed.mp3"
+    },
+    {
+     "en": "[[We're going a bit off track]] here.",
+     "zh": "我们有点跑题了。",
+     "a": "audio/f-891e0e2328.mp3"
+    },
+    {
+     "en": "Good point, but [[let's table it]] until the next meeting.",
+     "zh": "好问题，但先放到下次会议。",
+     "yt": true,
+     "a": "audio/f-b7f17c38e9.mp3"
+    },
+    {
+     "en": "[[Let's not get too far off topic]].",
+     "zh": "别跑题太远。",
+     "yt": true,
+     "a": "audio/f-4c0cd36891.mp3"
+    },
+    {
+     "en": "[[For now, let's focus on]] the customer feedback.",
+     "zh": "现在先聚焦客户反馈。",
+     "yt": true,
+     "a": "audio/f-24b740cd03.mp3"
+    },
+    {
+     "en": "[[Let's add it to our follow-up list]].",
+     "zh": "把它加到待跟进清单里。",
+     "yt": true,
+     "a": "audio/f-e8c72aa530.mp3"
+    }
+   ],
+   "video": "video/park.mp4",
+   "poster": "video/park.jpg",
+   "yt": [
+    {
+     "id": "vA-E7ryacmI",
+     "t": "Chair a Meeting in English – Useful English Phrases for Meetings",
+     "c": "",
+     "len": "20:19"
+    },
+    {
+     "id": "SSFVQ0sMsek",
+     "t": "How to Speak with Confidence in Meetings",
+     "c": "Kara Ronin",
+     "len": "8:34"
+    }
+   ],
+   "drill": "audio/drill-park.mp3",
+   "drillLen": 66
+  },
+  {
+   "id": "data",
+   "name": "讲数据",
+   "en": "Talking numbers",
+   "tip": "先说方向（涨/跌），再说幅度，最后说原因。",
+   "phrases": [
+    {
+     "en": "We're [[a bit down on last week]], [[mainly on]] volume.",
+     "zh": "比上周略降，主要是量的问题。",
+     "core": true,
+     "a": "audio/f-bb87bdaa96.mp3"
+    },
+    {
+     "en": "Conversion is [[up about fifteen percent month on month]].",
+     "zh": "转化率环比涨了约 15%。",
+     "core": true,
+     "a": "audio/f-9fc848d0ad.mp3"
+    },
+    {
+     "en": "[[The dip is mostly seasonal]], so I'm not too worried.",
+     "zh": "下滑主要是季节性的，不太担心。",
+     "core": true,
+     "a": "audio/f-ac197ca302.mp3"
+    },
+    {
+     "en": "It's [[roughly flat]] compared to last quarter.",
+     "zh": "和上季度基本持平。",
+     "a": "audio/f-6d379bf3c1.mp3"
+    },
+    {
+     "en": "[[That number looks off]]. Let me double-check it.",
+     "zh": "这个数字看着不对，我再核对一下。",
+     "a": "audio/f-4610106458.mp3"
+    },
+    {
+     "en": "[[The headline here is that]] costs are under control.",
+     "zh": "这里的核心结论是成本可控。",
+     "a": "audio/f-e4c8f0f89e.mp3"
+    },
+    {
+     "en": "[[Let's take a look at]] last month's sales results.",
+     "zh": "我们看一下上个月的销售结果。",
+     "yt": true,
+     "a": "audio/f-cb2b9223f4.mp3"
+    },
+    {
+     "en": "Sales [[peaked in]] March and [[levelled off]] after that.",
+     "zh": "销售在三月达到峰值，之后趋于平稳。",
+     "a": "audio/f-e8419e6507.mp3"
+    },
+    {
+     "en": "[[What's behind]] the jump in returns?",
+     "zh": "退货激增背后是什么原因？",
+     "a": "audio/f-b61b02eae2.mp3"
+    },
+    {
+     "en": "[[Let's summarize what we know and what still needs checking]].",
+     "zh": "总结一下已知的和还需核实的。",
+     "yt": true,
+     "a": "audio/f-ee9c144bf2.mp3"
+    }
+   ],
+   "video": "video/data.mp4",
+   "poster": "video/data.jpg",
+   "yt": [
+    {
+     "id": "e4kYvMEQU3w",
+     "t": "Describe Trends in Business English – Statistics, Sales and Market Trends",
+     "c": "Oxford Online English",
+     "len": "15:25"
+    },
+    {
+     "id": "L0Mr-O9AGmw",
+     "t": "Presenting business information using charts and graphs",
+     "c": "ABC Australia",
+     "len": "10:13"
+    }
+   ],
+   "drill": "audio/drill-data.mp3",
+   "drillLen": 77
+  },
+  {
+   "id": "deadline",
+   "name": "截止时间与资源",
+   "en": "Deadlines & bandwidth",
+   "tip": "答应之前先看容量；拒绝要给替代方案。",
+   "phrases": [
+    {
+     "en": "[[When can we expect]] the final report?",
+     "zh": "最终报告预计什么时候能给？",
+     "core": true,
+     "yt": true,
+     "a": "audio/f-9d1e512b87.mp3"
+    },
+    {
+     "en": "[[Would it be possible to extend the deadline]] by two days?",
+     "zh": "截止时间能延两天吗？",
+     "core": true,
+     "yt": true,
+     "a": "audio/f-6aff2788ee.mp3"
+    },
+    {
+     "en": "[[I don't have the bandwidth]] this week, but I could start on Monday.",
+     "zh": "这周没精力了，但周一可以开始。",
+     "core": true,
+     "a": "audio/f-1b1a809b5e.mp3"
+    },
+    {
+     "en": "[[I'm running behind schedule]] on this one.",
+     "zh": "这件事我进度落后了。",
+     "yt": true,
+     "a": "audio/f-edba0aa589.mp3"
+    },
+    {
+     "en": "[[That's a tight turnaround]], but we'll make it work.",
+     "zh": "时间很紧，但我们会想办法。",
+     "a": "audio/f-5b6e315b26.mp3"
+    },
+    {
+     "en": "[[If we add this, something else has to give]].",
+     "zh": "加了这个，别的就得让一让。",
+     "a": "audio/f-d7f2bcd89f.mp3"
+    },
+    {
+     "en": "[[Which is the priority]]: speed or quality?",
+     "zh": "优先级是速度还是质量？",
+     "a": "audio/f-43687e7d61.mp3"
+    },
+    {
+     "en": "[[Can we do this with our current team]]?",
+     "zh": "现有团队能做吗？",
+     "yt": true,
+     "a": "audio/f-2e80ed18b9.mp3"
+    },
+    {
+     "en": "[[Realistically]], we're looking at end of the month.",
+     "zh": "现实点说，大概要到月底。",
+     "a": "audio/f-0a5cdeb101.mp3"
+    },
+    {
+     "en": "[[Let's check what's realistic]] before we commit.",
+     "zh": "承诺之前先看看什么是现实可行的。",
+     "yt": true,
+     "a": "audio/f-66a67e71af.mp3"
+    }
+   ],
+   "yt": [
+    {
+     "id": "e2am61_sfho",
+     "t": "How to Politely Say \"NO\" at Work Without Sounding Rude",
+     "c": "",
+     "len": "17:39"
+    },
+    {
+     "id": "8USGkv6Je_s",
+     "t": "How to Say \"NO\" at Work Politely (Without Sounding Rude)",
+     "c": "",
+     "len": "8:10"
+    }
+   ],
+   "drill": "audio/drill-deadline.mp3",
+   "drillLen": 74
+  },
+  {
+   "id": "decide",
+   "name": "推动决定",
+   "en": "Reaching a decision",
+   "tip": "讨论够了就要收：给选项 → 定一个 → 说出来。",
+   "phrases": [
+    {
+     "en": "[[What are our options]]?",
+     "zh": "我们有哪些选项？",
+     "core": true,
+     "yt": true,
+     "a": "audio/f-318a1d3f02.mp3"
+    },
+    {
+     "en": "[[Let's go with option two]].",
+     "zh": "就选方案二。",
+     "core": true,
+     "yt": true,
+     "a": "audio/f-6e06ccf7ff.mp3"
+    },
+    {
+     "en": "[[Let's compare both options before we decide]].",
+     "zh": "决定前先比较一下两个方案。",
+     "core": true,
+     "yt": true,
+     "a": "audio/f-ad8b2bc22f.mp3"
+    },
+    {
+     "en": "[[Are we all aligned on]] this?",
+     "zh": "这点大家都达成一致了吗？",
+     "a": "audio/f-00a71e7b39.mp3"
+    },
+    {
+     "en": "[[Can we get a decision on this today]]?",
+     "zh": "今天能把这个定下来吗？",
+     "a": "audio/f-f1a63c9a0b.mp3"
+    },
+    {
+     "en": "[[Then let's move forward with that plan]].",
+     "zh": "那就按这个方案推进。",
+     "yt": true,
+     "a": "audio/f-9a1258a618.mp3"
+    },
+    {
+     "en": "[[Does anyone feel strongly]] either way?",
+     "zh": "有人对此有强烈意见吗？",
+     "a": "audio/f-1d970baeb1.mp3"
+    },
+    {
+     "en": "[[Who needs to sign off on]] this?",
+     "zh": "这个需要谁签字确认？",
+     "yt": true,
+     "a": "audio/f-f070a87886.mp3"
+    },
+    {
+     "en": "[[Let's make our priorities clear]].",
+     "zh": "我们把优先级说清楚。",
+     "yt": true,
+     "a": "audio/f-6b82b03b6a.mp3"
+    },
+    {
+     "en": "[[I think we have enough to make a call]].",
+     "zh": "我觉得信息够了，可以拍板了。",
+     "a": "audio/f-c108b9f9b3.mp3"
+    }
+   ],
+   "yt": [
+    {
+     "id": "oBcnDbE9cEw",
+     "t": "How to Speak English in Business Meetings | From Joining the Meeting to Making a Decision",
+     "c": "Business English For Success",
+     "len": "54:19"
+    },
+    {
+     "id": "Upn7RNcmJWw",
+     "t": "Business English Vocabulary - Talking about Decisions",
+     "c": "Derek Callan",
+     "len": "4:26"
+    }
+   ],
+   "drill": "audio/drill-decide.mp3",
+   "drillLen": 56
+  },
+  {
+   "id": "credit",
+   "name": "认可与感谢",
+   "en": "Giving credit",
+   "tip": "会上点名认可同事，是外企里最被低估的影响力。",
+   "phrases": [
+    {
+     "en": "[[Big thanks to]] Priya for pulling this together.",
+     "zh": "非常感谢 Priya 把这些整合起来。",
+     "core": true,
+     "a": "audio/f-4c6dbd398e.mp3"
+    },
+    {
+     "en": "[[I'd just like to recognize]] the ops team for keeping things steady.",
+     "zh": "我想特别肯定运营团队，让一切保持稳定。",
+     "core": true,
+     "yt": true,
+     "a": "audio/f-85c54ed676.mp3"
+    },
+    {
+     "en": "[[Good shout]], Ben. Let's do that.",
+     "zh": "Ben 好主意，就这么办。",
+     "core": true,
+     "a": "audio/f-42356db931.mp3"
+    },
+    {
+     "en": "[[That's really helpful]], thanks.",
+     "zh": "这很有帮助，谢谢。",
+     "a": "audio/f-2ab537f3f0.mp3"
+    },
+    {
+     "en": "[[Credit where it's due]]: this was all Mark's idea.",
+     "zh": "功劳要说清楚：这完全是 Mark 的主意。",
+     "a": "audio/f-104ca3e688.mp3"
+    },
+    {
+     "en": "[[You made my life a lot easier]] with that template.",
+     "zh": "那个模板让我轻松多了。",
+     "a": "audio/f-72e005f0a7.mp3"
+    },
+    {
+     "en": "[[Let's make sure that positive result is included]] in our summary.",
+     "zh": "确保把这个好结果写进总结。",
+     "yt": true,
+     "a": "audio/f-1e4d4aa212.mp3"
+    },
+    {
+     "en": "[[Thanks for flagging that]].",
+     "zh": "谢谢你提出来。",
+     "a": "audio/f-973888f5fa.mp3"
+    },
+    {
+     "en": "[[I really appreciate you jumping on this]] so quickly.",
+     "zh": "非常感谢你这么快就接手了。",
+     "a": "audio/f-2b934a6728.mp3"
+    },
+    {
+     "en": "[[Great work, everyone]]. This was a big push.",
+     "zh": "大家辛苦了，这次真的很拼。",
+     "a": "audio/f-0dd1d21103.mp3"
+    }
+   ],
+   "yt": [
+    {
+     "id": "mNqUWyACoxI",
+     "t": "19 Ways To Say Thank You & Show Your Appreciation",
+     "c": "Derek Callan",
+     "len": "7:38"
+    },
+    {
+     "id": "XZ7a9hnWMHg",
+     "t": "How to Praise Staff At Work - Show Your Appreciation to Your Team",
+     "c": "Enhance.training",
+     "len": "7:26"
+    }
+   ],
+   "drill": "audio/drill-credit.mp3",
+   "drillLen": 69
+  },
+  {
+   "id": "close",
+   "name": "确认下一步与收尾",
+   "en": "Wrapping up",
+   "tip": "最后 3 分钟：谁 + 做什么 + 什么时候。",
+   "phrases": [
+    {
+     "en": "[[So, to recap]]: Tom [[owns]] the deck, I'll [[follow up with]] legal.",
+     "zh": "总结一下：Tom 负责 PPT，我跟进法务。",
+     "core": true,
+     "yt": true,
+     "a": "audio/f-7953914ba7.mp3"
+    },
+    {
+     "en": "[[Can we agree on a deadline]] for that?",
+     "zh": "这个能定一个截止时间吗？",
+     "core": true,
+     "a": "audio/f-77b7ec1799.mp3"
+    },
+    {
+     "en": "[[I'll send round a summary]] after the call.",
+     "zh": "会后我发一份纪要。",
+     "core": true,
+     "yt": true,
+     "a": "audio/f-d7fe532ec3.mp3"
+    },
+    {
+     "en": "[[Anything else before we wrap up?]]",
+     "zh": "结束前还有其他事吗？",
+     "yt": true,
+     "a": "audio/f-2cd71cb492.mp3"
+    },
+    {
+     "en": "Let's [[reconvene]] next Tuesday.",
+     "zh": "我们下周二再碰。",
+     "a": "audio/f-38b2bfd416.mp3"
+    },
+    {
+     "en": "[[Thanks, everyone. Good discussion.]]",
+     "zh": "谢谢大家，讨论得很好。",
+     "a": "audio/f-b9d0cd35b4.mp3"
+    },
+    {
+     "en": "[[Before we finish, let's quickly review]] the action points.",
+     "zh": "结束前快速过一下待办事项。",
+     "yt": true,
+     "a": "audio/f-4b539ed8d1.mp3"
+    },
+    {
+     "en": "[[Just to confirm]], we're using the new supplier and keeping the original deadline.",
+     "zh": "确认一下：我们用新供应商，保持原截止时间。",
+     "yt": true,
+     "a": "audio/f-e2e5867fc7.mp3"
+    },
+    {
+     "en": "[[If there's nothing else, I think we can wrap up]].",
+     "zh": "如果没别的事，我们就结束吧。",
+     "yt": true,
+     "a": "audio/f-0f2b9d6fd6.mp3"
+    },
+    {
+     "en": "[[That covers it for today]]. Thanks for coming.",
+     "zh": "今天就到这里，谢谢参加。",
+     "yt": true,
+     "a": "audio/f-b984f2a76d.mp3"
+    }
+   ],
+   "video": "video/close.mp4",
+   "poster": "video/close.jpg",
+   "yt": [
+    {
+     "id": "cEmG2lhNseQ",
+     "t": "Meeting English: Action Points and Wrapping Up",
+     "c": "Business English Pod",
+     "len": "13:55"
+    },
+    {
+     "id": "2fA836LFytg",
+     "t": "Business English: Participating in meetings 2",
+     "c": "Elena Adamova",
+     "len": "4:09"
+    }
+   ],
+   "drill": "audio/drill-close.mp3",
+   "drillLen": 73
+  }
+ ],
+ "dialogues": [
+  {
+   "title": "周会：进度延期了怎么说",
+   "scene": "update",
+   "lines": [
+    {
+     "s": "Manager",
+     "en": "Where are we with the onboarding flow?",
+     "zh": "新手引导流程进展到哪了？",
+     "a": "audio/m-b31ada4775.mp3"
+    },
+    {
+     "s": "You",
+     "en": "[[Short version:]] we're about three days behind.",
+     "zh": "简单说：落后大概三天。",
+     "a": "audio/f-487934c9a8.mp3"
+    },
+    {
+     "s": "Manager",
+     "en": "[[What's holding it up?]]",
+     "zh": "卡在哪里？",
+     "a": "audio/m-8e2a0efc9d.mp3"
+    },
+    {
+     "s": "You",
+     "en": "The API changes came in late, so testing got pushed. We've got a plan to [[catch up]] by Wednesday.",
+     "zh": "接口改动来得晚，测试被推迟。我们计划周三前追回来。",
+     "a": "audio/f-b62182737b.mp3"
+    },
+    {
+     "s": "Manager",
+     "en": "Okay. Flag it if anything else slips.",
+     "zh": "好，再有延期及时说。",
+     "a": "audio/m-c3f7573aea.mp3"
+    },
+    {
+     "s": "You",
+     "en": "Will do. [[I'll keep you posted.]]",
+     "zh": "好的，我随时同步。",
+     "a": "audio/f-d4a6d52cdb.mp3"
+    }
+   ],
+   "full": "audio/dialogue-0.mp3",
+   "fullLen": 22
+  },
+  {
+   "title": "评审会：委婉反对一个方案",
+   "scene": "disagree",
+   "lines": [
+    {
+     "s": "Colleague",
+     "en": "I think we should redesign the whole dashboard before launch.",
+     "zh": "我觉得上线前应该把整个看板重做。",
+     "a": "audio/m-69acc5933f.mp3"
+    },
+    {
+     "s": "You",
+     "en": "[[I see where you're coming from.]] The current one isn't perfect.",
+     "zh": "我理解，现在的版本确实不完美。",
+     "a": "audio/f-06030f386f.mp3"
+    },
+    {
+     "s": "You",
+     "en": "[[My concern is]] the timing. [[What if we]] fix the top three issues now and do the full redesign next quarter?",
+     "zh": "我担心的是时间。要不现在先修前三个问题，完整重做放下季度？",
+     "a": "audio/f-4c9dbd3322.mp3"
+    },
+    {
+     "s": "Colleague",
+     "en": "Hmm, that could work if we pick the right three.",
+     "zh": "嗯，选对三个的话可以。",
+     "a": "audio/m-e590b34163.mp3"
+    },
+    {
+     "s": "You",
+     "en": "[[Let's take that offline]] and agree on the list by Friday.",
+     "zh": "那我们会后聊，周五前定清单。",
+     "a": "audio/f-37c14e0258.mp3"
+    }
+   ],
+   "full": "audio/dialogue-1.mp3",
+   "fullLen": 24
+  },
+  {
+   "title": "客户会：没听清对方要求",
+   "scene": "clarify",
+   "lines": [
+    {
+     "s": "Client",
+     "en": "We'd need the assets a bit sooner, ideally before the holidays.",
+     "zh": "素材我们需要早一点，最好假期前。",
+     "a": "audio/m-a15f2086d2.mp3"
+    },
+    {
+     "s": "You",
+     "en": "Sorry, [[you cut out]] for a second. Did you say before the holidays?",
+     "zh": "抱歉刚才断了一下，您说的是假期前？",
+     "a": "audio/f-852b235431.mp3"
+    },
+    {
+     "s": "Client",
+     "en": "Yes, before the twentieth if possible.",
+     "zh": "对，最好 20 号之前。",
+     "a": "audio/m-e2bd0de869.mp3"
+    },
+    {
+     "s": "You",
+     "en": "[[Just so I'm clear:]] final assets by the twentieth, or a first draft?",
+     "zh": "我确认一下：20 号前要终稿，还是初稿？",
+     "a": "audio/f-511786ede6.mp3"
+    },
+    {
+     "s": "Client",
+     "en": "A first draft is fine.",
+     "zh": "初稿就行。",
+     "a": "audio/m-e31ab3cc58.mp3"
+    },
+    {
+     "s": "You",
+     "en": "Great, that's [[doable]]. I'll [[confirm in writing]] after the call.",
+     "zh": "好的，可以做到。会后我书面确认。",
+     "a": "audio/f-0e2a7dc5e0.mp3"
+    }
+   ],
+   "full": "audio/dialogue-2.mp3",
+   "fullLen": 25
+  },
+  {
+   "title": "跨部门会：话题跑偏拉回来",
+   "scene": "park",
+   "lines": [
+    {
+     "s": "Colleague",
+     "en": "And while we're at it, the pricing page also needs a rethink...",
+     "zh": "顺便说一下，价格页也得重新考虑……",
+     "a": "audio/m-70f293fc69.mp3"
+    },
+    {
+     "s": "You",
+     "en": "Good point, and it [[deserves its own meeting]].",
+     "zh": "好问题，这个值得单独开会。",
+     "a": "audio/f-83c8059e9a.mp3"
+    },
+    {
+     "s": "You",
+     "en": "[[I'm conscious of time]], so can we [[park it]] and come back at the end?",
+     "zh": "考虑到时间，先放一放，最后再回来？",
+     "a": "audio/f-7017594b59.mp3"
+    },
+    {
+     "s": "Colleague",
+     "en": "Sure, fair enough.",
+     "zh": "行，有道理。",
+     "a": "audio/m-268c7489b2.mp3"
+    },
+    {
+     "s": "You",
+     "en": "[[Let me note that down.]] Back to the launch plan.",
+     "zh": "我先记下。回到上线计划。",
+     "a": "audio/f-87baf5b903.mp3"
+    }
+   ],
+   "full": "audio/dialogue-3.mp3",
+   "fullLen": 19
+  },
+  {
+   "title": "开会前一分钟：寒暄暖场",
+   "scene": "smalltalk",
+   "lines": [
+    {
+     "s": "Colleague",
+     "en": "Morning! Am I the first one here?",
+     "zh": "早！我是第一个到的吗？",
+     "a": "audio/m-90e26992b7.mp3"
+    },
+    {
+     "s": "You",
+     "en": "Almost. [[How's your week going]] so far?",
+     "zh": "差不多。这周过得怎么样？",
+     "a": "audio/f-51b8007426.mp3"
+    },
+    {
+     "s": "Colleague",
+     "en": "Busy, but good. We finally shipped the new app.",
+     "zh": "忙，但挺好。新应用终于上线了。",
+     "a": "audio/m-30d3d07074.mp3"
+    },
+    {
+     "s": "You",
+     "en": "Oh nice, [[congratulations]]! That's been a long time coming.",
+     "zh": "哇，恭喜！等了好久了。",
+     "a": "audio/f-b6548324b5.mp3"
+    },
+    {
+     "s": "Colleague",
+     "en": "Tell me about it. Did you get away at the weekend?",
+     "zh": "可不是嘛。你周末出去玩了吗？",
+     "a": "audio/m-338e1fba8d.mp3"
+    },
+    {
+     "s": "You",
+     "en": "Just a quiet one, which was perfect. [[Right, I think that's everyone]]. Let's kick off.",
+     "zh": "就安静待着，挺好。好，人到齐了，开始吧。",
+     "a": "audio/f-bbbc0e39bc.mp3"
+    }
+   ],
+   "full": "audio/dialogue-4.mp3",
+   "fullLen": 24
+  },
+  {
+   "title": "线上会议：网络卡顿",
+   "scene": "online",
+   "lines": [
+    {
+     "s": "Colleague",
+     "en": "...so the main change is in the second phase, and—",
+     "zh": "……所以主要的改变在第二阶段，然后——",
+     "a": "audio/m-5f463545c1.mp3"
+    },
+    {
+     "s": "You",
+     "en": "Sorry, Raj, [[you froze for a second]]. Could you repeat the last part?",
+     "zh": "抱歉 Raj，你卡了一下，能重复最后那部分吗？",
+     "a": "audio/f-1c2ac97542.mp3"
+    },
+    {
+     "s": "Colleague",
+     "en": "Sure. Can you hear me now?",
+     "zh": "好的，现在能听到吗？",
+     "a": "audio/m-472273d657.mp3"
+    },
+    {
+     "s": "You",
+     "en": "Yes, loud and clear.",
+     "zh": "能，很清楚。",
+     "a": "audio/f-d7486401a4.mp3"
+    },
+    {
+     "s": "Colleague",
+     "en": "The main change is in phase two. [[Can you see my screen?]]",
+     "zh": "主要改变在第二阶段。能看到我的屏幕吗？",
+     "a": "audio/m-6cef567b1f.mp3"
+    },
+    {
+     "s": "You",
+     "en": "Not yet. Ah, there it is. [[Go ahead.]]",
+     "zh": "还没。啊，出来了。请继续。",
+     "a": "audio/f-2a71b895af.mp3"
+    }
+   ],
+   "full": "audio/dialogue-5.mp3",
+   "fullLen": 21
+  },
+  {
+   "title": "项目会：主动提建议",
+   "scene": "suggest",
+   "lines": [
+    {
+     "s": "Manager",
+     "en": "Adoption of the new tool is still low. Any ideas?",
+     "zh": "新工具使用率还是很低，有什么想法吗？",
+     "a": "audio/m-6b1d289826.mp3"
+    },
+    {
+     "s": "You",
+     "en": "[[Can I make a suggestion?]]",
+     "zh": "我可以提个建议吗？",
+     "a": "audio/f-46f1c5e6bd.mp3"
+    },
+    {
+     "s": "Manager",
+     "en": "Please.",
+     "zh": "请说。",
+     "a": "audio/m-257598df73.mp3"
+    },
+    {
+     "s": "You",
+     "en": "[[What if we]] ran a short demo for each team, and picked one champion per team?",
+     "zh": "要不给每个团队做个简短演示，每组选一个推动人？",
+     "a": "audio/f-40822caccb.mp3"
+    },
+    {
+     "s": "Manager",
+     "en": "I like that. How long would it take?",
+     "zh": "我喜欢这个主意。要多久？",
+     "a": "audio/m-ff0e93a369.mp3"
+    },
+    {
+     "s": "You",
+     "en": "[[Let's try it for a month and see how it works.]]",
+     "zh": "先试一个月看看效果。",
+     "a": "audio/f-4c581397e2.mp3"
+    }
+   ],
+   "full": "audio/dialogue-6.mp3",
+   "fullLen": 20
+  },
+  {
+   "title": "资源会：委婉拒绝加活",
+   "scene": "deadline",
+   "lines": [
+    {
+     "s": "Manager",
+     "en": "Could you also take on the partner report this week?",
+     "zh": "这周你能把合作方报告也接了吗？",
+     "a": "audio/m-891c0cd598.mp3"
+    },
+    {
+     "s": "You",
+     "en": "[[I'd like to help, but I don't have the bandwidth]] this week.",
+     "zh": "我很想帮忙，但这周实在没精力了。",
+     "a": "audio/f-83c251fe6b.mp3"
+    },
+    {
+     "s": "Manager",
+     "en": "It's quite urgent, though.",
+     "zh": "不过这个挺急的。",
+     "a": "audio/m-fd1e1fd9e8.mp3"
+    },
+    {
+     "s": "You",
+     "en": "Understood. [[If we add this, something else has to give.]] [[Which is the priority]]: the report or the launch deck?",
+     "zh": "明白。加了这个，别的就得让一让。哪个优先：报告还是上线 PPT？",
+     "a": "audio/f-c34d5c84fb.mp3"
+    },
+    {
+     "s": "Manager",
+     "en": "The launch deck comes first.",
+     "zh": "上线 PPT 优先。",
+     "a": "audio/m-e991187493.mp3"
+    },
+    {
+     "s": "You",
+     "en": "Then I can start the report on Monday and have it to you by Wednesday.",
+     "zh": "那我周一开始写报告，周三给你。",
+     "a": "audio/f-d2381d3da3.mp3"
+    }
+   ],
+   "full": "audio/dialogue-7.mp3",
+   "fullLen": 26
+  },
+  {
+   "title": "决策会：推动拍板",
+   "scene": "decide",
+   "lines": [
+    {
+     "s": "Colleague",
+     "en": "Option one is cheaper, but option two is faster to launch.",
+     "zh": "方案一更便宜，但方案二上线更快。",
+     "a": "audio/m-87c3c5a9da.mp3"
+    },
+    {
+     "s": "You",
+     "en": "[[Let's compare both options before we decide.]] What's the cost difference?",
+     "zh": "决定前先比较一下。成本差多少？",
+     "a": "audio/f-d905fe67a8.mp3"
+    },
+    {
+     "s": "Colleague",
+     "en": "About ten percent.",
+     "zh": "大约 10%。",
+     "a": "audio/m-e84b055ef8.mp3"
+    },
+    {
+     "s": "You",
+     "en": "And speed is our priority this quarter. [[Does anyone feel strongly]] the other way?",
+     "zh": "这季度速度优先。有人强烈反对吗？",
+     "a": "audio/f-0062cd66ba.mp3"
+    },
+    {
+     "s": "Colleague",
+     "en": "No, makes sense to me.",
+     "zh": "没有，我觉得合理。",
+     "a": "audio/m-637541304e.mp3"
+    },
+    {
+     "s": "You",
+     "en": "Great. [[Let's go with option two]]. I'll [[get sign-off]] from finance today.",
+     "zh": "好，就选方案二。我今天找财务签字。",
+     "a": "audio/f-b888c68fef.mp3"
+    }
+   ],
+   "full": "audio/dialogue-8.mp3",
+   "fullLen": 25
+  },
+  {
+   "title": "数据复盘：解释下滑",
+   "scene": "data",
+   "lines": [
+    {
+     "s": "Manager",
+     "en": "Why are sales down this month?",
+     "zh": "这个月销售为什么下滑？",
+     "a": "audio/m-da4354f874.mp3"
+    },
+    {
+     "s": "You",
+     "en": "[[The headline is that]] we're [[down about eight percent]], [[mainly on]] new customers.",
+     "zh": "核心结论是下降约 8%，主要是新客户。",
+     "a": "audio/f-cb72f16b67.mp3"
+    },
+    {
+     "s": "Manager",
+     "en": "Is that a trend?",
+     "zh": "这是趋势吗？",
+     "a": "audio/m-63c28cec9e.mp3"
+    },
+    {
+     "s": "You",
+     "en": "I don't think so. [[The dip is mostly seasonal]], and last year looked the same.",
+     "zh": "我不认为是。下滑主要是季节性的，去年也一样。",
+     "a": "audio/f-5a859c9298.mp3"
+    },
+    {
+     "s": "Manager",
+     "en": "Okay. What would help?",
+     "zh": "好。怎么改善？",
+     "a": "audio/m-50430b079e.mp3"
+    },
+    {
+     "s": "You",
+     "en": "[[I'd suggest]] moving some budget into retargeting for the next two weeks.",
+     "zh": "我建议接下来两周把部分预算转到再营销。",
+     "a": "audio/f-7221ea1ae5.mp3"
+    }
+   ],
+   "full": "audio/dialogue-9.mp3",
+   "fullLen": 24
+  },
+  {
+   "title": "周会收尾：确认分工",
+   "scene": "close",
+   "lines": [
+    {
+     "s": "You",
+     "en": "[[We're getting short on time]], so [[let's look at the action points]].",
+     "zh": "时间不多了，我们看一下待办。",
+     "a": "audio/f-cadf5b045d.mp3"
+    },
+    {
+     "s": "You",
+     "en": "Frank, you're going to [[follow up on]] the order and [[report back]] to me.",
+     "zh": "Frank，你跟进那个订单，然后告诉我结果。",
+     "a": "audio/f-b8e176fe36.mp3"
+    },
+    {
+     "s": "Colleague",
+     "en": "Got it. By when?",
+     "zh": "收到。什么时候要？",
+     "a": "audio/m-73cb5b88c0.mp3"
+    },
+    {
+     "s": "You",
+     "en": "[[Can we say]] Thursday?",
+     "zh": "周四可以吗？",
+     "a": "audio/f-c88fe216a4.mp3"
+    },
+    {
+     "s": "Colleague",
+     "en": "Thursday works.",
+     "zh": "周四没问题。",
+     "a": "audio/m-87b74cd247.mp3"
+    },
+    {
+     "s": "You",
+     "en": "Great. [[That covers it for today.]] I'll send round a summary.",
+     "zh": "好，今天就到这里，我会发纪要。",
+     "a": "audio/f-1c6d84f44c.mp3"
+    }
+   ],
+   "full": "audio/dialogue-10.mp3",
+   "fullLen": 20
+  },
+  {
+   "title": "周一例会：开场定调",
+   "scene": "open",
+   "lines": [
+    {
+     "s": "You",
+     "en": "Morning, everyone. [[Shall we get started?]] We've got a packed agenda.",
+     "zh": "大家早。我们开始吧？今天议程挺满的。",
+     "a": "audio/f-436600cb3d.mp3"
+    },
+    {
+     "s": "Colleague",
+     "en": "Sure. Are we waiting for Mark?",
+     "zh": "好的。要等 Mark 吗？",
+     "a": "audio/m-09b0dc633c.mp3"
+    },
+    {
+     "s": "You",
+     "en": "He said he'd be a few minutes late. [[Let's give it another minute]], then start.",
+     "zh": "他说会晚几分钟。再等一分钟就开始。",
+     "a": "audio/f-74ef7696c6.mp3"
+    },
+    {
+     "s": "You",
+     "en": "Okay. [[The goal for today is to]] agree on the Q1 budget.",
+     "zh": "好。今天的目标是把第一季度预算定下来。",
+     "a": "audio/f-3075324898.mp3"
+    },
+    {
+     "s": "You",
+     "en": "[[Quick round of updates first]], then we'll [[dive into]] the numbers.",
+     "zh": "先快速过一下进展，然后进入数字。",
+     "a": "audio/f-d40fa7fcde.mp3"
+    },
+    {
+     "s": "Colleague",
+     "en": "Sounds good. Shall I go first?",
+     "zh": "好的，我先来？",
+     "a": "audio/m-adb3faba1f.mp3"
+    }
+   ],
+   "full": "audio/dialogue-11.mp3",
+   "fullLen": 24
+  },
+  {
+   "title": "项目会：提前预警风险",
+   "scene": "risk",
+   "lines": [
+    {
+     "s": "You",
+     "en": "Before we move on, [[I want to flag something early]].",
+     "zh": "进入下一项之前，我想早点提一个问题。",
+     "a": "audio/f-3ef00041d9.mp3"
+    },
+    {
+     "s": "Manager",
+     "en": "Go ahead.",
+     "zh": "请说。",
+     "a": "audio/m-dfe5420d46.mp3"
+    },
+    {
+     "s": "You",
+     "en": "The vendor still hasn't sent the final specs. [[It's not a blocker yet]], but [[if this slips]], it'll [[push the whole timeline back]] by a week.",
+     "zh": "供应商还没给最终规格。现在还不算卡点，但如果延期，整个排期会推后一周。",
+     "a": "audio/f-527abf1356.mp3"
+    },
+    {
+     "s": "Manager",
+     "en": "What do you suggest?",
+     "zh": "你有什么建议？",
+     "a": "audio/m-e96909194e.mp3"
+    },
+    {
+     "s": "You",
+     "en": "[[My suggestion would be to]] set a hard deadline of Friday and prepare a backup option.",
+     "zh": "我建议定周五为硬截止，同时准备备选方案。",
+     "a": "audio/f-5d67a20456.mp3"
+    },
+    {
+     "s": "Manager",
+     "en": "Good call. Let's do that.",
+     "zh": "好主意，就这么办。",
+     "a": "audio/m-fa7b0c1f23.mp3"
+    }
+   ],
+   "full": "audio/dialogue-12.mp3",
+   "fullLen": 26
+  },
+  {
+   "title": "需求会：追问细节",
+   "scene": "ask",
+   "lines": [
+    {
+     "s": "Colleague",
+     "en": "We need a new dashboard for the sales team.",
+     "zh": "我们需要给销售团队做一个新看板。",
+     "a": "audio/m-595c9e2c17.mp3"
+    },
+    {
+     "s": "You",
+     "en": "[[Quick question]]: [[what's driving]] the request?",
+     "zh": "问个问题：这个需求的起因是什么？",
+     "a": "audio/f-f2127f9241.mp3"
+    },
+    {
+     "s": "Colleague",
+     "en": "They can't see weekly numbers easily.",
+     "zh": "他们没法方便地看周数据。",
+     "a": "audio/m-69dcf4c21f.mp3"
+    },
+    {
+     "s": "You",
+     "en": "Got it. [[What would it take to]] get a first version by the end of the month?",
+     "zh": "明白。要怎样才能在月底前做出第一版？",
+     "a": "audio/f-87d30592f6.mp3"
+    },
+    {
+     "s": "Colleague",
+     "en": "Mainly access to the CRM data.",
+     "zh": "主要是拿到 CRM 数据权限。",
+     "a": "audio/m-9881823b1e.mp3"
+    },
+    {
+     "s": "You",
+     "en": "[[Who's the best person to ask]] about access?",
+     "zh": "权限的事问谁最合适？",
+     "a": "audio/f-f6d112cee6.mp3"
+    },
+    {
+     "s": "Colleague",
+     "en": "Probably Dana in IT.",
+     "zh": "应该是 IT 的 Dana。",
+     "a": "audio/m-d53f0ebdab.mp3"
+    }
+   ],
+   "full": "audio/dialogue-13.mp3",
+   "fullLen": 24
+  },
+  {
+   "title": "复盘会：点名感谢",
+   "scene": "credit",
+   "lines": [
+    {
+     "s": "Manager",
+     "en": "So the launch went well overall.",
+     "zh": "整体来说上线很顺利。",
+     "a": "audio/m-32b1eba22f.mp3"
+    },
+    {
+     "s": "You",
+     "en": "It did. [[Credit where it's due]]: Priya rebuilt the checkout in two weeks.",
+     "zh": "确实。功劳要说清楚：Priya 两周就重做了结账流程。",
+     "a": "audio/f-7f08cb9c82.mp3"
+    },
+    {
+     "s": "Colleague",
+     "en": "Oh, it was a team effort.",
+     "zh": "哪里，是团队一起做的。",
+     "a": "audio/m-c425123a23.mp3"
+    },
+    {
+     "s": "You",
+     "en": "[[I'd just like to recognize]] the support team as well. They handled double the tickets.",
+     "zh": "我也想特别肯定客服团队，他们处理了双倍的工单。",
+     "a": "audio/f-888e6c299d.mp3"
+    },
+    {
+     "s": "Manager",
+     "en": "Agreed. [[Great work, everyone]].",
+     "zh": "同意。大家辛苦了。",
+     "a": "audio/m-9c326e8deb.mp3"
+    },
+    {
+     "s": "You",
+     "en": "[[Let's make sure that positive result is included]] in the board update.",
+     "zh": "确保把这个好结果写进给董事会的汇报里。",
+     "a": "audio/f-d31dac14da.mp3"
+    }
+   ],
+   "full": "audio/dialogue-14.mp3",
+   "fullLen": 25
+  },
+  {
+   "title": "站会：被插话时拿回发言",
+   "scene": "jump",
+   "lines": [
+    {
+     "s": "You",
+     "en": "So the main reason for the drop is—",
+     "zh": "所以下降的主要原因是——",
+     "a": "audio/f-ec703176ca.mp3"
+    },
+    {
+     "s": "Colleague",
+     "en": "[[Sorry to interrupt]], but is this the same issue as last week?",
+     "zh": "抱歉打断，这跟上周是同一个问题吗？",
+     "a": "audio/m-3116ab680b.mp3"
+    },
+    {
+     "s": "You",
+     "en": "Partly. [[Can I just finish this point]], and then I'll come back to that?",
+     "zh": "部分是。我能先说完这点，再回到那个问题吗？",
+     "a": "audio/f-dc2916c285.mp3"
+    },
+    {
+     "s": "Colleague",
+     "en": "Of course, go ahead.",
+     "zh": "当然，请继续。",
+     "a": "audio/m-1fbb903323.mp3"
+    },
+    {
+     "s": "You",
+     "en": "Thanks. The main reason is the checkout bug. [[Building on what]] Lee said yesterday, we've already found the fix.",
+     "zh": "谢谢。主要原因是结账 bug。接着 Lee 昨天说的，修复方案已经找到了。",
+     "a": "audio/f-db14f2b31e.mp3"
+    }
+   ],
+   "full": "audio/dialogue-15.mp3",
+   "fullLen": 23
+  }
+ ],
+ "fillers": [
+  {
+   "en": "Fair enough.",
+   "zh": "有道理 / 行吧",
+   "note": "接受对方观点，语气比 OK 更成熟。",
+   "a": "audio/f-0ca9c78fdd.mp3"
+  },
+  {
+   "en": "Makes sense.",
+   "zh": "说得通",
+   "note": "开会时最常用的点头句。",
+   "a": "audio/f-caa6638096.mp3"
+  },
+  {
+   "en": "Good shout.",
+   "zh": "好主意",
+   "note": "英式职场常用，夸同事的建议。",
+   "a": "audio/f-38d23668b7.mp3"
+  },
+  {
+   "en": "I'm with you on that.",
+   "zh": "这点我同意你",
+   "note": "比 I agree 更口语。",
+   "a": "audio/f-320fbb04b7.mp3"
+  },
+  {
+   "en": "Let me get back to you.",
+   "zh": "我晚点回复你",
+   "note": "暂时答不上来时的安全句。",
+   "a": "audio/f-381c7b027d.mp3"
+  },
+  {
+   "en": "Off the top of my head,",
+   "zh": "我脑子里第一反应是",
+   "note": "没准备时先给个初步答案。",
+   "a": "audio/f-dfe775407a.mp3"
+  },
+  {
+   "en": "To be honest,",
+   "zh": "说实话",
+   "note": "铺垫一个坦率的看法。",
+   "a": "audio/f-257af45a81.mp3"
+  },
+  {
+   "en": "That's a good question.",
+   "zh": "好问题",
+   "note": "给自己争取 2 秒思考时间。",
+   "a": "audio/f-2e79d365ad.mp3"
+  },
+  {
+   "en": "Bear with me.",
+   "zh": "稍等我一下",
+   "note": "共享屏幕找文件时。",
+   "a": "audio/f-102d1fc904.mp3"
+  },
+  {
+   "en": "You're on mute.",
+   "zh": "你静音了",
+   "note": "线上会议高频句。",
+   "a": "audio/f-bedd33fbb8.mp3"
+  },
+  {
+   "en": "Just to be on the safe side,",
+   "zh": "保险起见",
+   "note": "提出额外检查时。",
+   "a": "audio/f-1d33252724.mp3"
+  },
+  {
+   "en": "No worries.",
+   "zh": "没事 / 不客气",
+   "note": "回应道歉或道谢。",
+   "a": "audio/f-d5965e7b57.mp3"
+  },
+  {
+   "en": "Sounds good.",
+   "zh": "听起来不错",
+   "note": "同意安排时的默认回答。",
+   "a": "audio/f-32486c4ee8.mp3"
+  },
+  {
+   "en": "I'll loop you in.",
+   "zh": "我把你拉进来",
+   "note": "抄送邮件或拉群。",
+   "a": "audio/f-8e318cc0cf.mp3"
+  },
+  {
+   "en": "Heads up,",
+   "zh": "提前说一声",
+   "note": "提醒即将发生的事。",
+   "a": "audio/f-8e0dddcc07.mp3"
+  },
+  {
+   "en": "Ballpark figure?",
+   "zh": "大概数字？",
+   "note": "要一个粗略估算。",
+   "a": "audio/f-7a738836ea.mp3"
+  },
+  {
+   "en": "Let's touch base next week.",
+   "zh": "下周再碰一下",
+   "note": "约跟进。",
+   "a": "audio/f-141f723b41.mp3"
+  },
+  {
+   "en": "It's on my radar.",
+   "zh": "我已经在关注了",
+   "note": "表示事情没被遗忘。",
+   "a": "audio/f-ed11a55c9e.mp3"
+  },
+  {
+   "en": "That's above my pay grade.",
+   "zh": "这个我做不了主",
+   "note": "半开玩笑，熟人间用。",
+   "a": "audio/f-6e62c2273c.mp3"
+  },
+  {
+   "en": "Happy to help.",
+   "zh": "乐意帮忙",
+   "note": "邮件和口头都常用。",
+   "a": "audio/f-3d2f88e07d.mp3"
+  },
+  {
+   "en": "Let's circle back on that.",
+   "zh": "这个回头再聊",
+   "note": "暂缓一个话题。",
+   "a": "audio/f-0ce8c99356.mp3"
+  },
+  {
+   "en": "We're on the same page.",
+   "zh": "我们想法一致",
+   "note": "确认共识。",
+   "a": "audio/f-451e77a9f2.mp3"
+  },
+  {
+   "en": "Let me run it by my manager.",
+   "zh": "我先跟老板过一下",
+   "note": "不能当场拍板时。",
+   "a": "audio/f-102b6db382.mp3"
+  },
+  {
+   "en": "I'll keep you posted.",
+   "zh": "我随时同步你",
+   "note": "承诺后续更新。",
+   "a": "audio/f-c861e54f69.mp3"
+  },
+  {
+   "en": "Good to go.",
+   "zh": "可以开始了 / 没问题了",
+   "note": "确认一切就绪。",
+   "a": "audio/f-c1ecd0a9a5.mp3"
+  },
+  {
+   "en": "Let's play it by ear.",
+   "zh": "见机行事吧",
+   "note": "不确定时的灵活答复。",
+   "a": "audio/f-fb9de69d05.mp3"
+  },
+  {
+   "en": "That's a big ask.",
+   "zh": "这个要求有点大",
+   "note": "委婉表示难度高。",
+   "a": "audio/f-2e3566f07c.mp3"
+  },
+  {
+   "en": "Point taken.",
+   "zh": "明白你的意思了",
+   "note": "接受批评或意见。",
+   "a": "audio/f-2d2f820a74.mp3"
+  },
+  {
+   "en": "Let's not reinvent the wheel.",
+   "zh": "别重复造轮子",
+   "note": "建议复用已有方案。",
+   "a": "audio/f-8e91d83098.mp3"
+  },
+  {
+   "en": "It's a no-brainer.",
+   "zh": "这还用想吗",
+   "note": "表示显而易见。",
+   "a": "audio/f-d8a7b9cfd9.mp3"
+  },
+  {
+   "en": "Low-hanging fruit.",
+   "zh": "最容易拿下的部分",
+   "note": "先做容易出成果的事。",
+   "a": "audio/f-0abe44acda.mp3"
+  },
+  {
+   "en": "Let's park that.",
+   "zh": "先放一放",
+   "note": "控制会议节奏。",
+   "a": "audio/f-29de72d5ba.mp3"
+  },
+  {
+   "en": "I'm swamped this week.",
+   "zh": "这周忙疯了",
+   "note": "表示没时间。",
+   "a": "audio/f-343f180525.mp3"
+  },
+  {
+   "en": "Can you ping me?",
+   "zh": "你给我发个消息吧",
+   "note": "即时沟通。",
+   "a": "audio/f-5771dfe31a.mp3"
+  },
+  {
+   "en": "Let's take this offline.",
+   "zh": "会后再聊",
+   "note": "把细节移出会议。",
+   "a": "audio/f-94a0b9fa92.mp3"
+  },
+  {
+   "en": "Keep me in the loop.",
+   "zh": "有进展告诉我",
+   "note": "要求被持续同步。",
+   "a": "audio/f-a74f51f1de.mp3"
+  },
+  {
+   "en": "That's a fair point.",
+   "zh": "这点说得对",
+   "note": "认可对方观点。",
+   "a": "audio/f-a703d0e0e5.mp3"
+  },
+  {
+   "en": "I'll take that as an action.",
+   "zh": "这个我来跟进",
+   "note": "主动认领任务。",
+   "a": "audio/f-09c7698d8e.mp3"
+  },
+  {
+   "en": "We're getting there.",
+   "zh": "快好了 / 有进展",
+   "note": "描述进行中的工作。",
+   "a": "audio/f-238d9e03f0.mp3"
+  },
+  {
+   "en": "Let's call it a day.",
+   "zh": "今天就到这吧",
+   "note": "结束会议或工作。",
+   "a": "audio/f-bdc5c02147.mp3"
+  }
+ ],
+ "plan": [
+  {
+   "week": "第 1 周",
+   "focus": "开场、寒暄、线上状况、同步进度",
+   "scenes": [
+    "open",
+    "smalltalk",
+    "online",
+    "update"
+   ],
+   "do": "每天跟读每个场景的核心 3 句，周会上至少用出 2 句。"
+  },
+  {
+   "week": "第 2 周",
+   "focus": "提问、没听懂、插话、讲数据",
+   "scenes": [
+    "ask",
+    "clarify",
+    "jump",
+    "data"
+   ],
+   "do": "每次会议主动复述确认一次；把一个真实数据用“方向+幅度+原因”说一遍。"
+  },
+  {
+   "week": "第 3 周",
+   "focus": "提示风险、提建议、委婉反对、截止与资源",
+   "scenes": [
+    "risk",
+    "suggest",
+    "disagree",
+    "deadline"
+   ],
+   "do": "本周至少用“What if we…”提一个建议，用“I see your point, but…”表达一次不同意见。"
+  },
+  {
+   "week": "第 4 周",
+   "focus": "跑题、推动决定、认可同事、收尾",
+   "scenes": [
+    "park",
+    "decide",
+    "credit",
+    "close"
+   ],
+   "do": "主持一次会议的最后 3 分钟：总结、定人、定时间、点名感谢。"
+  }
+ ],
+ "updates": [
+  {
+   "date": "2026-12-08",
+   "title": "v1.0 上线",
+   "items": [
+    "9 个会议场景，每个 3 句核心 + 3 句扩展",
+    "4 段完整会议对话，逐句中英对照",
+    "20 条英式职场口头禅",
+    "4 周固定练习计划"
+   ]
+  },
+  {
+   "date": "2026-12-09",
+   "title": "v1.1 真人质感发音 + 视频",
+   "items": [
+    "全部 96 条句子与对话改用 Seed Speech 真人质感配音（对话里你=女声、对方=男声），逐条 whisper 反转写校验",
+    "9 个场景各配一支 15 秒插画情景动画，中英字幕 + 核心 3 句配音",
+    "每个场景精选 2 支 YouTube 教学视频，另附 2 支综合对话练习"
+   ]
+  },
+  {
+   "date": "2026-12-09",
+   "title": "v2.0 内容扩充 + 关键短语高亮",
+   "items": [
+    "场景从 9 个扩到 16 个，新增会前寒暄、线上会议状况、提问与追问、提建议、截止时间与资源、推动决定、认可与感谢",
+    "表达从 54 句扩到 160 句，每句的关键短语用颜色标出",
+    "从 13 支 YouTube 会议英语视频的字幕（约 4.6 万词）中筛出母语者高频说法，标注“视频高频”",
+    "完整对话从 4 段扩到 16 段，口头禅从 20 条扩到 40 条，全部 Seed Speech 录音",
+    "播放支持 0.75 倍慢速跟读",
+    "新增 16 条场景跟读音轨（每句后留白跟读）和 16 条对话整段音轨"
+   ]
+  }
+ ],
+ "next": [
+  "邮件英语：催进度 / 委婉拒绝 / 跟进",
+  "1 对 1 与绩效面谈",
+  "面试英语：自我介绍与追问应对"
+ ],
+ "ytExtra": [
+  {
+   "id": "fm6PtyM4qMw",
+   "t": "30 Minutes with 30 Dialogues to Improve English at Workplace",
+   "c": "Learn English with Jessica",
+   "len": "29:23"
+  },
+  {
+   "id": "xu7hp9O54bk",
+   "t": "Conversation Practice to Improve Your Business English — 35 Common Situations",
+   "c": "Practice Makes Fluent",
+   "len": "38:47"
+  }
+ ]
+}

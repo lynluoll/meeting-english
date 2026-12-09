@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="zh"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>会议英语固定表达库</title>
+<meta name="claude:search" content="A Chinese-language phrasebook site for English meetings at work, organised by meeting moves such as giving updates, flagging risks and wrapping up. Readers browse scene cards, play each phrase aloud, mark phrases as mastered, read full sample dialogues, follow a four-week practice plan and check the update log. Looks like a cobalt-blue deck of index cards.">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;700;900&family=Inter:wght@500;600;700;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE: a coach's pocket phrasebook — direct, warm, no fluff
+   IDEA: a deck of index cards sorted by meeting moves
+   PICTURE: stacked phrase cards with a play button, top of page
+   COLOUR and TYPE: cobalt field, white cards, lemon accent; Noto Sans SC 900 + Inter
+   LAYOUT: cobalt hero with today's three cards, sticky tab row, card grid below */
+:root{color-scheme:light dark;--bg:light-dark(#f4f6ff,#0c1030);--ink:light-dark(#14194a,#eef0ff);--mut:light-dark(#555b84,#a7acd6);--card:light-dark(#fff,#161c4a);--line:light-dark(#dfe3fb,#262d66);--blue:#2340e8;--lem:#ffd84a;--soft:light-dark(#e8ecff,#1d2560);--hl:light-dark(#ffe27a,#6b5600)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Noto Sans SC",system-ui,sans-serif;overflow-x:clip}
+.en,.num{font-family:Inter,system-ui,sans-serif}
+.wrap{max-width:1240px;margin:0 auto;padding:0 max(5vw,16px)}
+header{background:var(--blue);color:#fff;padding:clamp(28px,5vw,64px) 0 clamp(28px,4vw,48px);background-image:linear-gradient(rgba(255,255,255,.07) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.07) 1px,transparent 1px);background-size:48px 48px}
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(24px,4vw,56px);align-items:center}
+.tag{display:inline-block;background:var(--lem);color:#14194a;font-weight:900;font-size:14px;padding:4px 12px;border-radius:8px}
+h1{font-size:clamp(34px,5vw,52px);line-height:1.08;margin:14px 0 12px;font-weight:900;text-wrap:balance}
+h1 b{color:var(--lem);font-family:Inter}
+.lead{opacity:.92;max-width:34em;margin:0}
+.stats{display:flex;flex-wrap:wrap;gap:10px 28px;margin-top:22px}
+.stats div{font-size:14px;opacity:.9}.stats b{display:block;font:800 30px/1.1 Inter;color:var(--lem)}
+.today{display:grid;gap:12px}
+.today h2{font-size:16px;margin:0;font-weight:700;display:flex;justify-content:space-between;align-items:center}
+.pc{background:var(--card);color:var(--ink);border-radius:18px;padding:16px 64px 16px 20px;position:relative;box-shadow:0 14px 30px rgba(8,16,80,.28)}
+.today .pc:nth-child(2){transform:rotate(-1deg)}.today .pc:nth-child(4){transform:rotate(.8deg)}
+.pc .k{font-size:13px;font-weight:700;color:var(--blue)}
+:root:not([data-theme=light]) .pc .k{color:light-dark(var(--blue),#9fb0ff)}
+.pc .en{font-weight:700;font-size:18px;line-height:1.35;margin:4px 0 2px}
+.pc .zh{color:var(--mut);font-size:14px}
+.play{position:absolute;right:14px;top:14px;width:40px;height:40px;border-radius:50%;border:0;background:var(--lem);cursor:pointer;display:grid;place-items:center}
+.play::after{content:"";border-left:13px solid #14194a;border-top:8px solid transparent;border-bottom:8px solid transparent;margin-left:3px}
+.play.on{background:#14194a}.play.on::after{border-left-color:var(--lem)}
+button{font:inherit;color:inherit}
+.ghost{background:rgba(255,255,255,.16);border:0;color:#fff;border-radius:10px;padding:6px 12px;cursor:pointer;min-height:36px}
+nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;gap:4px;overflow-x:auto;padding-block:8px}
+nav a{flex:none;text-decoration:none;color:var(--mut);font-weight:700;padding:10px 14px;border-radius:10px;min-height:44px}
+nav a.on{background:var(--blue);color:#fff}
+section{padding:28px 0 56px}
+.bar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-bottom:18px}
+input[type=search]{flex:1 1 220px;font-size:16px;padding:10px 14px;border-radius:12px;border:1px solid var(--line);background:var(--card);color:var(--ink);min-height:44px}
+.chip{border:1px solid var(--line);background:var(--card);border-radius:999px;padding:8px 14px;cursor:pointer;min-height:40px;font-size:14px}
+.chip.on{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.scene{margin-bottom:34px}
+.scene h3{font-size:22px;margin:0;display:flex;gap:10px;align-items:baseline;flex-wrap:wrap}
+.scene h3 small{font:600 14px Inter;color:var(--mut)}
+.scene .tip{color:var(--mut);margin:4px 0 14px;font-size:15px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr));gap:12px}
+.grid .pc{box-shadow:none;border:1px solid var(--line)}
+.grid .pc.core{border-color:var(--blue);border-width:2px}
+.grid .pc.done{opacity:.55}
+.mk{margin-top:8px;font-size:13px;background:none;border:0;color:var(--mut);cursor:pointer;padding:6px 0;min-height:32px}
+.mk.y{color:var(--blue);font-weight:700}
+.prog{font-size:14px;color:var(--mut)}
+.dlg{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:20px;margin-bottom:16px}
+.dlg h3{margin:0 0 12px;font-size:19px;display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;align-items:center}
+.ln{display:grid;grid-template-columns:5.5em minmax(0,1fr);gap:8px;padding:8px 0;border-top:1px dashed var(--line)}
+.ln .s{font:700 13px Inter;color:var(--mut);padding-top:3px}.ln.you .s{color:var(--blue)}
+.ln .en{font-weight:600}.ln .zh{color:var(--mut);font-size:14px}
+.ln button{all:unset;cursor:pointer}.ln button:focus-visible{outline:2px solid var(--blue)}
+.keys{margin-top:10px;display:flex;flex-wrap:wrap;gap:6px}.keys span{background:var(--soft);border-radius:8px;padding:3px 10px;font:600 13px Inter}
+.solid{background:var(--blue);color:#fff;border:0;border-radius:10px;padding:8px 14px;cursor:pointer;min-height:40px;font-size:14px;font-weight:700}
+.plan{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:12px}
+.wk{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:20px}
+.wk b{font-size:13px;color:var(--blue)}.wk h3{margin:4px 0 6px;font-size:19px}.wk p{margin:0;color:var(--mut);font-size:15px}
+.log{border-left:3px solid var(--blue);padding-left:18px;margin-bottom:22px}
+.log time{font:700 14px Inter;color:var(--blue)}.log h3{margin:2px 0 6px}.log ul{margin:0;padding-left:1.1em}
+.note{font-size:13px;color:var(--mut)}
+.ln .en.on{color:var(--blue)}
+mark{background:linear-gradient(transparent 52%,var(--hl) 52%);color:inherit;padding:0 1px;border-radius:2px}
+.ytb{display:inline-block;margin-left:8px;font-size:11px;font-weight:700;color:light-dark(#8a5a00,#ffd84a);background:light-dark(#fff3c4,#3a3200);border-radius:6px;padding:1px 6px;vertical-align:1px}
+.legend{font-size:14px;color:var(--mut);margin:-6px 0 18px}.legend .ytb{margin:0 2px}
+.media.novid{grid-template-columns:minmax(0,1fr)}.media.novid .yts{grid-template-columns:repeat(auto-fill,minmax(min(100%,320px),1fr))}.media.novid .yts .note{grid-column:1/-1}
+.tracks{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,380px),1fr));gap:10px;margin-bottom:28px}
+.trk{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px 16px;display:grid;gap:8px}
+.trk b{display:block;font-size:16px}.trk small{color:var(--mut);font-size:13px}
+.trk audio{width:100%;height:40px}
+.quiz{background:var(--card);border:2px solid var(--blue);border-radius:20px;padding:clamp(18px,3vw,32px);max-width:760px;display:grid;gap:12px;margin-bottom:14px}
+.qfb{background:var(--bg);border-left:4px solid var(--blue);border-radius:10px;padding:12px 14px;font-size:15px;line-height:1.6;white-space:pre-wrap}
+.qtag{display:inline-block;margin-left:6px;padding:1px 8px;border-radius:99px;background:var(--hl);color:#111;font-size:12px}
+.scene h3 [data-quiz]{margin-left:auto;font-size:14px;padding:8px 14px}
+.qk{font-size:13px;font-weight:700;color:var(--blue)}
+.qzh{font-size:clamp(22px,3vw,30px);font-weight:700;line-height:1.35;margin:0}
+#qIn{width:100%;font:17px/1.5 Inter,system-ui,sans-serif;padding:12px 14px;border-radius:12px;border:1px solid var(--line);background:var(--bg);color:var(--ink);resize:vertical}
+.qbtns{display:flex;flex-wrap:wrap;gap:10px}
+.qhint{margin:0;font:600 16px Inter,sans-serif;color:var(--mut)}
+.qen{position:relative;font:700 20px/1.45 Inter,sans-serif;padding-right:56px}.qen .play{top:0;right:0}
+.qres{margin:6px 0 0;font-size:15px}.qres .ok{color:light-dark(#0a7a3d,#5fd38d);font-weight:700}.qres .miss{color:light-dark(#b3261e,#ff8a80);font-weight:700}
+select{font-size:16px;padding:10px 12px;border-radius:12px;border:1px solid var(--line);background:var(--card);color:var(--ink);min-height:44px}
+#qCore.on{background:var(--ink);color:var(--bg)}
+#slow.on{background:var(--blue);color:#fff;border-color:var(--blue)}
+.media,.vc{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:16px;margin-bottom:18px;align-items:start}
+.vc{margin-bottom:28px}
+.vid{margin:0}.vid video{width:100%;aspect-ratio:16/9;border-radius:16px;background:#14194a;display:block}
+.vid figcaption{font-size:13px;color:var(--mut);margin-top:6px}
+.yts{display:grid;gap:10px;align-content:start}.yts.row{grid-template-columns:repeat(auto-fill,minmax(min(100%,280px),1fr))}
+.yts .note{margin:0}
+.yt{display:grid;grid-template-columns:128px minmax(0,1fr);grid-template-rows:auto 1fr;column-gap:12px;text-decoration:none;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:14px;padding:8px;position:relative}
+.yt img{grid-row:1/3;width:128px;height:72px;object-fit:cover;border-radius:8px}
+.yt .yl{position:absolute;left:96px;top:60px;background:rgba(0,0,0,.75);color:#fff;font:600 11px Inter;padding:1px 5px;border-radius:4px}
+.yt b{font:600 14px/1.35 Inter,"Noto Sans SC",sans-serif;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.yt small{color:var(--mut);font-size:12px;align-self:end}
+.yt:hover{border-color:var(--blue)}
+@media(max-width:760px){.media,.vc{grid-template-columns:1fr}}
+footer{border-top:1px solid var(--line);padding:24px 0 40px;color:var(--mut);font-size:14px}
+:focus-visible{outline:3px solid var(--lem);outline-offset:2px}
+[hidden]{display:none!important}
+@media(max-width:760px){.hero{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){.today .pc{transform:none!important}}
+</style></head><body>
+<header><div class="wrap hero">
+  <div>
+    <span class="tag">全英会议 · 开口即用</span>
+    <h1>会议英语 <b>80%</b> 固定表达库</h1>
+    <p class="lead">会议里 80% 的沟通就是几个重复动作：同步进度、提示风险、确认下一步、把话题往后放。每个动作只固定 3 句，练到不用选词，剩下的精力留给真正的内容。</p>
+    <div class="stats" id="stats"></div>
+  </div>
+  <div class="today" id="today"><h2>今日一练 · 跟读 3 句 <button class="ghost" id="shuffle">换一组</button></h2></div>
+</div></header>
+<nav><div class="wrap" id="tabs">
+  <a href="#scenes">场景表达</a><a href="#quiz">中译英练习</a><a href="#audio">跟读音频</a><a href="#videos">视频课</a><a href="#dialogues">完整对话</a><a href="#fillers">口头禅</a><a href="#plan">4 周计划</a><a href="#updates">更新日志</a>
+</div></nav>
+<main class="wrap">
+  <section id="v-scenes">
+    <div class="bar"><input type="search" id="q" placeholder="搜中文或英文，如 风险 / flag" aria-label="搜索表达"><button class="chip" id="coreOnly">只看核心 3 句</button><button class="chip" id="slow">正常语速</button><span class="prog" id="prog"></span></div>
+    <p class="legend"><mark>高亮部分</mark>是这句话的关键短语，先把它练到脱口而出，其余部分可以换成你自己的内容。<span class="ytb">视频高频</span>表示这个说法在我们整理的 13 支 YouTube 会议英语视频字幕里出现过。</p>
+    <div class="bar" id="sceneChips"></div>
+    <div id="scenes"></div>
+  </section>
+  <section id="v-quiz" hidden>
+    <div class="bar"><select id="qScene" aria-label="选择场景"></select><button class="chip" id="qCore">只练核心句</button><span class="prog" id="qProg"></span><button class="solid" id="qGen" hidden>✨ AI 再出 5 题</button></div>
+    <p class="note" id="qGenMsg" hidden></p>
+    <div class="quiz">
+      <div class="qk" id="qTag"></div>
+      <p class="qzh" id="qZh"></p>
+      <label for="qIn" class="note">先在脑子里说一遍，再写下来（不写也可以直接看答案）</label>
+      <textarea id="qIn" rows="3" placeholder="Type your English here…" autocomplete="off" autocapitalize="off" spellcheck="false"></textarea>
+      <div class="qbtns"><button class="chip" id="qHint">提示关键短语</button><button class="solid" id="qShow">看答案</button></div>
+      <p class="qhint" id="qHintTxt" hidden></p>
+      <div id="qAns" hidden>
+        <div class="qen"><span id="qEn"></span><button class="play" id="qPlay" aria-label="播放答案"></button></div>
+        <p class="qres" id="qRes"></p>
+        <button class="chip" id="qAi" hidden>🤖 AI 批改我的句子</button>
+        <div class="qfb" id="qFb" hidden></div>
+        <div class="qbtns"><button class="chip" id="qAgain">还不熟，稍后再考</button><button class="solid" id="qGot">会了，下一题</button></div>
+      </div>
+    </div>
+    <p class="note">判分只看你有没有用上<mark>高亮的关键短语</mark>，其余部分说法不同也没关系。标“会了”的句子会少出现，“还不熟”的会很快再出。</p>
+  </section>
+  <section id="v-audio" hidden>
+    <p class="note" style="margin-top:0">通勤时戴上耳机就能练。<b>场景跟读</b>：每句话播完后留出一段空白，你跟着说一遍。<b>对话整段</b>：完整对话，先听懂再跟读。播放器右侧菜单可以调速。</p>
+    <h3>场景跟读</h3><div class="tracks" id="drills"></div>
+    <h3>对话整段</h3><div class="tracks" id="dlgTracks"></div>
+  </section>
+  <section id="v-videos" hidden><p class="note" style="margin-top:0">每个场景一支 15 秒插画情景动画（先看场景、再听核心 3 句），右侧是精选 YouTube 教学视频，点击在 YouTube 打开。</p><div id="videos"></div><h3>综合对话练习</h3><div class="yts row" id="ytExtra"></div></section>
+  <section id="v-dialogues" hidden><div id="dialogues"></div></section>
+  <section id="v-fillers" hidden><p class="note" style="margin-top:0">开会时最常听到、最能“接住话”的短句。点卡片右上角可听发音。</p><div class="grid" id="fillers"></div></section>
+  <section id="v-plan" hidden><div class="plan" id="plan"></div><p class="note">练法：听一遍 → 跟读两遍 → 换成自己项目的内容说一遍 → 当周会议里用出去。</p></section>
+  <section id="v-updates" hidden><div id="updates"></div><h3>即将更新</h3><ul id="next"></ul></section>
+</main>
+<footer><div class="wrap">所有发音为 Seed Speech 真人质感配音，对话中“你”为女声、对方为男声。手机若无声音，请关闭静音模式。YouTube 视频版权归原频道所有，本站仅做学习索引。学习进度只保存在你自己的浏览器里。</div></footer>
+<script>
+{
+const $=s=>document.querySelector(s);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+let D=null,done={},coreOnly=false,sceneF='all',q='';
+try{done=JSON.parse(localStorage.getItem('me80-done')||'{}')}catch(e){}
+const save=()=>{try{localStorage.setItem('me80-done',JSON.stringify(done))}catch(e){}};
+const player=new Audio();let queue=[],slow=false;
+try{slow=localStorage.getItem('me80-slow')==='1'}catch(e){}
+const stopAll=()=>{player.pause();queue=[];document.querySelectorAll('.play.on,.ln .en.on').forEach(b=>b.classList.remove('on'))};
+function playList(list){stopAll();queue=list.slice();next()}
+function next(){
+  document.querySelectorAll('.play.on,.ln .en.on').forEach(b=>b.classList.remove('on'));
+  const it=queue.shift();if(!it)return;
+  if(it.btn)it.btn.classList.add('on');
+  player.src=it.a;player.playbackRate=slow?.75:1;player.play().catch(()=>{});
+}
+player.addEventListener('ended',()=>setTimeout(next,350));
+player.addEventListener('error',()=>{document.querySelectorAll('.play.on').forEach(b=>b.classList.remove('on'))});
+function say(a,btn){if(!a)return;if(btn&&btn.classList.contains('on')){stopAll();return}playList([{a,btn}])}
+const hl=t=>esc(t).replace(/\[\[(.+?)\]\]/g,'<mark>$1</mark>');
+const plain=t=>String(t).replace(/\[\[|\]\]/g,'');
+const keysOf=t=>[...String(t).matchAll(/\[\[(.+?)\]\]/g)].map(m=>m[1]);
+const card=(p,k,id)=>`<div class="pc${p.core?' core':''}${done[id]?' done':''}"><div class="k">${esc(k)}${p.yt?'<span class="ytb">视频高频</span>':''}</div><div class="en">${hl(p.en)}</div><div class="zh">${esc(p.zh)}</div><button class="play" data-say="${esc(p.a||'')}" aria-label="播放发音"></button>${id?`<button class="mk${done[id]?' y':''}" data-id="${esc(id)}">${done[id]?'✓ 已固定':'标记为已固定'}</button>`:''}</div>`;
+const ytCard=v=>`<a class="yt" href="https://www.youtube.com/watch?v=${encodeURIComponent(v.id)}" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/${encodeURIComponent(v.id)}/hqdefault.jpg" referrerpolicy="no-referrer" alt="" loading="lazy" width="320" height="180"><span class="yl">${esc(v.len)}</span><b>${esc(v.t)}</b><small>${esc(v.c||'YouTube')}</small></a>`;
+const vid=s=>s.video?`<figure class="vid"><video controls playsinline preload="none" poster="${esc(s.poster||'')}" src="${esc(s.video)}"></video><figcaption>${esc(s.name)} · 插画情景动画，核心 3 句配音 + 中英字幕</figcaption></figure>`:'';
+function allPhrases(){return D.scenes.flatMap(s=>s.phrases.map((p,i)=>({...p,scene:s.name,id:s.id+'-'+i})))}
+function today(reroll){
+  const pool=allPhrases().filter(p=>p.core);let pick;
+  if(reroll){pick=pool.sort(()=>Math.random()-.5).slice(0,3)}
+  else{const d=new Date(),n=d.getFullYear()*400+d.getMonth()*31+d.getDate();pick=[0,1,2].map(i=>pool[(n*3+i*7)%pool.length])}
+  $('#today').querySelectorAll('.pc').forEach(e=>e.remove());
+  $('#today').insertAdjacentHTML('beforeend',pick.map(p=>card(p,p.scene)).join(''));
+}
+function renderScenes(){
+  const ql=q.trim().toLowerCase();let shown=0;
+  $('#scenes').innerHTML=D.scenes.filter(s=>sceneF==='all'||s.id===sceneF).map(s=>{
+    const ps=s.phrases.map((p,i)=>({...p,id:s.id+'-'+i})).filter(p=>(!coreOnly||p.core)&&(!ql||plain(p.en).toLowerCase().includes(ql)||p.zh.includes(ql)||s.name.includes(ql)));
+    shown+=ps.length;if(!ps.length)return'';
+    const yts=(s.yt||[]).length?`<div class="yts"><p class="note">YouTube 延伸学习</p>${s.yt.map(ytCard).join('')}</div>`:'';
+    const media=!ql&&(s.video||yts)?`<div class="media${s.video?'':' novid'}">${vid(s)}${yts}</div>`:'';
+    return `<div class="scene"><h3>${esc(s.name)}<small>${esc(s.en)}</small><button class="solid" data-quiz="${esc(s.id)}">✍️ 专项练习</button></h3><p class="tip">${esc(s.tip)}</p>${media}<div class="grid">${ps.map(p=>card(p,p.core?'核心句':'扩展句',p.id)).join('')}</div></div>`}).join('')||'<p class="note">没有找到匹配的表达，换个关键词试试。</p>';
+  const tot=allPhrases().length,dn=allPhrases().filter(p=>done[p.id]).length;
+  $('#prog').textContent=`已固定 ${dn} / ${tot}`;
+}
+function renderAll(){
+  const P=allPhrases();
+  $('#stats').innerHTML=[[D.scenes.length,'会议场景'],[P.length,'句句可听'],[D.dialogues.length,'段完整对话'],[D.fillers.length,'条口头禅'],[Math.round((D.scenes.reduce((a,s)=>a+(s.drillLen||0),0)+D.dialogues.reduce((a,g)=>a+(g.fullLen||0),0))/60),'分钟跟读音频']].map(([n,l])=>`<div><b>${n}</b>${l}</div>`).join('')+`<div><b class="num" style="font-size:20px;line-height:1.9">v${esc(D.version)}</b>更新于 ${esc(D.updated)}</div>`;
+  $('#sceneChips').innerHTML=`<button class="chip on" data-sc="all">全部</button>`+D.scenes.map(s=>`<button class="chip" data-sc="${esc(s.id)}">${esc(s.name)}</button>`).join('');
+  const mmss=n=>`${Math.floor(n/60)}:${String(n%60).padStart(2,'0')}`;
+  const track=(t,sub,src,len)=>`<div class="trk"><div><b>${esc(t)}</b><small>${esc(sub)} · ${mmss(+len||0)}</small></div><audio controls preload="none" src="${esc(src)}"></audio></div>`;
+  $('#drills').innerHTML=D.scenes.filter(s=>s.drill).map(s=>track(s.name,`${s.en} · ${s.phrases.length} 句`,s.drill,s.drillLen)).join('');
+  $('#dlgTracks').innerHTML=D.dialogues.filter(g=>g.full).map(g=>track(g.title,`${g.lines.length} 句对话`,g.full,g.fullLen)).join('');
+  $('#videos').innerHTML=D.scenes.filter(s=>s.video).map(s=>`<div class="vc">${vid(s)}<div class="yts">${(s.yt||[]).map(ytCard).join('')}</div></div>`).join('');
+  $('#ytExtra').innerHTML=(D.ytExtra||[]).map(ytCard).join('');
+  $('#dialogues').innerHTML=D.dialogues.map((d,i)=>`<div class="dlg"><h3>${esc(d.title)}<button class="solid" data-dlg="${i}">▶ 播放整段</button></h3>${d.lines.map(l=>`<div class="ln${l.s==='You'?' you':''}"><div class="s">${l.s==='You'?'你':esc(l.s)}</div><div><button class="en" data-say="${esc(l.a||'')}">${hl(l.en)}</button><div class="zh">${esc(l.zh)}</div></div></div>`).join('')}<div class="keys">${d.lines.flatMap(l=>keysOf(l.en)).map(k=>`<span>${esc(k)}</span>`).join('')}</div></div>`).join('');
+  $('#fillers').innerHTML=D.fillers.map(f=>card({en:f.en,zh:f.zh+' · '+f.note},'口头禅')).join('');
+  const nm=Object.fromEntries(D.scenes.map(s=>[s.id,s.name]));
+  $('#plan').innerHTML=D.plan.map(w=>`<div class="wk"><b>${esc(w.week)}</b><h3>${esc(w.focus)}</h3><p>${esc(w.do)}</p><div class="keys">${w.scenes.map(s=>`<span>${esc(nm[s]||s)}</span>`).join('')}</div></div>`).join('');
+  $('#updates').innerHTML=D.updates.slice().reverse().map(u=>`<div class="log"><time>${esc(u.date)}</time><h3>${esc(u.title)}</h3><ul>${u.items.map(x=>`<li>${esc(x)}</li>`).join('')}</ul></div>`).join('');
+  $('#next').innerHTML=D.next.map(x=>`<li>${esc(x)}</li>`).join('');
+  const sb=$('#slow');sb.classList.toggle('on',slow);sb.textContent=slow?'慢速 0.75×':'正常语速';
+  today(false);renderScenes();initQuiz();
+}
+function route(){
+  const v=(location.hash||'#scenes').slice(1);const ok=['scenes','quiz','audio','videos','dialogues','fillers','plan','updates'].includes(v)?v:'scenes';
+  document.querySelectorAll('main section').forEach(s=>s.hidden=s.id!=='v-'+ok);
+  document.querySelectorAll('#tabs a').forEach(a=>a.classList.toggle('on',a.getAttribute('href')==='#'+ok));
+}
+document.addEventListener('play',e=>{if(e.target.tagName==='AUDIO'||e.target.tagName==='VIDEO'){stopAll();document.querySelectorAll('audio,video').forEach(m=>{if(m!==e.target)m.pause()})}},true);
+document.addEventListener('click',e=>{
+  const t=e.target.closest('[data-say],[data-id],[data-sc],[data-dlg],#coreOnly,#shuffle,#slow');if(!t)return;
+  if(t.id==='slow'){slow=!slow;t.classList.toggle('on',slow);t.textContent=slow?'慢速 0.75×':'正常语速';try{localStorage.setItem('me80-slow',slow?'1':'0')}catch(err){}return}
+  if(t.dataset.say!==undefined)say(t.dataset.say,t);
+  else if(t.dataset.id){done[t.dataset.id]=!done[t.dataset.id];if(!done[t.dataset.id])delete done[t.dataset.id];save();renderScenes()}
+  else if(t.dataset.sc){sceneF=t.dataset.sc;document.querySelectorAll('#sceneChips .chip').forEach(c=>c.classList.toggle('on',c===t));renderScenes()}
+  else if(t.dataset.dlg){const box=t.closest('.dlg');playList([...box.querySelectorAll('.ln .en')].map(b=>({a:b.dataset.say,btn:b})).filter(x=>x.a))}
+  else if(t.id==='coreOnly'){coreOnly=!coreOnly;t.classList.toggle('on',coreOnly);renderScenes()}
+  else if(t.id==='shuffle')today(true);
+});
+$('#q').addEventListener('input',e=>{q=e.target.value;renderScenes()});
+/* ---- 中译英练习 ---- */
+let QS={},qCur=null,qSoon=[],qCoreOnly=false,qSeen=0;
+try{QS=JSON.parse(localStorage.getItem('me80-quiz')||'{}')}catch(e){}
+const qSave=()=>{try{localStorage.setItem('me80-quiz',JSON.stringify(QS))}catch(e){}};
+const nrm=t=>plain(t).toLowerCase().replace(/[’‘]/g,"'").replace(/[^a-z0-9' ]+/g,' ').replace(/\s+/g,' ').trim();
+const mask=k=>k.split(' ').map(w=>w.replace(/^([^A-Za-z]*[A-Za-z])([A-Za-z']*)/,(m,a,b)=>a+b.replace(/[A-Za-z]/g,'_'))).join(' ');
+function qPool(){const sc=$('#qScene').value;const base=allPhrases().filter(p=>(sc==='all'||p.id.startsWith(sc+'-'))&&(!qCoreOnly||p.core));return qCoreOnly?base:base.concat(aiItems(sc))}
+function qProg(){const pool=qPool();$('#qProg').textContent=`本组 ${pool.length} 句 · 已会 ${pool.filter(p=>(QS[p.id]||0)>=2).length} 句`}
+function qNext(){
+  const pool=qPool();if(!pool.length)return;
+  let p=null;qSeen++;
+  if(qSoon.length&&qSoon[0].at<=qSeen){const id=qSoon.shift().id;p=pool.find(x=>x.id===id)}
+  if(!p){const w=pool.map(x=>x.id===qCur?.id?0:1/(1+3*(QS[x.id]||0)));let r=Math.random()*w.reduce((a,b)=>a+b,0);p=pool[pool.length-1];for(let i=0;i<pool.length;i++){r-=w[i];if(r<=0){p=pool[i];break}}}
+  qCur=p;
+  $('#qTag').textContent=`${p.scene}${p.core?' · 核心句':''}`;if(p.ai){const t=document.createElement('span');t.className='qtag';t.textContent='AI 新题';$('#qTag').append(t)}$('#qAi').hidden=true;$('#qFb').hidden=true;$('#qZh').textContent=p.zh;
+  $('#qIn').value='';$('#qAns').hidden=true;$('#qHintTxt').hidden=true;$('#qShow').hidden=false;$('#qHint').hidden=false;
+  qProg();
+}
+function qReveal(){
+  if(!qCur)return;const keys=keysOf(qCur.en),u=' '+nrm($('#qIn').value)+' ';
+  $('#qEn').innerHTML=hl(qCur.en);$('#qPlay').dataset.say=qCur.a||'';$('#qPlay').hidden=!qCur.a&&!TTS;$('#qAi').hidden=!SAMPLE||!$('#qIn').value.trim();
+  if(!$('#qIn').value.trim())$('#qRes').innerHTML='对照上面的答案，大声跟读一遍高亮部分。';
+  else{const hit=keys.filter(k=>u.includes(' '+nrm(k)+' ')||u.includes(nrm(k)));
+    $('#qRes').innerHTML=keys.map(k=>hit.includes(k)?`<span class="ok">✓ ${esc(k)}</span>`:`<span class="miss">✗ ${esc(k)}</span>`).join('　')+'<br>'+(hit.length===keys.length?'关键短语全部用对了！':'把打叉的关键短语再跟读两遍。')}
+  $('#qAns').hidden=false;$('#qShow').hidden=true;$('#qHint').hidden=true;
+  if(qCur.a)say(qCur.a,$('#qPlay'));else speakAI(qCur.en);
+}
+function initQuiz(){
+  $('#qScene').innerHTML='<option value="all">全部场景</option>'+D.scenes.map(s=>`<option value="${esc(s.id)}">${esc(s.name)}</option>`).join('');
+  qGenUI();qNext();
+}
+$('#qScene').addEventListener('change',()=>{qSoon=[];qGenUI();qNext()});
+/* 场景卡片 → 专项练习 */
+document.addEventListener('click',e=>{const b=e.target.closest('[data-quiz]');if(!b)return;$('#qScene').value=b.dataset.quiz;qSoon=[];qGenUI();qNext();location.hash='#quiz';scrollTo({top:$('nav').offsetTop,behavior:'smooth'})});
+/* ---- AI：出题 / 批改 / 朗读（用打开页面的人自己的 Claude 额度）---- */
+let SAMPLE=null,TTS=null,AI={};
+try{AI=JSON.parse(localStorage.getItem('me80-ai')||'{}')}catch(e){}
+function aiItems(sc){const ids=sc==='all'?Object.keys(AI):[sc];return ids.flatMap(id=>{const s=D.scenes.find(x=>x.id===id);return (AI[id]||[]).map((q,k)=>({en:q.en,zh:q.zh,scene:s?s.name:id,id:'ai:'+id+':'+k,ai:true,a:''}))})}
+function qGenUI(){const on=!!SAMPLE;$('#qGen').hidden=!on;if(!on)return;const sc=$('#qScene').value;$('#qGen').disabled=false;$('#qGen').textContent=sc==='all'?'✨ AI 出题（先选一个场景）':'✨ AI 再出 5 题';if(sc==='all')$('#qGen').disabled=true}
+function speakAI(en){if(!TTS)return;TTS.speak(plain(en),{language:'en',rate:slow?0.8:1}).catch(()=>{})}
+$('#qPlay').addEventListener('click',e=>{if(!qCur||qCur.a)return;e.stopImmediatePropagation();speakAI(qCur.en)},true);
+const msg=(t)=>{$('#qGenMsg').textContent=t;$('#qGenMsg').hidden=!t};
+$('#qGen').addEventListener('click',async()=>{
+  const sc=$('#qScene').value,s=D.scenes.find(x=>x.id===sc);if(!s||!SAMPLE)return;
+  const have=(AI[sc]||[]).map(q=>plain(q.en));
+  $('#qGen').disabled=true;msg('AI 正在出题…（约 10–20 秒）');
+  const prompt=`You write practice items for Chinese professionals learning meeting English.
+Scene: ${s.en} (${s.name}). Tip: ${s.tip}
+Key phrases taught in this scene (with [[ ]] around the fixed chunk):
+${s.phrases.map(p=>'- '+p.en).join('\n')}
+Already generated (do NOT repeat): ${have.join(' | ')||'none'}
+
+Write 5 NEW realistic lines someone would actually say in this kind of meeting, set in varied concrete work situations (product launch, budget, hiring, client delay, data review, etc.).
+Rules:
+- Each line must reuse one of the key phrases above (it may adapt pronouns/tense) and wrap that fixed chunk in [[ ]]. Exactly one or two [[ ]] chunks per line.
+- Natural spoken business English, 8–22 words, no rare idioms.
+- "zh": a natural Simplified Chinese version a learner would translate from (not word-for-word).
+Return JSON only: {"items":[{"zh":"...","en":"..."}]}`;
+  try{
+    const r=await SAMPLE.json(prompt,{modelTier:'quick'});
+    const items=(r&&r.items||[]).filter(x=>x&&typeof x.zh==='string'&&typeof x.en==='string'&&/\[\[.+?\]\]/.test(x.en)).slice(0,5).map(x=>({zh:x.zh.slice(0,200),en:x.en.slice(0,300)}));
+    if(!items.length)throw{message:'没有拿到可用的题目'};
+    AI[sc]=(AI[sc]||[]).concat(items);try{localStorage.setItem('me80-ai',JSON.stringify(AI))}catch(e){}
+    msg(`已加入 ${items.length} 道 AI 新题（本场景共 ${AI[sc].length} 道，存在本浏览器）。`);
+    qSoon=items.map((x,k)=>({id:'ai:'+sc+':'+(AI[sc].length-items.length+k),at:qSeen+1+k}));qNext();
+  }catch(err){msg(err&&err.code==='rate_limited'?'调用太频繁了，等一会儿再试。':err&&err.code==='not_granted'?'没有授权 AI 调用。':'出题失败：'+((err&&err.message)||'请稍后再试'));if(err&&err.code==='not_granted'){SAMPLE=null}}
+  qGenUI();
+});
+$('#qAi').addEventListener('click',async()=>{
+  if(!SAMPLE||!qCur)return;const mine=$('#qIn').value.trim();if(!mine)return;
+  const fb=$('#qFb');fb.hidden=false;fb.textContent='AI 批改中…';$('#qAi').disabled=true;
+  const prompt=`你是会议英语教练。学习者把中文翻成英文，请用简体中文简短点评（不超过 120 字）。
+中文：${qCur.zh}
+参考答案：${plain(qCur.en)}（必须掌握的固定短语：${keysOf(qCur.en).join(' / ')}）
+学习者的翻译：${mine}
+
+格式：
+评分：x/5
+问题：最多 3 条（语法/用词/语气是否像开会时说的话；没有问题就写“无”）
+更自然的说法：给一句改写，尽量保留学习者原句结构，并用上固定短语`;
+  try{const r=await SAMPLE(prompt,{modelTier:'quick',onText:({text})=>{fb.textContent=text}});fb.textContent=r.text}
+  catch(err){fb.textContent=err&&err.code==='rate_limited'?'调用太频繁了，等一会儿再试。':'批改失败，请稍后再试。'}
+  $('#qAi').disabled=false;
+});
+if(window.claude&&claude.use){
+  claude.use('sample').then(x=>{SAMPLE=x;if(D)qGenUI()}).catch(()=>{});
+  claude.use('tts').then(x=>{TTS=x}).catch(()=>{});
+}
+$('#qCore').addEventListener('click',e=>{qCoreOnly=!qCoreOnly;e.currentTarget.classList.toggle('on',qCoreOnly);qSoon=[];qNext()});
+$('#qHint').addEventListener('click',()=>{if(!qCur)return;$('#qHintTxt').textContent='关键短语：'+keysOf(qCur.en).map(mask).join('  /  ');$('#qHintTxt').hidden=false});
+$('#qShow').addEventListener('click',qReveal);
+$('#qIn').addEventListener('keydown',e=>{if(e.key==='Enter'&&(e.metaKey||e.ctrlKey)){e.preventDefault();qReveal()}});
+$('#qGot').addEventListener('click',()=>{QS[qCur.id]=Math.min((QS[qCur.id]||0)+1,5);qSave();qNext()});
+$('#qAgain').addEventListener('click',()=>{QS[qCur.id]=0;qSave();qSoon.push({id:qCur.id,at:qSeen+3});qNext()});
+addEventListener('hashchange',route);route();
+fetch('content.json',{cache:'no-cache'}).then(r=>r.json()).then(j=>{D=j;renderAll()}).catch(()=>{$('#scenes').innerHTML='<p class="note">内容加载失败，请刷新页面。</p>'});
+}
+</script>
+</body></html>
