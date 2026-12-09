@@ -84,9 +84,7 @@
      "c": "BBC Learning English",
      "len": "3:40"
     }
-   ],
-   "drill": "audio/drill-open.mp3",
-   "drillLen": 74
+   ]
   },
   {
    "id": "smalltalk",
@@ -161,9 +159,7 @@
      "c": "English with Lucy",
      "len": "30:44"
     }
-   ],
-   "drill": "audio/drill-smalltalk.mp3",
-   "drillLen": 59
+   ]
   },
   {
    "id": "online",
@@ -238,9 +234,7 @@
      "c": "High Level Listening",
      "len": "32:30"
     }
-   ],
-   "drill": "audio/drill-online.mp3",
-   "drillLen": 69
+   ]
   },
   {
    "id": "update",
@@ -324,9 +318,7 @@
      "c": "Elena Adamova",
      "len": "3:41"
     }
-   ],
-   "drill": "audio/drill-update.mp3",
-   "drillLen": 74
+   ]
   },
   {
    "id": "risk",
@@ -407,9 +399,7 @@
      "c": "Dr. Grace Lee",
      "len": "10:24"
     }
-   ],
-   "drill": "audio/drill-risk.mp3",
-   "drillLen": 78
+   ]
   },
   {
    "id": "ask",
@@ -489,9 +479,7 @@
      "c": "Alexander Lyon",
      "len": "3:48"
     }
-   ],
-   "drill": "audio/drill-ask.mp3",
-   "drillLen": 64
+   ]
   },
   {
    "id": "suggest",
@@ -573,9 +561,7 @@
      "c": "Derek Callan",
      "len": "11:22"
     }
-   ],
-   "drill": "audio/drill-suggest.mp3",
-   "drillLen": 70
+   ]
   },
   {
    "id": "disagree",
@@ -658,9 +644,7 @@
      "c": "mmmEnglish",
      "len": "15:54"
     }
-   ],
-   "drill": "audio/drill-disagree.mp3",
-   "drillLen": 81
+   ]
   },
   {
    "id": "jump",
@@ -744,9 +728,7 @@
      "c": "Learn English with Harry",
      "len": "19:11"
     }
-   ],
-   "drill": "audio/drill-jump.mp3",
-   "drillLen": 58
+   ]
   },
   {
    "id": "clarify",
@@ -827,9 +809,7 @@
      "c": "ESLgold.com",
      "len": "4:09"
     }
-   ],
-   "drill": "audio/drill-clarify.mp3",
-   "drillLen": 75
+   ]
   },
   {
    "id": "park",
@@ -910,9 +890,7 @@
      "c": "Kara Ronin",
      "len": "8:34"
     }
-   ],
-   "drill": "audio/drill-park.mp3",
-   "drillLen": 66
+   ]
   },
   {
    "id": "data",
@@ -991,9 +969,7 @@
      "c": "ABC Australia",
      "len": "10:13"
     }
-   ],
-   "drill": "audio/drill-data.mp3",
-   "drillLen": 77
+   ]
   },
   {
    "id": "deadline",
@@ -1073,9 +1049,7 @@
      "c": "",
      "len": "8:10"
     }
-   ],
-   "drill": "audio/drill-deadline.mp3",
-   "drillLen": 74
+   ]
   },
   {
    "id": "decide",
@@ -1156,9 +1130,7 @@
      "c": "Derek Callan",
      "len": "4:26"
     }
-   ],
-   "drill": "audio/drill-decide.mp3",
-   "drillLen": 56
+   ]
   },
   {
    "id": "credit",
@@ -1235,9 +1207,84 @@
      "c": "Enhance.training",
      "len": "7:26"
     }
-   ],
-   "drill": "audio/drill-credit.mp3",
-   "drillLen": 69
+   ]
+  },
+  {
+   "id": "retro",
+   "name": "复盘：进度与人力",
+   "en": "Retrospective",
+   "tip": "按“做得好的 → 没做好的 → 原因 → 下次怎么做”说；进度和人力问题直接给数字。",
+   "phrases": [
+    {
+     "en": "Let's start with [[what went well]], then [[what didn't go well]].",
+     "zh": "先说做得好的，再说没做好的。",
+     "core": true,
+     "yt": true,
+     "a": "audio/f-ab48c3ecf3.mp3"
+    },
+    {
+     "en": "We're [[on track]] for most items, but the dashboard [[slipped]] by a week.",
+     "zh": "大部分事项按计划推进，但看板晚了一周。",
+     "core": true,
+     "yt": true,
+     "a": "audio/f-7ce3de78a3.mp3"
+    },
+    {
+     "en": "Honestly, we [[didn't have the bandwidth]] to finish the migration this sprint.",
+     "zh": "说实话，这个冲刺我们没有精力把迁移做完。",
+     "core": true,
+     "yt": true,
+     "a": "audio/f-751c51be7b.mp3"
+    },
+    {
+     "en": "We [[hit our target]] of 120 sign-ups two weeks early.",
+     "zh": "我们提前两周达成了 120 个注册的目标。",
+     "yt": true,
+     "a": "audio/f-280e674328.mp3"
+    },
+    {
+     "en": "We [[missed the deadline]] because of a late dependency.",
+     "zh": "因为上游依赖交付晚了，我们错过了截止时间。",
+     "yt": true,
+     "a": "audio/f-28679fdbdd.mp3"
+    },
+    {
+     "en": "The team was [[spread too thin]] across three projects.",
+     "zh": "团队同时做三个项目，人手太分散了。",
+     "yt": true,
+     "a": "audio/f-abcbcc26dd.mp3"
+    },
+    {
+     "en": "We [[don't have the capacity]] to take this on until Q1.",
+     "zh": "Q1 之前我们没有人力接这个。",
+     "yt": true,
+     "a": "audio/f-2983baf7f7.mp3"
+    },
+    {
+     "en": "[[We underestimated]] how long testing would take.",
+     "zh": "我们低估了测试要花的时间。",
+     "yt": true,
+     "a": "audio/f-e33ebf915b.mp3"
+    },
+    {
+     "en": "[[The main takeaway is]] we need to lock the scope earlier.",
+     "zh": "最主要的收获是：要更早锁定范围。",
+     "yt": true,
+     "a": "audio/f-2c75071572.mp3"
+    },
+    {
+     "en": "[[Big shout-out to]] Lisa for jumping in on testing.",
+     "zh": "特别感谢 Lisa 临时顶上测试。",
+     "yt": true,
+     "a": "audio/f-bb00091282.mp3"
+    },
+    {
+     "en": "[[Going forward]], let's [[flag blockers]] in the daily stand-up.",
+     "zh": "以后有阻碍就在每日站会上提出来。",
+     "yt": true,
+     "a": "audio/f-67a76a5b07.mp3"
+    }
+   ]
   },
   {
    "id": "close",
@@ -1321,9 +1368,7 @@
      "c": "Elena Adamova",
      "len": "4:09"
     }
-   ],
-   "drill": "audio/drill-close.mp3",
-   "drillLen": 73
+   ]
   }
  ],
  "dialogues": [
@@ -1367,9 +1412,7 @@
      "zh": "好的，我随时同步。",
      "a": "audio/f-d4a6d52cdb.mp3"
     }
-   ],
-   "full": "audio/dialogue-0.mp3",
-   "fullLen": 22
+   ]
   },
   {
    "title": "评审会：委婉反对一个方案",
@@ -1405,9 +1448,7 @@
      "zh": "那我们会后聊，周五前定清单。",
      "a": "audio/f-37c14e0258.mp3"
     }
-   ],
-   "full": "audio/dialogue-1.mp3",
-   "fullLen": 24
+   ]
   },
   {
    "title": "客户会：没听清对方要求",
@@ -1449,9 +1490,7 @@
      "zh": "好的，可以做到。会后我书面确认。",
      "a": "audio/f-0e2a7dc5e0.mp3"
     }
-   ],
-   "full": "audio/dialogue-2.mp3",
-   "fullLen": 25
+   ]
   },
   {
    "title": "跨部门会：话题跑偏拉回来",
@@ -1487,9 +1526,7 @@
      "zh": "我先记下。回到上线计划。",
      "a": "audio/f-87baf5b903.mp3"
     }
-   ],
-   "full": "audio/dialogue-3.mp3",
-   "fullLen": 19
+   ]
   },
   {
    "title": "开会前一分钟：寒暄暖场",
@@ -1531,9 +1568,7 @@
      "zh": "就安静待着，挺好。好，人到齐了，开始吧。",
      "a": "audio/f-bbbc0e39bc.mp3"
     }
-   ],
-   "full": "audio/dialogue-4.mp3",
-   "fullLen": 24
+   ]
   },
   {
    "title": "线上会议：网络卡顿",
@@ -1575,9 +1610,7 @@
      "zh": "还没。啊，出来了。请继续。",
      "a": "audio/f-2a71b895af.mp3"
     }
-   ],
-   "full": "audio/dialogue-5.mp3",
-   "fullLen": 21
+   ]
   },
   {
    "title": "项目会：主动提建议",
@@ -1619,9 +1652,7 @@
      "zh": "先试一个月看看效果。",
      "a": "audio/f-4c581397e2.mp3"
     }
-   ],
-   "full": "audio/dialogue-6.mp3",
-   "fullLen": 20
+   ]
   },
   {
    "title": "资源会：委婉拒绝加活",
@@ -1663,9 +1694,7 @@
      "zh": "那我周一开始写报告，周三给你。",
      "a": "audio/f-d2381d3da3.mp3"
     }
-   ],
-   "full": "audio/dialogue-7.mp3",
-   "fullLen": 26
+   ]
   },
   {
    "title": "决策会：推动拍板",
@@ -1707,9 +1736,7 @@
      "zh": "好，就选方案二。我今天找财务签字。",
      "a": "audio/f-b888c68fef.mp3"
     }
-   ],
-   "full": "audio/dialogue-8.mp3",
-   "fullLen": 25
+   ]
   },
   {
    "title": "数据复盘：解释下滑",
@@ -1751,9 +1778,7 @@
      "zh": "我建议接下来两周把部分预算转到再营销。",
      "a": "audio/f-7221ea1ae5.mp3"
     }
-   ],
-   "full": "audio/dialogue-9.mp3",
-   "fullLen": 24
+   ]
   },
   {
    "title": "周会收尾：确认分工",
@@ -1795,9 +1820,7 @@
      "zh": "好，今天就到这里，我会发纪要。",
      "a": "audio/f-1c6d84f44c.mp3"
     }
-   ],
-   "full": "audio/dialogue-10.mp3",
-   "fullLen": 20
+   ]
   },
   {
    "title": "周一例会：开场定调",
@@ -1839,9 +1862,7 @@
      "zh": "好的，我先来？",
      "a": "audio/m-adb3faba1f.mp3"
     }
-   ],
-   "full": "audio/dialogue-11.mp3",
-   "fullLen": 24
+   ]
   },
   {
    "title": "项目会：提前预警风险",
@@ -1883,9 +1904,7 @@
      "zh": "好主意，就这么办。",
      "a": "audio/m-fa7b0c1f23.mp3"
     }
-   ],
-   "full": "audio/dialogue-12.mp3",
-   "fullLen": 26
+   ]
   },
   {
    "title": "需求会：追问细节",
@@ -1933,9 +1952,7 @@
      "zh": "应该是 IT 的 Dana。",
      "a": "audio/m-d53f0ebdab.mp3"
     }
-   ],
-   "full": "audio/dialogue-13.mp3",
-   "fullLen": 24
+   ]
   },
   {
    "title": "复盘会：点名感谢",
@@ -1977,9 +1994,7 @@
      "zh": "确保把这个好结果写进给董事会的汇报里。",
      "a": "audio/f-d31dac14da.mp3"
     }
-   ],
-   "full": "audio/dialogue-14.mp3",
-   "fullLen": 25
+   ]
   },
   {
    "title": "站会：被插话时拿回发言",
@@ -2015,9 +2030,55 @@
      "zh": "谢谢。主要原因是结账 bug。接着 Lee 昨天说的，修复方案已经找到了。",
      "a": "audio/f-db14f2b31e.mp3"
     }
-   ],
-   "full": "audio/dialogue-15.mp3",
-   "fullLen": 23
+   ]
+  },
+  {
+   "title": "复盘会：没做完 + 人力不够",
+   "scene": "retro",
+   "lines": [
+    {
+     "s": "Manager",
+     "en": "So, [[how did the sprint go]]?",
+     "zh": "这个冲刺怎么样？",
+     "a": "audio/m-c44732e4ab.mp3"
+    },
+    {
+     "s": "You",
+     "en": "Mixed. We're [[on track]] for the launch, but the reporting piece [[slipped]] to next sprint.",
+     "zh": "有好有坏。上线按计划推进，但报表部分推到下个冲刺了。",
+     "a": "audio/f-1f7e1eb48e.mp3"
+    },
+    {
+     "s": "Manager",
+     "en": "What happened there?",
+     "zh": "那部分怎么了？",
+     "a": "audio/m-64141ae590.mp3"
+    },
+    {
+     "s": "You",
+     "en": "[[To be honest]], we [[didn't have the bandwidth]]. Two people got pulled into a client escalation.",
+     "zh": "说实话，没精力了。有两个人被拉去处理客户升级的问题。",
+     "a": "audio/f-87b9e0940e.mp3"
+    },
+    {
+     "s": "Manager",
+     "en": "Okay. What would you do differently?",
+     "zh": "好，下次会怎么做？",
+     "a": "audio/m-144ab72d07.mp3"
+    },
+    {
+     "s": "You",
+     "en": "[[Going forward]], I'd [[flag it earlier]] so we can re-plan, instead of finding out at the end.",
+     "zh": "以后我会更早提出来，好重新规划，而不是到最后才发现。",
+     "a": "audio/f-b8ad63fce1.mp3"
+    },
+    {
+     "s": "Manager",
+     "en": "Makes sense. Let's add that as an action item.",
+     "zh": "有道理，记成待办。",
+     "a": "audio/m-dadd2365c1.mp3"
+    }
+   ]
   }
  ],
  "fillers": [
@@ -2332,12 +2393,12 @@
    "date": "2026-12-09",
    "title": "v2.0 内容扩充 + 关键短语高亮",
    "items": [
-    "场景从 9 个扩到 16 个，新增会前寒暄、线上会议状况、提问与追问、提建议、截止时间与资源、推动决定、认可与感谢",
-    "表达从 54 句扩到 160 句，每句的关键短语用颜色标出",
+    "场景从 9 个扩到 17 个，新增会前寒暄、线上会议状况、提问与追问、提建议、截止时间与资源、推动决定、认可与感谢",
+    "表达从 54 句扩到 171 句，每句的关键短语用颜色标出",
     "从 13 支 YouTube 会议英语视频的字幕（约 4.6 万词）中筛出母语者高频说法，标注“视频高频”",
-    "完整对话从 4 段扩到 16 段，口头禅从 20 条扩到 40 条，全部 Seed Speech 录音",
+    "完整对话从 4 段扩到 17 段，口头禅从 20 条扩到 40 条，全部 Seed Speech 录音",
     "播放支持 0.75 倍慢速跟读",
-    "新增 16 条场景跟读音轨（每句后留白跟读）和 16 条对话整段音轨"
+    "新增 17 条场景跟读音轨（每句后留白跟读）和 17 条对话整段音轨"
    ]
   }
  ],

@@ -1653,5 +1653,1440 @@
     ]
    }
   ]
+ },
+ {
+  "vid": "k8K6wQLxooU",
+  "meeting": "产品团队周会",
+  "channel": "GitLab Unfiltered",
+  "scene": "smalltalk",
+  "title": "同事陆续进会：打招呼 + 欢迎回来 + 开始",
+  "start": 4,
+  "end": 20,
+  "why": "人陆续进来时，挨个叫名字打招呼；有人休假回来说一句 welcome back，人齐了就 let's kick off。",
+  "lines": [
+   {
+    "t": 5.0,
+    "sp": "",
+    "en": "Hey Daniel, hey Eric.",
+    "zh": "嗨 Daniel，嗨 Eric。"
+   },
+   {
+    "t": 8.5,
+    "sp": "",
+    "en": "Hello.",
+    "zh": "你好。"
+   },
+   {
+    "t": 9.5,
+    "sp": "",
+    "en": "[[Welcome back]], Eric.",
+    "zh": "欢迎回来，Eric。"
+   },
+   {
+    "t": 10.9,
+    "sp": "",
+    "en": "Thanks so much. Yeah, [[it's great to be here]].",
+    "zh": "非常感谢，能回来真好。"
+   },
+   {
+    "t": 13.1,
+    "sp": "",
+    "en": "Hi, Virginia.",
+    "zh": "嗨，Virginia。"
+   },
+   {
+    "t": 8.5,
+    "sp": "",
+    "en": "Hello.",
+    "zh": "你好。"
+   },
+   {
+    "t": 9.5,
+    "sp": "",
+    "en": "All right, [[let's kick off]].",
+    "zh": "好，我们开始吧。"
+   }
+  ],
+  "keys": [
+   {
+    "t": 9.5,
+    "k": "Welcome back",
+    "zh": "欢迎回来",
+    "note": "同事休假、出差回来时的标准寒暄。",
+    "alt": [
+     "Good to have you back."
+    ]
+   },
+   {
+    "t": 10.9,
+    "k": "It's great to be here.",
+    "zh": "能回来真好",
+    "note": "回应欢迎的万能句。",
+    "alt": [
+     "Glad to be back."
+    ]
+   },
+   {
+    "t": 9.5,
+    "k": "Let's kick off.",
+    "zh": "我们开始吧",
+    "note": "寒暄结束、进入正题的信号。",
+    "alt": [
+     "Let's get started.",
+     "Shall we?"
+    ]
+   }
+  ]
+ },
+ {
+  "vid": "CeB-PAz0mDk",
+  "meeting": "Design System 双周会",
+  "channel": "GitLab Unfiltered",
+  "scene": "online",
+  "title": "在公共办公区开会：先说明音量问题",
+  "start": 16,
+  "end": 33,
+  "why": "自己这边环境不理想时，开场先说一句，提前管理大家的预期。",
+  "lines": [
+   {
+    "t": 17.8,
+    "sp": "",
+    "en": "All right.",
+    "zh": "好。"
+   },
+   {
+    "t": 18.7,
+    "sp": "",
+    "en": "Looking at the agenda for today — first off, I'm in the co-working space, so [[I'm kind of whispering]].",
+    "zh": "看今天的议程——先说一下，我在共享办公区，所以说话比较小声。"
+   },
+   {
+    "t": 22.9,
+    "sp": "",
+    "en": "[[Sorry if I'm too quiet.]] I promise I won't yell suddenly.",
+    "zh": "如果太小声了先说声抱歉。我保证不会突然大喊。"
+   },
+   {
+    "t": 25.9,
+    "sp": "",
+    "en": "So [[if you need to turn the volume up]], you'll be safe.",
+    "zh": "所以你们要是需要把音量调大，放心调。"
+   },
+   {
+    "t": 30.1,
+    "sp": "",
+    "en": "So, looking at the roadmap review.",
+    "zh": "好，来看路线图回顾。"
+   }
+  ],
+  "keys": [
+   {
+    "t": 18.7,
+    "k": "first off, I'm in…, so…",
+    "zh": "先说一下，我在……所以……",
+    "note": "开场先交代自己的环境。",
+    "alt": [
+     "Heads up, I'm in a noisy place."
+    ]
+   },
+   {
+    "t": 22.9,
+    "k": "Sorry if I'm too quiet.",
+    "zh": "如果太小声了抱歉",
+    "note": "",
+    "alt": [
+     "Let me know if you can't hear me."
+    ]
+   },
+   {
+    "t": 25.9,
+    "k": "turn the volume up",
+    "zh": "把音量调大",
+    "note": "",
+    "alt": [
+     "Can you hear me okay?"
+    ]
+   }
+  ]
+ },
+ {
+  "vid": "WYMgl3JLJ4E",
+  "meeting": "Plan 组周会（录制中断后）",
+  "channel": "GitLab Unfiltered",
+  "scene": "online",
+  "title": "录制断了重新接上：我们讲到哪了？",
+  "start": 0,
+  "end": 31,
+  "why": "会议中断后重新连上，先说明情况，再问“讲到哪了”，快速接回议程。",
+  "lines": [
+   {
+    "t": 7.7,
+    "sp": "",
+    "en": "All right, I think you had the next question.",
+    "zh": "好，我记得下一个问题是你的。"
+   },
+   {
+    "t": 13.8,
+    "sp": "",
+    "en": "[[I will attempt to stitch these together]], these two recordings.",
+    "zh": "我会试着把这两段录像拼起来。"
+   },
+   {
+    "t": 18.3,
+    "sp": "",
+    "en": "[[Where did you get to in the agenda?]]",
+    "zh": "议程你们讲到哪了？"
+   },
+   {
+    "t": 23.4,
+    "sp": "",
+    "en": "Are we on number five? Are we still talking through your last?",
+    "zh": "到第五项了吗？还在讲你上一项吗？"
+   },
+   {
+    "t": 26.6,
+    "sp": "",
+    "en": "Yeah.",
+    "zh": "对。"
+   },
+   {
+    "t": 27.8,
+    "sp": "",
+    "en": "Cool.",
+    "zh": "好。"
+   }
+  ],
+  "keys": [
+   {
+    "t": 13.8,
+    "k": "stitch these together",
+    "zh": "把两段拼起来",
+    "note": "录制或会议中断后的说法。",
+    "alt": [
+     "We got cut off, let me restart the recording."
+    ]
+   },
+   {
+    "t": 18.3,
+    "k": "Where did you get to?",
+    "zh": "你们讲到哪了？",
+    "note": "掉线或迟到后接回会议最好用的一句。",
+    "alt": [
+     "Where were we?",
+     "What did I miss?"
+    ]
+   },
+   {
+    "t": 23.4,
+    "k": "Are we on number five?",
+    "zh": "到第五项了吗？",
+    "note": "用议程编号确认进度。",
+    "alt": []
+   }
+  ]
+ },
+ {
+  "vid": "TzMlQUVyFJw",
+  "meeting": "Design System 双周会",
+  "channel": "GitLab Unfiltered",
+  "scene": "disagree",
+  "title": "文档放哪里？“我想稍微反驳一下”",
+  "start": 1146,
+  "end": 1265,
+  "why": "反对时先降调（maybe / a little bit），给出理由，再说“这是唯一的原因”；对方回应时讲清楚自己的担心。（Pajamas 是 GitLab 设计系统的名字）",
+  "lines": [
+   {
+    "t": 1148.0,
+    "sp": "",
+    "en": "I think we should put this in the Pajamas docs, because what we're seeing is that this auditing is going to be beneficial for more than just dark mode.",
+    "zh": "我觉得应该放进 Pajamas 文档，因为这套审查不只对暗黑模式有用。"
+   },
+   {
+    "t": 1164.1,
+    "sp": "",
+    "en": "And you're talking about repo docs — not Pajamas, not design.gitlab.com?",
+    "zh": "你说的是仓库里的文档，不是 Pajamas 设计站？"
+   },
+   {
+    "t": 1170.4,
+    "sp": "",
+    "en": "Design.gitlab.com is what I mean.",
+    "zh": "我说的就是 design.gitlab.com。"
+   },
+   {
+    "t": 1171.8,
+    "sp": "",
+    "en": "[[I would maybe push back a little bit on that]], because we don't typically put content like that in there.",
+    "zh": "这点我想稍微反驳一下，因为我们一般不在那里放这类内容。"
+   },
+   {
+    "t": 1184.8,
+    "sp": "",
+    "en": "[[That's the only reason.]]",
+    "zh": "就这一个原因。"
+   },
+   {
+    "t": 1188.1,
+    "sp": "",
+    "en": "Yeah. And it just requires a little more overhead to format and edit, because we have to go through the MR process and stuff,",
+    "zh": "而且排版和修改都要多花功夫，因为得走合并请求流程，"
+   },
+   {
+    "t": 1194.1,
+    "sp": "",
+    "en": "where if it's just like an issue, it's a lot easier for us to make updates and changes and be more nimble with it.",
+    "zh": "如果只是一个 issue，更新和修改就容易得多，也更灵活。"
+   },
+   {
+    "t": 1197.4,
+    "sp": "",
+    "en": "If it's Pajamas docs, it's going to be a little slower.",
+    "zh": "放进 Pajamas 文档的话会慢一些。"
+   },
+   {
+    "t": 1214.1,
+    "sp": "",
+    "en": "We have Pajamas migration days. I felt like those all lived in issues, and there wasn't like a permanent home for that stuff.",
+    "zh": "我们以前有 Pajamas 迁移日，那些内容都放在 issue 里，没有一个固定的地方。"
+   },
+   {
+    "t": 1219.3,
+    "sp": "",
+    "en": "But now that we're coming back a year later, [[that feels like a mistake]].",
+    "zh": "但一年后回头看，那感觉是个错误。"
+   },
+   {
+    "t": 1225.8,
+    "sp": "",
+    "en": "[[That's my concern]] — have you tried searching for an issue in GitLab? The information gets lost without being somewhere like the handbook or Pajamas.",
+    "zh": "这就是我担心的——你试过在 GitLab 里搜 issue 吗？不放进手册或 Pajamas，信息就丢了。"
+   },
+   {
+    "t": 1246.0,
+    "sp": "",
+    "en": "[[The one piece that I would struggle with is]] there's no opportunity then for threads or conversation around it.",
+    "zh": "我唯一纠结的一点是：那样就没法围绕它讨论、留言了。"
+   },
+   {
+    "t": 1257.3,
+    "sp": "",
+    "en": "So as people have questions, they run into problems, where do they go to ask? Where do we capture that?",
+    "zh": "大家有问题、遇到困难时去哪问？我们在哪里收集这些？"
+   }
+  ],
+  "keys": [
+   {
+    "t": 1171.8,
+    "k": "I would maybe push back a little bit on that",
+    "zh": "这点我想稍微反驳一下",
+    "note": "maybe + a little bit 双重降调，反对得很客气。",
+    "alt": [
+     "I'm not sure I agree with that.",
+     "Can I offer a different view?"
+    ]
+   },
+   {
+    "t": 1184.8,
+    "k": "That's the only reason.",
+    "zh": "就这一个原因",
+    "note": "说明反对只针对这一点，不是全盘否定。",
+    "alt": []
+   },
+   {
+    "t": 1219.3,
+    "k": "that feels like a mistake",
+    "zh": "感觉是个错误",
+    "note": "用 feels like 讲自己的判断，不绝对。",
+    "alt": [
+     "In hindsight, that wasn't ideal."
+    ]
+   },
+   {
+    "t": 1225.8,
+    "k": "That's my concern",
+    "zh": "这就是我担心的",
+    "note": "把反对说成“担心”，更容易被接受。",
+    "alt": [
+     "My worry is…"
+    ]
+   },
+   {
+    "t": 1246.0,
+    "k": "The one piece I would struggle with is…",
+    "zh": "我唯一纠结的一点是……",
+    "note": "只挑一个点提不同意见。",
+    "alt": [
+     "The only thing I'd flag is…"
+    ]
+   }
+  ]
+ },
+ {
+  "vid": "AiRvgp2n8sM",
+  "meeting": "13.9 版本复盘会",
+  "channel": "GitLab Unfiltered",
+  "scene": "disagree",
+  "title": "“我要唱个反调”：先认同再提挑战",
+  "start": 1230,
+  "end": 1326,
+  "why": "先声明“原则上我不反对你”，再讲问题和更好的思路，最后用经验/文献支撑；对方用 Got it 体面收下。",
+  "lines": [
+   {
+    "t": 1234.2,
+    "sp": "",
+    "en": "[[I'm going to be somewhat contrarian.]]",
+    "zh": "我要唱个反调。"
+   },
+   {
+    "t": 1236.7,
+    "sp": "",
+    "en": "So I think it's an engineering principle, so [[I don't think I disagree with you from that perspective]].",
+    "zh": "我认为这是一条工程原则，所以从这个角度我不反对你。"
+   },
+   {
+    "t": 1241.0,
+    "sp": "",
+    "en": "[[I think the challenge that you have is that]], if you look at most open source projects and the way we're doing iteration, the reason why you're getting silence is because what most people think about is that you have to create the component first,",
+    "zh": "我觉得你面临的挑战是：看看大多数开源项目和我们的迭代方式，大家没回应，是因为多数人觉得得先把组件做出来，"
+   },
+   {
+    "t": 1253.8,
+    "sp": "",
+    "en": "which means you've got to think about all the architectural things that kind of go along with that.",
+    "zh": "那就意味着要先想清楚所有相关的架构问题。"
+   },
+   {
+    "t": 1258.3,
+    "sp": "",
+    "en": "I think in our model, actually [[a much better way of thinking is]]: it's a principle still, but if a stage or team is seeing something that looks like it should be componentized, they should be able to get that work prioritized effectively,",
+    "zh": "我觉得在我们的模式里，更好的思路是：原则不变，但如果某个团队发现某个东西该做成组件，他们应该能有效地把这件事排进优先级，"
+   },
+   {
+    "t": 1271.4,
+    "sp": "",
+    "en": "so that they can go back and do the work post-implementation of a feature.",
+    "zh": "这样做完功能之后可以回头补这项工作。"
+   },
+   {
+    "t": 1276.6,
+    "sp": "",
+    "en": "[[I think that's what's missing right now.]]",
+    "zh": "我觉得这正是现在缺的。"
+   },
+   {
+    "t": 1291.5,
+    "sp": "",
+    "en": "Because [[I guarantee that if we start with this]], what's going to happen is it's going to delay feature development, which is going to consequently cause frustration.",
+    "zh": "因为我敢保证，如果一开始就这样做，功能开发会被拖慢，接着大家就会很沮丧。"
+   },
+   {
+    "t": 1305.7,
+    "sp": "",
+    "en": "Historically in software development, the best components are built after they've been implemented once or twice — not in the first iteration.",
+    "zh": "从软件开发的历史看，最好的组件都是在实现过一两次之后才做出来的，而不是第一版。"
+   },
+   {
+    "t": 1323.3,
+    "sp": "",
+    "en": "[[Got it. Thank you.]]",
+    "zh": "明白了，谢谢。"
+   }
+  ],
+  "keys": [
+   {
+    "t": 1234.2,
+    "k": "I'm going to be somewhat contrarian.",
+    "zh": "我要唱个反调",
+    "note": "提前预告“我要说不同意见了”，听的人有心理准备。",
+    "alt": [
+     "Let me play devil's advocate."
+    ]
+   },
+   {
+    "t": 1236.7,
+    "k": "I don't think I disagree with you from that perspective",
+    "zh": "从这个角度我不反对你",
+    "note": "先找共识，再讲分歧。",
+    "alt": [
+     "I agree in principle, but…"
+    ]
+   },
+   {
+    "t": 1241.0,
+    "k": "I think the challenge is that…",
+    "zh": "我觉得问题在于……",
+    "note": "把反对点说成“挑战”，不针对人。",
+    "alt": [
+     "Where I see a problem is…"
+    ]
+   },
+   {
+    "t": 1258.3,
+    "k": "a much better way of thinking is",
+    "zh": "更好的思路是",
+    "note": "反对之后马上给替代方案。",
+    "alt": [
+     "What might work better is…"
+    ]
+   },
+   {
+    "t": 1323.3,
+    "k": "Got it. Thank you.",
+    "zh": "明白了，谢谢",
+    "note": "被反驳时体面收下。",
+    "alt": [
+     "Fair point, thanks."
+    ]
+   }
+  ]
+ },
+ {
+  "vid": "NDwdGS3Q5E0",
+  "meeting": "DORA 指标定义讨论",
+  "channel": "GitLab Unfiltered",
+  "scene": "clarify",
+  "title": "先复述自己的理解，再问“对吗？”",
+  "start": 57,
+  "end": 122,
+  "why": "讨论前先用自己的话复述定义并确认，避免两个人说的不是一回事；对方回答时也说明“这是我们的理解”。",
+  "lines": [
+   {
+    "t": 58.3,
+    "sp": "",
+    "en": "So yeah, [[let's get started from the first point]]: the definition of lead time for changes.",
+    "zh": "好，我们从第一点开始：变更前置时间的定义。"
+   },
+   {
+    "t": 66.6,
+    "sp": "",
+    "en": "So I already discussed in the issue that, [[if I understand correctly]], it's from when the merge request has been merged till the merge request has been deployed to production.",
+    "zh": "我在 issue 里已经提过，如果我理解得没错，它是从合并请求被合并，到部署上线的这段时间。"
+   },
+   {
+    "t": 93.8,
+    "sp": "",
+    "en": "[[Right? Is it correct?]]",
+    "zh": "对吧？是这样吗？"
+   },
+   {
+    "t": 96.2,
+    "sp": "",
+    "en": "So [[that's our GitLab take on it]].",
+    "zh": "这是我们 GitLab 的理解。"
+   },
+   {
+    "t": 99.1,
+    "sp": "",
+    "en": "If you look at the Google definition of lead time for changes, it says the amount of time it takes for a commit to get into production.",
+    "zh": "如果看 Google 的定义，它指的是一次提交到上线所花的时间。"
+   },
+   {
+    "t": 106.9,
+    "sp": "",
+    "en": "So now [[we get into interpretation mode]].",
+    "zh": "所以这就要看怎么理解了。"
+   },
+   {
+    "t": 112.2,
+    "sp": "",
+    "en": "Is it really from when the commit was created? Is it from when the merge request was created? Is it from when the merge request was merged?",
+    "zh": "是从提交创建时算？从合并请求创建时算？还是从合并时算？"
+   }
+  ],
+  "keys": [
+   {
+    "t": 66.6,
+    "k": "If I understand correctly, …",
+    "zh": "如果我理解得没错，……",
+    "note": "复述对方意思前的标准开头。",
+    "alt": [
+     "Just to make sure I've got this right…"
+    ]
+   },
+   {
+    "t": 93.8,
+    "k": "Right? Is it correct?",
+    "zh": "对吧？是这样吗？",
+    "note": "复述完一定要问一句确认。",
+    "alt": [
+     "Does that sound right?"
+    ]
+   },
+   {
+    "t": 96.2,
+    "k": "That's our take on it.",
+    "zh": "这是我们的理解",
+    "note": "take = 看法、理解。",
+    "alt": [
+     "That's how we see it."
+    ]
+   },
+   {
+    "t": 106.9,
+    "k": "we get into interpretation mode",
+    "zh": "这就要看怎么理解了",
+    "note": "指出定义有多种解读。",
+    "alt": [
+     "It's open to interpretation."
+    ]
+   }
+  ]
+ },
+ {
+  "vid": "q1SofcOjgi8",
+  "meeting": "产品营销周会",
+  "channel": "GitLab Unfiltered",
+  "scene": "clarify",
+  "title": "走神了一下：“抱歉刚才没听全”",
+  "start": 410,
+  "end": 450,
+  "why": "没听全就直说，然后给出两种理解让对方选，比只说 Can you repeat 更高效。",
+  "lines": [
+   {
+    "t": 412.1,
+    "sp": "",
+    "en": "Any questions on just the webinars for the quarter?",
+    "zh": "关于这季度的网络研讨会还有问题吗？"
+   },
+   {
+    "t": 419.2,
+    "sp": "",
+    "en": "Cool. [[So sorry, I missed part of that.]] [[So you want us to]] put in what we're signed up to, [[or]] you're putting them in based upon the requests?",
+    "zh": "好。抱歉刚才没听全。你是想让我们自己填报名的场次，还是你根据需求来排？"
+   },
+   {
+    "t": 429.6,
+    "sp": "",
+    "en": "So ideally, we kind of like batch-process these.",
+    "zh": "理想情况是我们批量处理。"
+   },
+   {
+    "t": 437.9,
+    "sp": "",
+    "en": "What I'd like to do, if I ever get like five minutes of extra time that I'm not just [[jammed with stuff]]…",
+    "zh": "我想做的是——如果我能有五分钟不被各种事塞满的时间的话……"
+   }
+  ],
+  "keys": [
+   {
+    "t": 419.2,
+    "k": "So sorry, I missed part of that.",
+    "zh": "抱歉，刚才没听全",
+    "note": "比 I didn't hear you 更礼貌，也不怪对方。",
+    "alt": [
+     "Sorry, I zoned out for a second."
+    ]
+   },
+   {
+    "t": 419.2,
+    "k": "So you want us to…, or…?",
+    "zh": "你是想让我们……还是……？",
+    "note": "给出两种理解让对方选，确认最快。",
+    "alt": [
+     "Do you mean A or B?"
+    ]
+   },
+   {
+    "t": 437.9,
+    "k": "jammed with stuff",
+    "zh": "被事情塞满",
+    "note": "口语，表示很忙。",
+    "alt": [
+     "swamped",
+     "slammed"
+    ]
+   }
+  ]
+ },
+ {
+  "vid": "03efbFm7Rq8",
+  "meeting": "质量部门关键指标预告",
+  "channel": "GitLab Unfiltered",
+  "scene": "data",
+  "title": "讲指标：数字 + 对比 + 原因 + 预期",
+  "start": 7,
+  "end": 116,
+  "why": "每个指标都按同一个顺序讲：现在是多少 → 和过去/目标比 → 为什么 → 接下来预期。",
+  "lines": [
+   {
+    "t": 8.6,
+    "sp": "",
+    "en": "[[I'll go ahead and share my screen]] and [[run through the highlights and lowlights]].",
+    "zh": "我来共享屏幕，过一下亮点和不足。"
+   },
+   {
+    "t": 15.8,
+    "sp": "",
+    "en": "First off, starting with community contributors per month.",
+    "zh": "先看每月社区贡献者数量。"
+   },
+   {
+    "t": 19.0,
+    "sp": "",
+    "en": "So despite the challenges in the current quarter, I'm happy to say that we have [[increased]] our monthly community contributors [[to 100]] in October,",
+    "zh": "虽然这个季度有不少挑战，但很高兴地说，10 月的月度社区贡献者增加到了 100 人，"
+   },
+   {
+    "t": 27.5,
+    "sp": "",
+    "en": "and [[this is the highest it's been in the past six months]], [[though it's still under our target of 120]].",
+    "zh": "这是过去六个月的最高点，不过还低于 120 的目标。"
+   },
+   {
+    "t": 33.9,
+    "sp": "",
+    "en": "[[This is due to]] multiple outreach events. We did two outreach events this past quarter.",
+    "zh": "这主要得益于几次推广活动，上个季度我们办了两场。"
+   },
+   {
+    "t": 64.2,
+    "sp": "",
+    "en": "I have attached a screenshot in the agenda that shows [[a slight improvement]] in September, though [[it's proven that this is volatile]].",
+    "zh": "我在议程里附了截图，9 月有小幅改善，不过事实证明这个指标波动很大。"
+   },
+   {
+    "t": 77.3,
+    "sp": "",
+    "en": "We expect continued volatility as we focus on the base contributors.",
+    "zh": "我们专注基础贡献者期间，预计还会继续波动。"
+   },
+   {
+    "t": 88.0,
+    "sp": "",
+    "en": "Going into master pipeline stability, this has [[dipped slightly]] [[at 89%]], and this is due to us intentionally removing some retry mechanisms to accurately measure flaky tests.",
+    "zh": "再看主干流水线稳定性，略降到 89%，原因是我们有意去掉了一些重试机制，好准确衡量不稳定的测试。"
+   },
+   {
+    "t": 102.2,
+    "sp": "",
+    "en": "So the retries were hiding some of these flaky tests, which we were trying to [[get to the bottom of]].",
+    "zh": "之前的重试掩盖了一些不稳定的测试，我们想查清根源。"
+   },
+   {
+    "t": 108.3,
+    "sp": "",
+    "en": "[[We expect this to improve]], and the team is continuing to fine-tune and optimize our stability.",
+    "zh": "我们预计会回升，团队也在持续调优稳定性。"
+   }
+  ],
+  "keys": [
+   {
+    "t": 8.6,
+    "k": "run through the highlights and lowlights",
+    "zh": "过一下亮点和不足",
+    "note": "讲数据开场的固定说法。",
+    "alt": [
+     "walk you through the numbers"
+    ]
+   },
+   {
+    "t": 27.5,
+    "k": "the highest it's been in the past six months",
+    "zh": "过去六个月的最高点",
+    "note": "用时间范围做对比，数字更有意义。",
+    "alt": [
+     "a six-month high"
+    ]
+   },
+   {
+    "t": 27.5,
+    "k": "though it's still under our target of…",
+    "zh": "不过还低于……的目标",
+    "note": "好消息之后诚实补一句差距。",
+    "alt": [
+     "still short of our target"
+    ]
+   },
+   {
+    "t": 88.0,
+    "k": "dipped slightly",
+    "zh": "略有下降",
+    "note": "小幅下降的委婉说法。",
+    "alt": [
+     "went down a bit",
+     "edged down"
+    ]
+   },
+   {
+    "t": 64.2,
+    "k": "it's proven that this is volatile",
+    "zh": "事实证明波动很大",
+    "note": "提醒大家别对单月数字过度解读。",
+    "alt": [
+     "It's quite noisy month to month."
+    ]
+   },
+   {
+    "t": 108.3,
+    "k": "We expect this to improve.",
+    "zh": "我们预计会回升",
+    "note": "讲完下滑一定给预期。",
+    "alt": [
+     "We should see a recovery."
+    ]
+   }
+  ]
+ },
+ {
+  "vid": "6v3jDErYy88",
+  "meeting": "13.10 版本复盘会",
+  "channel": "GitLab Unfiltered",
+  "scene": "retro",
+  "title": "复盘会开场：目的 + 主持人 + 时间安排",
+  "start": 0,
+  "end": 48,
+  "why": "复盘会开场三件事：这次复盘什么、谁主持、时间怎么分。",
+  "lines": [
+   {
+    "t": 2.3,
+    "sp": "",
+    "en": "And [[welcome everybody to the 13.10 GitLab retrospective]].",
+    "zh": "欢迎大家参加 13.10 版本的复盘会。"
+   },
+   {
+    "t": 7.0,
+    "sp": "",
+    "en": "We just completed the 13.10 milestone and release, and we'll be discussing [[the lessons and learnings]] from that milestone here today.",
+    "zh": "我们刚完成 13.10 的里程碑和发布，今天来讨论这个阶段的经验教训。"
+   },
+   {
+    "t": 16.6,
+    "sp": "",
+    "en": "I'm Sam Goldstein; [[I'll be the moderator today]].",
+    "zh": "我是 Sam Goldstein，今天由我主持。"
+   },
+   {
+    "t": 20.1,
+    "sp": "",
+    "en": "We also have Tanya here, who's going to be taking over as moderator next time. So, hey Tanya, thanks for that.",
+    "zh": "Tanya 也在，下次由她接任主持。Tanya，谢谢你。"
+   },
+   {
+    "t": 27.1,
+    "sp": "",
+    "en": "[[In terms of the time today]], we're going to be spending about five minutes discussing the [[previous retrospective improvement tasks]], things that we talked about last time and want to follow up on.",
+    "zh": "时间安排上，先花大约五分钟过一下上次复盘的改进事项，就是上次提到、需要跟进的事。"
+   },
+   {
+    "t": 37.6,
+    "sp": "",
+    "en": "We're going to be then going into the discussion topics.",
+    "zh": "然后进入讨论议题。"
+   },
+   {
+    "t": 40.1,
+    "sp": "",
+    "en": "I think we'll be focusing the discussion this time on one topic, since there was a lot more interest in one than the other.",
+    "zh": "这次我们集中讨论一个话题，因为大家对它的兴趣明显更大。"
+   }
+  ],
+  "keys": [
+   {
+    "t": 7.0,
+    "k": "lessons and learnings",
+    "zh": "经验教训",
+    "note": "复盘会最核心的词，也常说 lessons learned。",
+    "alt": [
+     "takeaways"
+    ]
+   },
+   {
+    "t": 16.6,
+    "k": "I'll be the moderator today.",
+    "zh": "今天由我主持",
+    "note": "",
+    "alt": [
+     "I'll be facilitating today."
+    ]
+   },
+   {
+    "t": 27.1,
+    "k": "In terms of the time today",
+    "zh": "时间安排上",
+    "note": "开场说清时间分配，大家心里有数。",
+    "alt": [
+     "Here's how we'll use our time."
+    ]
+   },
+   {
+    "t": 27.1,
+    "k": "previous retrospective improvement tasks",
+    "zh": "上次复盘的改进事项",
+    "note": "复盘先回顾上次的待办有没有落实。",
+    "alt": [
+     "follow-ups from last retro"
+    ]
+   }
+  ]
+ },
+ {
+  "vid": "6v3jDErYy88",
+  "meeting": "13.10 版本复盘会",
+  "channel": "GitLab Unfiltered",
+  "scene": "retro",
+  "title": "what went well / what went wrong：坏事也能说成好事",
+  "start": 655,
+  "end": 716,
+  "why": "主持人抛出复盘三问；发言人先感谢大家，再指出“表面是做砸了，其实也是做对了”。",
+  "lines": [
+   {
+    "t": 656.6,
+    "sp": "",
+    "en": "Good news is we've actually seen a pretty significant major drop in the number of incidents and some real major improvements there.",
+    "zh": "好消息是，事故数量明显下降，这方面有很大改善。"
+   },
+   {
+    "t": 664.5,
+    "sp": "",
+    "en": "So a great time to look back, and if people have thoughts about [[what went well]] there, [[what went poorly]], [[ways we could improve]], and kind of just how the organization responded, then yeah, this is the perfect time to discuss those.",
+    "zh": "所以现在很适合回头看看：哪些做得好、哪些做得不好、哪里可以改进，以及团队是怎么应对的，正好在这里讨论。"
+   },
+   {
+    "t": 678.9,
+    "sp": "",
+    "en": "Christopher, I think you had the first comment in the doc.",
+    "zh": "Christopher，文档里第一条评论是你的。"
+   },
+   {
+    "t": 682.0,
+    "sp": "",
+    "en": "Yeah, [[I just want to say thanks for everybody's efforts]] in this, for the folks who have been involved. [[I really appreciate all the hard work there]].",
+    "zh": "对，我想先谢谢参与的每一个人，非常感谢大家的辛苦付出。"
+   },
+   {
+    "t": 691.4,
+    "sp": "",
+    "en": "The one thing, when I was reading through the retro, I thought to myself, gosh, this feels like what went wrong, but [[I could also argue that this is also what went right]].",
+    "zh": "我读复盘文档时有个想法：这看起来是做砸了的地方，但也可以说这正是做对了的地方。"
+   },
+   {
+    "t": 699.6,
+    "sp": "",
+    "en": "Certainly from a scheduling perspective it's not what went well, but we were able to [[react quickly and adjust]] and basically [[get these problems under control]].",
+    "zh": "从排期看当然不算顺利，但我们反应很快、及时调整，基本把问题控制住了。"
+   },
+   {
+    "t": 711.6,
+    "sp": "",
+    "en": "I think that's a good thing to recognize.",
+    "zh": "我觉得这一点值得肯定。"
+   }
+  ],
+  "keys": [
+   {
+    "t": 664.5,
+    "k": "what went well / what went poorly / ways we could improve",
+    "zh": "做得好的 / 做得不好的 / 可改进的",
+    "note": "复盘三问，几乎每场复盘都会出现。",
+    "alt": [
+     "what went wrong",
+     "what we'd do differently"
+    ]
+   },
+   {
+    "t": 682.0,
+    "k": "I just want to say thanks for everybody's efforts",
+    "zh": "先谢谢大家的付出",
+    "note": "复盘发言先感谢，再提问题。",
+    "alt": [
+     "Big shout-out to everyone involved."
+    ]
+   },
+   {
+    "t": 691.4,
+    "k": "I could also argue that…",
+    "zh": "也可以说……",
+    "note": "换个角度看问题，不否定别人。",
+    "alt": [
+     "Another way to look at it is…"
+    ]
+   },
+   {
+    "t": 699.6,
+    "k": "react quickly and adjust",
+    "zh": "快速反应、及时调整",
+    "note": "复盘里描述“应对得好”。",
+    "alt": [
+     "We adapted quickly."
+    ]
+   },
+   {
+    "t": 699.6,
+    "k": "get these problems under control",
+    "zh": "把问题控制住",
+    "note": "",
+    "alt": [
+     "We stabilized things."
+    ]
+   }
+  ]
+ },
+ {
+  "vid": "8C9oniGinYM",
+  "meeting": "研发部门指标与 OKR 回顾",
+  "channel": "GitLab Unfiltered",
+  "scene": "retro",
+  "title": "进度达成：先说哪些要关注，再说哪些达标",
+  "start": 22,
+  "end": 80,
+  "why": "先点出还需关注的几项，再说已达成的（on track），并说明例外情况。",
+  "lines": [
+   {
+    "t": 23.5,
+    "sp": "",
+    "en": "So just at a quick high level, we only have a couple areas that we need to focus on and attention to — specifically, actually, three areas, I should say.",
+    "zh": "先快速看一下整体：只有几个方面需要关注，准确说是三个。"
+   },
+   {
+    "t": 43.4,
+    "sp": "",
+    "en": "Those are the three areas that [[still need attention]], but we'll go through them one by one here really quickly.",
+    "zh": "这三个方面还需要关注，我们很快逐个过一下。"
+   },
+   {
+    "t": 48.1,
+    "sp": "",
+    "en": "So, because of the hiring slowdown, we've [[effectively reached our hiring plan]] [[other than]] one hire, which is a critical hire, which is still currently open, so [[we're on track]] from a development perspective.",
+    "zh": "由于招聘放缓，除了一个关键岗位还空着，我们基本完成了招聘计划，所以从研发角度看是按计划推进的。"
+   },
+   {
+    "t": 59.0,
+    "sp": "",
+    "en": "Similarly, our customer satisfaction is currently [[above 90%]].",
+    "zh": "同样，客户满意度目前在 90% 以上。"
+   }
+  ],
+  "keys": [
+   {
+    "t": 43.4,
+    "k": "still need attention",
+    "zh": "还需要关注",
+    "note": "先讲问题项，显得坦诚。",
+    "alt": [
+     "need some work"
+    ]
+   },
+   {
+    "t": 48.1,
+    "k": "We've effectively reached our…plan",
+    "zh": "我们基本完成了……计划",
+    "note": "effectively = 实际上、基本上。",
+    "alt": [
+     "We've hit our hiring target."
+    ]
+   },
+   {
+    "t": 48.1,
+    "k": "other than…",
+    "zh": "除了……之外",
+    "note": "达成目标时说明例外。",
+    "alt": [
+     "with the exception of…"
+    ]
+   },
+   {
+    "t": 48.1,
+    "k": "We're on track.",
+    "zh": "按计划推进",
+    "note": "进度达成最常用的说法。",
+    "alt": [
+     "We're on schedule.",
+     "We're ahead of plan."
+    ]
+   }
+  ]
+ },
+ {
+  "vid": "03efbFm7Rq8",
+  "meeting": "质量部门关键指标预告",
+  "channel": "GitLab Unfiltered",
+  "scene": "retro",
+  "title": "人力不够没做完：坦白 + 下季度补上",
+  "start": 403,
+  "end": 459,
+  "why": "没完成就直说原因（目标太激进、没精力），再给出什么时候补，最后说虽没达标但有进展。",
+  "lines": [
+   {
+    "t": 404.7,
+    "sp": "",
+    "en": "We were able to increase up to a hundred in October. Overall, [[it hasn't been increasing at the trajectory that we want]].",
+    "zh": "10 月我们涨到了 100，但整体来看增长没达到我们想要的速度。"
+   },
+   {
+    "t": 414.2,
+    "sp": "",
+    "en": "We are doing many experiments in Q4 to identify the most efficient way to increase contributions and contributors.",
+    "zh": "Q4 我们在做很多实验，找出提升贡献量和贡献者的最有效方法。"
+   },
+   {
+    "t": 423.1,
+    "sp": "",
+    "en": "Another challenge is we were not able to increase in our coaches as much.",
+    "zh": "另一个挑战是，教练人数没能增加多少。"
+   },
+   {
+    "t": 427.5,
+    "sp": "",
+    "en": "And this is also due to us, or myself, [[being overly ambitious]].",
+    "zh": "这也是因为我们——或者说我自己——目标定得太激进了。"
+   },
+   {
+    "t": 432.6,
+    "sp": "",
+    "en": "[[We did not get the bandwidth]] to improve our coaches materials.",
+    "zh": "我们没有精力去改进教练的培训材料。"
+   },
+   {
+    "t": 437.0,
+    "sp": "",
+    "en": "[[We aim to pick this up again]] sometime in Q1.",
+    "zh": "我们计划在 Q1 重新推进。"
+   },
+   {
+    "t": 448.1,
+    "sp": "",
+    "en": "We grade this as a zero, because overall it [[didn't decrease to our target]] of 10 minutes,",
+    "zh": "这一项我们打 0 分，因为整体没降到 10 分钟的目标，"
+   },
+   {
+    "t": 456.4,
+    "sp": "",
+    "en": "[[though the team has been making progress]].",
+    "zh": "不过团队一直在进步。"
+   }
+  ],
+  "keys": [
+   {
+    "t": 404.7,
+    "k": "It hasn't been increasing at the trajectory we want.",
+    "zh": "增长没达到想要的速度",
+    "note": "委婉说“没达标”。",
+    "alt": [
+     "We're behind where we wanted to be."
+    ]
+   },
+   {
+    "t": 427.5,
+    "k": "being overly ambitious",
+    "zh": "目标定得太激进",
+    "note": "主动承担计划失误，很真诚。",
+    "alt": [
+     "We bit off more than we could chew."
+    ]
+   },
+   {
+    "t": 432.6,
+    "k": "We did not get the bandwidth to…",
+    "zh": "我们没有精力去……",
+    "note": "人力不够最地道的说法。",
+    "alt": [
+     "We didn't have the capacity.",
+     "We were stretched thin."
+    ]
+   },
+   {
+    "t": 437.0,
+    "k": "We aim to pick this up again in…",
+    "zh": "计划在……重新推进",
+    "note": "没做完一定补一句什么时候做。",
+    "alt": [
+     "We'll revisit this next quarter."
+    ]
+   },
+   {
+    "t": 456.4,
+    "k": "though the team has been making progress",
+    "zh": "不过团队一直在进步",
+    "note": "没达标时给一句正面的。",
+    "alt": [
+     "We're moving in the right direction."
+    ]
+   }
+  ]
+ },
+ {
+  "vid": "Eym11BtJ0_g",
+  "meeting": "版本复盘会 2021-09-07",
+  "channel": "GitLab Unfiltered",
+  "scene": "retro",
+  "title": "“现在没有人力做完”：怎么说没 capacity",
+  "start": 465,
+  "end": 505,
+  "why": "直接说明因为优先级没有人力，再一起想怎么对外沟通。",
+  "lines": [
+   {
+    "t": 467.1,
+    "sp": "",
+    "en": "I will say, Christopher, currently, [[because of the priorities on the teams]], [[there probably isn't the capacity to finish it up right now]].",
+    "zh": "Christopher，我得说，目前因为各团队的优先级，现在大概没有人力把它做完。"
+   },
+   {
+    "t": 477.1,
+    "sp": "",
+    "en": "So I'm not sure what you say to the contributor when [[you won't have capacity for a while]].",
+    "zh": "所以我不知道，在一段时间内都没有人力的时候，该怎么跟贡献者说。"
+   },
+   {
+    "t": 486.6,
+    "sp": "",
+    "en": "Yeah, that's why I think [[we need to engage product]] in that discussion, right?",
+    "zh": "对，所以我觉得这个讨论需要拉产品一起。"
+   },
+   {
+    "t": 490.5,
+    "sp": "",
+    "en": "Because I think that's where [[messaging is kind of key]].",
+    "zh": "因为我觉得这里怎么沟通是关键。"
+   },
+   {
+    "t": 498.4,
+    "sp": "",
+    "en": "We can ask the community contribution person to potentially give them some suggestions on things to approach.",
+    "zh": "我们可以请负责社区贡献的人给他们一些建议。"
+   }
+  ],
+  "keys": [
+   {
+    "t": 467.1,
+    "k": "because of the priorities on the teams",
+    "zh": "因为各团队的优先级",
+    "note": "说没人力时先讲原因，不显得推脱。",
+    "alt": [
+     "given our current priorities"
+    ]
+   },
+   {
+    "t": 467.1,
+    "k": "There isn't the capacity to…",
+    "zh": "没有人力去……",
+    "note": "capacity 是复盘里最常出现的“人力”说法。",
+    "alt": [
+     "We don't have the bandwidth to…"
+    ]
+   },
+   {
+    "t": 477.1,
+    "k": "won't have capacity for a while",
+    "zh": "一段时间内都没人力",
+    "note": "",
+    "alt": [
+     "not until next quarter"
+    ]
+   },
+   {
+    "t": 486.6,
+    "k": "engage product",
+    "zh": "拉产品一起",
+    "note": "engage sb = 让某方参与进来。",
+    "alt": [
+     "loop in product"
+    ]
+   },
+   {
+    "t": 490.5,
+    "k": "messaging is key",
+    "zh": "怎么沟通是关键",
+    "note": "messaging = 对外说法。",
+    "alt": []
+   }
+  ]
+ },
+ {
+  "vid": "vKcIUw5pfOE",
+  "meeting": "Package 组 12.3 复盘会",
+  "channel": "GitLab Unfiltered",
+  "scene": "retro",
+  "title": "专门复盘没交付的事项",
+  "start": 14,
+  "end": 71,
+  "why": "复盘没完成的事：说明范围 → 怎么进行 → 请当事人自己讲原因 → 目的是找到流程问题，不是追责。",
+  "lines": [
+   {
+    "t": 16.1,
+    "sp": "",
+    "en": "I'm really only focusing on the 12.3 [[missed deliverables]] this time around.",
+    "zh": "这次我只聚焦 12.3 没交付的事项。"
+   },
+   {
+    "t": 20.2,
+    "sp": "",
+    "en": "There are some older missed deliverables. I think I'm just going to leave them alone, because they'll be reprioritized.",
+    "zh": "还有一些更早没交付的，我先不管，因为会重新排优先级。"
+   },
+   {
+    "t": 27.8,
+    "sp": "",
+    "en": "The agenda document that we have here actually shows [[the items that we missed]].",
+    "zh": "议程文档里列出了我们没完成的事项。"
+   },
+   {
+    "t": 40.0,
+    "sp": "",
+    "en": "And again, [[happy to just make changes as people feel it will be helpful]].",
+    "zh": "大家觉得哪里需要调整，随时可以改。"
+   },
+   {
+    "t": 45.4,
+    "sp": "",
+    "en": "What we're going to do is [[walk through the items we missed]], and then there's some [[action items]] and improvements to the process.",
+    "zh": "我们会逐项过一遍没完成的事，然后是一些待办和流程改进。"
+   },
+   {
+    "t": 51.8,
+    "sp": "",
+    "en": "And I don't feel like I should necessarily be driving all of this, because the people who actually had those missed deliverables can speak more appropriately to [[what happened and why]].",
+    "zh": "我觉得不该全由我来讲，因为负责这些事项的人更能说清楚发生了什么、为什么。"
+   },
+   {
+    "t": 62.0,
+    "sp": "",
+    "en": "But I think this is going to be helpful in terms of us [[identifying areas where]] process is not working well.",
+    "zh": "但我觉得这能帮我们找出流程哪里不顺。"
+   },
+   {
+    "t": 68.1,
+    "sp": "",
+    "en": "So, to kick this off…",
+    "zh": "那我们开始……"
+   }
+  ],
+  "keys": [
+   {
+    "t": 16.1,
+    "k": "missed deliverables",
+    "zh": "没交付的事项",
+    "note": "复盘里描述“没完成”的标准词。",
+    "alt": [
+     "things that slipped"
+    ]
+   },
+   {
+    "t": 45.4,
+    "k": "walk through the items we missed",
+    "zh": "逐项过一遍没完成的事",
+    "note": "",
+    "alt": [
+     "go through what slipped"
+    ]
+   },
+   {
+    "t": 51.8,
+    "k": "what happened and why",
+    "zh": "发生了什么、为什么",
+    "note": "复盘追问的核心。",
+    "alt": [
+     "root cause"
+    ]
+   },
+   {
+    "t": 62.0,
+    "k": "identifying areas where process is not working well",
+    "zh": "找出流程哪里不顺",
+    "note": "强调对事不对人。",
+    "alt": [
+     "It's about the process, not the people."
+    ]
+   }
+  ]
+ },
+ {
+  "vid": "OfIvF5iVPV8",
+  "meeting": "版本复盘会",
+  "channel": "GitLab Unfiltered",
+  "scene": "retro",
+  "title": "“大家看起来都很累”：说出人手太分散",
+  "start": 1009,
+  "end": 1057,
+  "why": "借第三方的观察说出团队过劳，再追问确认信息流的问题。",
+  "lines": [
+   {
+    "t": 1010.3,
+    "sp": "",
+    "en": "John, [[do you want to vocalize your point here]] in the agenda?",
+    "zh": "John，你要不要把议程里你写的这点说一下？"
+   },
+   {
+    "t": 1016.2,
+    "sp": "",
+    "en": "Sure.",
+    "zh": "好。"
+   },
+   {
+    "t": 1020.6,
+    "sp": "",
+    "en": "Amy Qualls, who's our new stable counterpart, she's been really great at attending our retros and being really involved.",
+    "zh": "Amy Qualls 是我们新的固定对接人，她一直积极参加我们的复盘，参与度很高。"
+   },
+   {
+    "t": 1028.6,
+    "sp": "",
+    "en": "And then we were just chatting a little bit afterwards, and she said, yeah, in the retro it had come up that people [[felt overworked and spread thin]].",
+    "zh": "会后我们聊了一会儿，她说复盘里提到大家觉得工作过量、人手太分散。"
+   },
+   {
+    "t": 1035.9,
+    "sp": "",
+    "en": "And she's like, yeah, [[y'all just seem tired]]. It's like, yeah, maybe we do.",
+    "zh": "她说，你们看起来就是很累。我想，是啊，可能确实是。"
+   },
+   {
+    "t": 1045.6,
+    "sp": "",
+    "en": "So [[am I understanding correctly that]] there are other retrospective meetings for each product group happening, and then information is not flowing into this one?",
+    "zh": "所以我理解得对吗：每个产品组都有自己的复盘会，但信息没有流到这个会里？"
+   },
+   {
+    "t": 1054.8,
+    "sp": "",
+    "en": "Or is — [[please help me understand]].",
+    "zh": "还是说——请帮我理解一下。"
+   }
+  ],
+  "keys": [
+   {
+    "t": 1010.3,
+    "k": "Do you want to vocalize your point?",
+    "zh": "你要不要把你的观点说一下？",
+    "note": "主持人请人把文档里写的内容口头讲出来。",
+    "alt": [
+     "Do you want to speak to this?"
+    ]
+   },
+   {
+    "t": 1028.6,
+    "k": "felt overworked and spread thin",
+    "zh": "觉得工作过量、人手太分散",
+    "note": "spread thin = 一个人同时顾太多事。",
+    "alt": [
+     "stretched too thin",
+     "burned out"
+    ]
+   },
+   {
+    "t": 1035.9,
+    "k": "y'all just seem tired",
+    "zh": "你们看起来都很累",
+    "note": "美式口语，y'all = you all。",
+    "alt": []
+   },
+   {
+    "t": 1045.6,
+    "k": "Am I understanding correctly that…?",
+    "zh": "我理解得对吗……？",
+    "note": "复盘里追问事实前先确认。",
+    "alt": [
+     "Just to make sure I follow…"
+    ]
+   },
+   {
+    "t": 1054.8,
+    "k": "Please help me understand.",
+    "zh": "请帮我理解一下",
+    "note": "礼貌地请对方解释。",
+    "alt": [
+     "Can you walk me through it?"
+    ]
+   }
+  ]
  }
 ]
