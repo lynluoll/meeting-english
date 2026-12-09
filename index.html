@@ -40,7 +40,7 @@ nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid
 nav .wrap{display:flex;gap:4px;overflow-x:auto;padding-block:8px}
 nav a{flex:none;text-decoration:none;color:var(--mut);font-weight:700;padding:10px 14px;border-radius:10px;min-height:44px}
 nav a.on{background:var(--blue);color:#fff}
-section{padding:28px 0 56px}
+section{padding:28px 0 56px;scroll-margin-top:64px}
 .bar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-bottom:18px}
 input[type=search]{flex:1 1 220px;font-size:16px;padding:10px 14px;border-radius:12px;border:1px solid var(--line);background:var(--card);color:var(--ink);min-height:44px}
 .chip{border:1px solid var(--line);background:var(--card);border-radius:999px;padding:8px 14px;cursor:pointer;min-height:40px;font-size:14px}
@@ -110,6 +110,29 @@ footer{border-top:1px solid var(--line);padding:24px 0 40px;color:var(--mut);fon
 :focus-visible{outline:3px solid var(--lem);outline-offset:2px}
 [hidden]{display:none!important}
 @media(max-width:760px){.hero{grid-template-columns:1fr}}
+nav a i{font-style:normal;display:none}nav a .s{display:none}
+@media(max-width:640px){
+  body{padding-bottom:calc(68px + env(safe-area-inset-bottom))}
+  nav{position:fixed;top:auto;bottom:0;left:0;right:0;border-bottom:0;border-top:1px solid var(--line);box-shadow:0 -6px 20px rgba(8,16,80,.08)}
+  nav .wrap{padding:4px 4px calc(4px + env(safe-area-inset-bottom));gap:0;justify-content:space-between;overflow:visible}
+  nav a{flex:1;display:flex;flex-direction:column;align-items:center;gap:1px;padding:6px 0;font-size:11.5px;min-height:56px;border-radius:12px}
+  nav a i{display:block;font-size:20px;line-height:1.2}
+  nav a .l{display:none}nav a .s{display:block}
+  nav a.on{background:none;color:var(--blue)}nav a.on .s{font-weight:900}
+  header{padding:22px 0 24px}
+  h1{font-size:32px}
+  .stats{gap:8px 18px;margin-top:16px}.stats b{font-size:24px}
+  .today .pc{transform:none!important}
+  .pc{padding:14px 58px 14px 16px}
+  .scene h3{font-size:19px}
+  .scene h3 [data-quiz]{margin-left:0;width:100%;margin-top:6px;min-height:44px}
+  .bar{gap:8px}
+  .bar select{flex:1 1 100%}
+  .quiz{border-radius:16px;padding:16px}
+  .qzh{font-size:21px}
+  .qbtns>*{flex:1 1 auto;min-height:46px}
+  .trk{grid-template-columns:1fr}.trk audio{width:100%}
+}
 @media(prefers-reduced-motion:reduce){.today .pc{transform:none!important}}
 </style></head><body>
 <header><div class="wrap hero">
@@ -122,7 +145,7 @@ footer{border-top:1px solid var(--line);padding:24px 0 40px;color:var(--mut);fon
   <div class="today" id="today"><h2>今日一练 · 跟读 3 句 <button class="ghost" id="shuffle">换一组</button></h2></div>
 </div></header>
 <nav><div class="wrap" id="tabs">
-  <a href="#scenes">场景表达</a><a href="#quiz">中译英练习</a><a href="#audio">跟读音频</a><a href="#videos">视频课</a><a href="#dialogues">完整对话</a><a href="#fillers">口头禅</a><a href="#plan">4 周计划</a><a href="#updates">更新日志</a>
+  <a href="#scenes"><i aria-hidden="true">📚</i><span class="l">场景表达</span><span class="s">场景</span></a><a href="#quiz"><i aria-hidden="true">✍️</i><span class="l">中译英练习</span><span class="s">练习</span></a><a href="#audio"><i aria-hidden="true">🎧</i><span class="l">跟读音频</span><span class="s">跟读</span></a><a href="#videos"><i aria-hidden="true">🎬</i><span class="l">视频课</span><span class="s">视频</span></a><a href="#dialogues"><i aria-hidden="true">💬</i><span class="l">完整对话</span><span class="s">对话</span></a><a href="#fillers"><i aria-hidden="true">🗣️</i><span class="l">口头禅</span><span class="s">口头禅</span></a>
 </div></nav>
 <main class="wrap">
   <section id="v-scenes">
@@ -159,8 +182,6 @@ footer{border-top:1px solid var(--line);padding:24px 0 40px;color:var(--mut);fon
   <section id="v-videos" hidden><p class="note" style="margin-top:0">每个场景一支 15 秒插画情景动画（先看场景、再听核心 3 句），右侧是精选 YouTube 教学视频，点击在 YouTube 打开。</p><div id="videos"></div><h3>综合对话练习</h3><div class="yts row" id="ytExtra"></div></section>
   <section id="v-dialogues" hidden><div id="dialogues"></div></section>
   <section id="v-fillers" hidden><p class="note" style="margin-top:0">开会时最常听到、最能“接住话”的短句。点卡片右上角可听发音。</p><div class="grid" id="fillers"></div></section>
-  <section id="v-plan" hidden><div class="plan" id="plan"></div><p class="note">练法：听一遍 → 跟读两遍 → 换成自己项目的内容说一遍 → 当周会议里用出去。</p></section>
-  <section id="v-updates" hidden><div id="updates"></div><h3>即将更新</h3><ul id="next"></ul></section>
 </main>
 <footer><div class="wrap">所有发音为 Seed Speech 真人质感配音，对话中“你”为女声、对方为男声。手机若无声音，请关闭静音模式。YouTube 视频版权归原频道所有，本站仅做学习索引。学习进度只保存在你自己的浏览器里。</div></footer>
 <script>
@@ -221,14 +242,11 @@ function renderAll(){
   $('#dialogues').innerHTML=D.dialogues.map((d,i)=>`<div class="dlg"><h3>${esc(d.title)}<button class="solid" data-dlg="${i}">▶ 播放整段</button></h3>${d.lines.map(l=>`<div class="ln${l.s==='You'?' you':''}"><div class="s">${l.s==='You'?'你':esc(l.s)}</div><div><button class="en" data-say="${esc(l.a||'')}">${hl(l.en)}</button><div class="zh">${esc(l.zh)}</div></div></div>`).join('')}<div class="keys">${d.lines.flatMap(l=>keysOf(l.en)).map(k=>`<span>${esc(k)}</span>`).join('')}</div></div>`).join('');
   $('#fillers').innerHTML=D.fillers.map(f=>card({en:f.en,zh:f.zh+' · '+f.note},'口头禅')).join('');
   const nm=Object.fromEntries(D.scenes.map(s=>[s.id,s.name]));
-  $('#plan').innerHTML=D.plan.map(w=>`<div class="wk"><b>${esc(w.week)}</b><h3>${esc(w.focus)}</h3><p>${esc(w.do)}</p><div class="keys">${w.scenes.map(s=>`<span>${esc(nm[s]||s)}</span>`).join('')}</div></div>`).join('');
-  $('#updates').innerHTML=D.updates.slice().reverse().map(u=>`<div class="log"><time>${esc(u.date)}</time><h3>${esc(u.title)}</h3><ul>${u.items.map(x=>`<li>${esc(x)}</li>`).join('')}</ul></div>`).join('');
-  $('#next').innerHTML=D.next.map(x=>`<li>${esc(x)}</li>`).join('');
   const sb=$('#slow');sb.classList.toggle('on',slow);sb.textContent=slow?'慢速 0.75×':'正常语速';
   today(false);renderScenes();initQuiz();
 }
 function route(){
-  const v=(location.hash||'#scenes').slice(1);const ok=['scenes','quiz','audio','videos','dialogues','fillers','plan','updates'].includes(v)?v:'scenes';
+  const v=(location.hash||'#scenes').slice(1);const ok=['scenes','quiz','audio','videos','dialogues','fillers'].includes(v)?v:'scenes';
   document.querySelectorAll('main section').forEach(s=>s.hidden=s.id!=='v-'+ok);
   document.querySelectorAll('#tabs a').forEach(a=>a.classList.toggle('on',a.getAttribute('href')==='#'+ok));
 }
@@ -277,7 +295,7 @@ function initQuiz(){
 }
 $('#qScene').addEventListener('change',()=>{qSoon=[];qGenUI();qNext()});
 /* 场景卡片 → 专项练习 */
-document.addEventListener('click',e=>{const b=e.target.closest('[data-quiz]');if(!b)return;$('#qScene').value=b.dataset.quiz;qSoon=[];qGenUI();qNext();location.hash='#quiz';scrollTo({top:$('nav').offsetTop,behavior:'smooth'})});
+document.addEventListener('click',e=>{const b=e.target.closest('[data-quiz]');if(!b)return;$('#qScene').value=b.dataset.quiz;qSoon=[];qGenUI();qNext();location.hash='#quiz';requestAnimationFrame(()=>$('#v-quiz').scrollIntoView({behavior:'smooth',block:'start'}))});
 /* ---- AI：出题 / 批改 / 朗读（用打开页面的人自己的 Claude 额度）---- */
 let SAMPLE=null,TTS=null,AI={};
 try{AI=JSON.parse(localStorage.getItem('me80-ai')||'{}')}catch(e){}
