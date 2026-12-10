@@ -1528,7 +1528,7 @@
   "a": "audio/r-3729c229a8.mp3"
  },
  {
-  "scene": "retro",
+  "scene": "improve",
   "k": "lessons and learnings",
   "zh": "经验教训",
   "note": "复盘会最核心的词，也常说 lessons learned。",
@@ -1543,7 +1543,7 @@
   "a": "audio/r-38cf90e50c.mp3"
  },
  {
-  "scene": "retro",
+  "scene": "retro_run",
   "k": "I'll be the moderator today.",
   "zh": "今天由我主持",
   "note": "",
@@ -1558,7 +1558,7 @@
   "a": "audio/r-c0d25d1e4b.mp3"
  },
  {
-  "scene": "retro",
+  "scene": "retro_run",
   "k": "In terms of the time today",
   "zh": "时间安排上",
   "note": "开场说清时间分配，大家心里有数。",
@@ -1574,7 +1574,7 @@
   "ka": "audio/r-f8cc04a637.mp3"
  },
  {
-  "scene": "retro",
+  "scene": "retro_run",
   "k": "previous retrospective improvement tasks",
   "zh": "上次复盘的改进事项",
   "note": "复盘先回顾上次的待办有没有落实。",
@@ -1590,7 +1590,7 @@
   "ka": "audio/r-09fec7e0aa.mp3"
  },
  {
-  "scene": "retro",
+  "scene": "retro_run",
   "k": "what went well / what went poorly / ways we could improve",
   "zh": "做得好的 / 做得不好的 / 可改进的",
   "note": "复盘三问，几乎每场复盘都会出现。",
@@ -1606,7 +1606,7 @@
   "ka": "audio/r-1ea9c3ca33.mp3"
  },
  {
-  "scene": "retro",
+  "scene": "retro_run",
   "k": "I just want to say thanks for everybody's efforts",
   "zh": "先谢谢大家的付出",
   "note": "复盘发言先感谢，再提问题。",
@@ -1622,7 +1622,7 @@
   "ka": "audio/r-cfb83e5f05.mp3"
  },
  {
-  "scene": "retro",
+  "scene": "rootcause",
   "k": "I could also argue that…",
   "zh": "也可以说……",
   "note": "换个角度看问题，不否定别人。",
@@ -1638,7 +1638,7 @@
   "ka": "audio/r-d4b529bb16.mp3"
  },
  {
-  "scene": "retro",
+  "scene": "improve",
   "k": "react quickly and adjust",
   "zh": "快速反应、及时调整",
   "note": "复盘里描述“应对得好”。",
@@ -1654,7 +1654,7 @@
   "ka": "audio/r-912a3f198b.mp3"
  },
  {
-  "scene": "retro",
+  "scene": "improve",
   "k": "get these problems under control",
   "zh": "把问题控制住",
   "note": "",
@@ -1670,7 +1670,7 @@
   "ka": "audio/r-8f504052bd.mp3"
  },
  {
-  "scene": "retro",
+  "scene": "progress",
   "k": "still need attention",
   "zh": "还需要关注",
   "note": "先讲问题项，显得坦诚。",
@@ -1685,7 +1685,7 @@
   "a": "audio/r-d285a7cafb.mp3"
  },
  {
-  "scene": "retro",
+  "scene": "progress",
   "k": "We've effectively reached our…plan",
   "zh": "我们基本完成了……计划",
   "note": "effectively = 实际上、基本上。",
@@ -1701,7 +1701,7 @@
   "ka": "audio/r-61dc8692f3.mp3"
  },
  {
-  "scene": "retro",
+  "scene": "rootcause",
   "k": "other than…",
   "zh": "除了……之外",
   "note": "达成目标时说明例外。",
@@ -1717,7 +1717,7 @@
   "ka": "audio/r-0bca24f172.mp3"
  },
  {
-  "scene": "retro",
+  "scene": "progress",
   "k": "We're on track.",
   "zh": "按计划推进",
   "note": "进度达成最常用的说法。",
@@ -1733,7 +1733,7 @@
   "ka": "audio/r-27e5bdf240.mp3"
  },
  {
-  "scene": "retro",
+  "scene": "progress",
   "k": "It hasn't been increasing at the trajectory we want.",
   "zh": "增长没达到想要的速度",
   "note": "委婉说“没达标”。",
@@ -1748,7 +1748,7 @@
   "a": "audio/r-29619e6fc6.mp3"
  },
  {
-  "scene": "retro",
+  "scene": "rootcause",
   "k": "being overly ambitious",
   "zh": "目标定得太激进",
   "note": "主动承担计划失误，很真诚。",
@@ -1763,7 +1763,7 @@
   "a": "audio/r-07a2954bdd.mp3"
  },
  {
-  "scene": "retro",
+  "scene": "capacity",
   "k": "We did not get the bandwidth to…",
   "zh": "我们没有精力去……",
   "note": "人力不够最地道的说法。",
@@ -1778,7 +1778,7 @@
   "a": "audio/r-cfe6e806ef.mp3"
  },
  {
-  "scene": "retro",
+  "scene": "progress",
   "k": "We aim to pick this up again in…",
   "zh": "计划在……重新推进",
   "note": "没做完一定补一句什么时候做。",
@@ -1793,7 +1793,7 @@
   "a": "audio/r-4195e7c4bb.mp3"
  },
  {
-  "scene": "retro",
+  "scene": "progress",
   "k": "though the team has been making progress",
   "zh": "不过团队一直在进步",
   "note": "没达标时给一句正面的。",
@@ -1808,7 +1808,7 @@
   "a": "audio/r-065f76041d.mp3"
  },
  {
-  "scene": "retro",
+  "scene": "capacity",
   "k": "because of the priorities on the teams",
   "zh": "因为各团队的优先级",
   "note": "说没人力时先讲原因，不显得推脱。",
@@ -1823,7 +1823,7 @@
   "a": "audio/r-30b160ecad.mp3"
  },
  {
-  "scene": "retro",
+  "scene": "capacity",
   "k": "There isn't the capacity to…",
   "zh": "没有人力去……",
   "note": "capacity 是复盘里最常出现的“人力”说法。",
@@ -1838,7 +1838,7 @@
   "a": "audio/r-30b160ecad.mp3"
  },
  {
-  "scene": "retro",
+  "scene": "capacity",
   "k": "won't have capacity for a while",
   "zh": "一段时间内都没人力",
   "note": "",
@@ -1853,7 +1853,7 @@
   "a": "audio/r-1c9c0906ee.mp3"
  },
  {
-  "scene": "retro",
+  "scene": "capacity",
   "k": "engage product",
   "zh": "拉产品一起",
   "note": "engage sb = 让某方参与进来。",
@@ -1868,7 +1868,7 @@
   "a": "audio/r-7529f20222.mp3"
  },
  {
-  "scene": "retro",
+  "scene": "improve",
   "k": "messaging is key",
   "zh": "怎么沟通是关键",
   "note": "messaging = 对外说法。",
@@ -1883,7 +1883,7 @@
   "a": "audio/r-07809496f6.mp3"
  },
  {
-  "scene": "retro",
+  "scene": "progress",
   "k": "missed deliverables",
   "zh": "没交付的事项",
   "note": "复盘里描述“没完成”的标准词。",
@@ -1898,7 +1898,7 @@
   "a": "audio/r-cbbd943e16.mp3"
  },
  {
-  "scene": "retro",
+  "scene": "progress",
   "k": "walk through the items we missed",
   "zh": "逐项过一遍没完成的事",
   "note": "",
@@ -1913,7 +1913,7 @@
   "a": "audio/r-fdfd163390.mp3"
  },
  {
-  "scene": "retro",
+  "scene": "rootcause",
   "k": "what happened and why",
   "zh": "发生了什么、为什么",
   "note": "复盘追问的核心。",
@@ -1929,7 +1929,7 @@
   "ka": "audio/r-5dc466a401.mp3"
  },
  {
-  "scene": "retro",
+  "scene": "rootcause",
   "k": "identifying areas where process is not working well",
   "zh": "找出流程哪里不顺",
   "note": "强调对事不对人。",
@@ -1944,7 +1944,7 @@
   "a": "audio/r-f1b77c0da8.mp3"
  },
  {
-  "scene": "retro",
+  "scene": "retro_run",
   "k": "Do you want to vocalize your point?",
   "zh": "你要不要把你的观点说一下？",
   "note": "主持人请人把文档里写的内容口头讲出来。",
@@ -1959,7 +1959,7 @@
   "a": "audio/r-7992ec6942.mp3"
  },
  {
-  "scene": "retro",
+  "scene": "capacity",
   "k": "felt overworked and spread thin",
   "zh": "觉得工作过量、人手太分散",
   "note": "spread thin = 一个人同时顾太多事。",
@@ -1975,7 +1975,7 @@
   "ka": "audio/r-336df3b9c9.mp3"
  },
  {
-  "scene": "retro",
+  "scene": "capacity",
   "k": "y'all just seem tired",
   "zh": "你们看起来都很累",
   "note": "美式口语，y'all = you all。",
@@ -1990,7 +1990,7 @@
   "a": "audio/r-fc70371779.mp3"
  },
  {
-  "scene": "retro",
+  "scene": "rootcause",
   "k": "Am I understanding correctly that…?",
   "zh": "我理解得对吗……？",
   "note": "复盘里追问事实前先确认。",
@@ -2006,7 +2006,7 @@
   "ka": "audio/r-18c48e963e.mp3"
  },
  {
-  "scene": "retro",
+  "scene": "rootcause",
   "k": "Please help me understand.",
   "zh": "请帮我理解一下",
   "note": "礼貌地请对方解释。",

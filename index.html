@@ -227,12 +227,15 @@ const stopAll=()=>{player.pause();queue=[];document.querySelectorAll('.play.on,.
 function playList(list){stopAll();queue=list.slice();next()}
 function next(){
   document.querySelectorAll('.play.on,.ln .en.on').forEach(b=>b.classList.remove('on'));
-  const it=queue.shift();if(!it)return;
+  const it=queue.shift();curIt=it;if(!it)return;
   if(it.btn)it.btn.classList.add('on');
   player.src=it.a;player.playbackRate=slow?.75:1;player.play().catch(()=>{});
 }
 player.addEventListener('ended',()=>setTimeout(next,350));
-player.addEventListener('error',()=>{document.querySelectorAll('.play.on').forEach(b=>b.classList.remove('on'))});
+let curIt=null;
+const txtOf=b=>{if(!b)return'';if(b.matches('.ln .en'))return b.textContent;const c=b.closest('.pc,.fc');if(!c)return'';const e=c.querySelector('.en,#qEn');return e?e.textContent:''};
+/* 音频文件缺失时（Claude 版文件数有上限）改用朗读能力 */
+player.addEventListener('error',()=>{document.querySelectorAll('.play.on').forEach(b=>b.classList.remove('on'));const t=txtOf(curIt&&curIt.btn);if(t&&typeof TTS!=='undefined'&&TTS){TTS.speak(t,{language:'en',rate:slow?0.8:1}).then(()=>setTimeout(next,350)).catch(()=>{})}});
 function say(a,btn){if(!a)return;if(btn&&btn.classList.contains('on')){stopAll();return}playList([{a,btn}])}
 const hl=t=>esc(t).replace(/\[\[(.+?)\]\]/g,'<mark>$1</mark>');
 const plain=t=>String(t).replace(/\[\[|\]\]/g,'');

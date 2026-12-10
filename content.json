@@ -107,6 +107,166 @@
       "Alright, let's get started properly.",
       "Okay, let's jump straight into it."
      ]
+    },
+    {
+     "en": "Great to see you all [[logged on]] today everyone.",
+     "zh": "很高兴看到大家都上线了。",
+     "more": true,
+     "a": "audio/f-7f96edf7bf.mp3",
+     "alt": [
+      "Great to see you all joined today everyone.",
+      "Great to see you all connected today everyone."
+     ]
+    },
+    {
+     "en": "First off, [[thanks for making]] time for this call.",
+     "zh": "首先感谢大家抽时间参会。",
+     "more": true,
+     "a": "audio/f-2d1360b40c.mp3",
+     "alt": [
+      "First off, thanks for carving time for this call.",
+      "First off, thanks for finding time for this call."
+     ]
+    },
+    {
+     "en": "Hope everyone [[had a good]] start to the week.",
+     "zh": "希望大家这周开头都还顺利。",
+     "more": true,
+     "a": "audio/f-ba07cbe70c.mp3",
+     "alt": [
+      "Hope everyone had a smooth start to the week.",
+      "Hope everyone had a solid start to the week."
+     ]
+    },
+    {
+     "en": "Just [[checking in]] that we have all attendees now.",
+     "zh": "我确认一下该到的人都齐了吧。",
+     "more": true,
+     "a": "audio/f-817deed62c.mp3",
+     "alt": [
+      "Just confirming that we have all attendees now.",
+      "Just checking that we have all attendees now."
+     ]
+    },
+    {
+     "en": "Feel free to [[drop in]] the chat if you have issues.",
+     "zh": "有问题随时在聊天框发消息就行。",
+     "more": true,
+     "a": "audio/f-6dd1b83979.mp3",
+     "alt": [
+      "Feel free to post in the chat if you have issues.",
+      "Feel free to type in the chat if you have issues."
+     ]
+    },
+    {
+     "en": "Anyone need [[a quick minute]] before we kick off?",
+     "zh": "开始前还有人需要缓两分钟吗？",
+     "more": true,
+     "a": "audio/f-bf14d787ed.mp3",
+     "alt": [
+      "Anyone need a quick moment before we kick off?",
+      "Anyone need a short break before we kick off?"
+     ]
+    },
+    {
+     "en": "I will [[keep us on track]] with timings today.",
+     "zh": "今天我来把控会议节奏，不超时。",
+     "more": true,
+     "a": "audio/f-c6935e3c42.mp3",
+     "alt": [
+      "I will keep us on schedule with timings today.",
+      "I will watch the clock for timings today."
+     ]
+    },
+    {
+     "en": "Please [[hold questions]] until the end of each section.",
+     "zh": "每部分结束前请先不要提问。",
+     "more": true,
+     "a": "audio/f-3c7f29cb34.mp3",
+     "alt": [
+      "Please keep questions until the end of each section.",
+      "Please save questions until the end of each section."
+     ]
+    },
+    {
+     "en": "Good morning, [[nice to have]] everyone here today.",
+     "zh": "早上好，很高兴各位都到场了。",
+     "more": true,
+     "a": "audio/f-f254cdadfb.mp3",
+     "alt": [
+      "Good morning, great to have everyone here today.",
+      "Good morning, glad to have everyone here today."
+     ]
+    },
+    {
+     "en": "Just a note we [[are recording]] this meeting today.",
+     "zh": "跟大家说明一下，本次会议会录制。",
+     "more": true,
+     "a": "audio/f-08bc00267b.mp3",
+     "alt": [
+      "Just a note we are capturing this meeting today.",
+      "Just a note we are taping this meeting today."
+     ]
+    },
+    {
+     "en": "Let me just [[pull up]] the slides first quickly.",
+     "zh": "我先把演示文稿调出来。",
+     "more": true,
+     "a": "audio/f-2d94f4a4c6.mp3",
+     "alt": [
+      "Let me just bring up the slides first quickly.",
+      "Let me just open up the slides first quickly."
+     ]
+    },
+    {
+     "en": "No rush, we [[can wait]] for the last two people.",
+     "zh": "不急，我们等一下最后两位。",
+     "more": true,
+     "a": "audio/f-f1e88e6079.mp3",
+     "alt": [
+      "No rush, we will wait for the last two people.",
+      "No rush, we can hold for the last two people."
+     ]
+    },
+    {
+     "en": "Feel free to [[jump in]] whenever you have thoughts.",
+     "zh": "有想法随时打断发言就可以。",
+     "more": true,
+     "a": "audio/f-30ddc7f16e.mp3",
+     "alt": [
+      "Feel free to speak up whenever you have thoughts.",
+      "Feel free to chime in whenever you have thoughts."
+     ]
+    },
+    {
+     "en": "I assume everyone [[got the]] pre-read materials already?",
+     "zh": "大家应该都收到会前材料了吧？",
+     "more": true,
+     "a": "audio/f-714bce03fb.mp3",
+     "alt": [
+      "I assume everyone received the pre-read materials already?",
+      "I assume everyone has the pre-read materials already?"
+     ]
+    },
+    {
+     "en": "We will [[leave time]] for open discussion at the end.",
+     "zh": "最后我们会留时间进行自由讨论。",
+     "more": true,
+     "a": "audio/f-6f28957f2b.mp3",
+     "alt": [
+      "We will set aside time for open discussion at the end.",
+      "We will block time for open discussion at the end."
+     ]
+    },
+    {
+     "en": "Just wanted to [[set expectations]] for this meeting.",
+     "zh": "我先说明一下本次会议的预期安排。",
+     "more": true,
+     "a": "audio/f-657c87b8b3.mp3",
+     "alt": [
+      "Just wanted to lay out expectations for this meeting.",
+      "Just wanted to state expectations for this meeting."
+     ]
     }
    ],
    "video": "video/open.mp4",
@@ -224,6 +384,106 @@
       "Okay, looks like that's everyone. Let's kick off.",
       "Right, I think we're all here. Let's kick off."
      ]
+    },
+    {
+     "en": "Sorry I'm a minute late, [[got held up]] just now.",
+     "zh": "抱歉晚了一分钟，刚才有事耽搁了。",
+     "more": true,
+     "a": "audio/f-c14f9a4df5.mp3",
+     "alt": [
+      "Sorry I'm a minute late, got delayed just now.",
+      "Sorry I'm a minute late, ran behind just now."
+     ]
+    },
+    {
+     "en": "Can everyone [[hear me okay]] on this end?",
+     "zh": "大家这边能听清我说话吗？",
+     "more": true,
+     "a": "audio/f-70114bf1b1.mp3",
+     "alt": [
+      "Can everyone hear me all right on this end?",
+      "Can everyone pick me up okay on this end?"
+     ]
+    },
+    {
+     "en": "Just [[give us a second]], Sam is joining soon.",
+     "zh": "稍等一下，山姆马上就进来了。",
+     "more": true,
+     "a": "audio/f-2b631b6849.mp3",
+     "alt": [
+      "Just bear with us a second, Sam is joining soon.",
+      "Just hold on a second, Sam is joining soon."
+     ]
+    },
+    {
+     "en": "Nice day where you are, [[by the way]]?",
+     "zh": "对了，你们那边今天天气好吗？",
+     "more": true,
+     "a": "audio/f-0b33bed0c8.mp3",
+     "alt": [
+      "Nice day where you are, quick question?",
+      "Nice day where you are, out of interest?"
+     ]
+    },
+    {
+     "en": "I [[was just saying]] this week has flown by.",
+     "zh": "我刚还在说，这一周过得也太快了。",
+     "more": true,
+     "a": "audio/f-f14379ac2c.mp3",
+     "alt": [
+      "I was just mentioning this week has flown by.",
+      "I was just remarking this week has flown by."
+     ]
+    },
+    {
+     "en": "Oh [[long time no see]], how have you been?",
+     "zh": "哎呀好久不见，最近怎么样？",
+     "more": true,
+     "a": "audio/f-25ee809bfc.mp3",
+     "alt": [
+      "Oh good to see you again, how have you been?",
+      "Oh been ages, how have you been?"
+     ]
+    },
+    {
+     "en": "Don't worry, we [[won't keep you]] long today.",
+     "zh": "放心，今天不会耽误大家太久。",
+     "more": true,
+     "a": "audio/f-ed9d7bd743.mp3",
+     "alt": [
+      "Don't worry, we won't hold you long today.",
+      "Don't worry, we won't take up your time long today."
+     ]
+    },
+    {
+     "en": "Rough morning? Yeah [[same here]] actually.",
+     "zh": "今早忙惨了？害，我也是。",
+     "more": true,
+     "a": "audio/f-78c4e82f8a.mp3",
+     "alt": [
+      "Rough morning? Yeah same for me actually.",
+      "Rough morning? Yeah I get that actually."
+     ]
+    },
+    {
+     "en": "Just [[let me know]] if your connection drops.",
+     "zh": "要是网络断了随时跟我说。",
+     "more": true,
+     "a": "audio/f-0d8ae57b59.mp3",
+     "alt": [
+      "Just flag it for me if your connection drops.",
+      "Just give me a heads up if your connection drops."
+     ]
+    },
+    {
+     "en": "Anyone [[need anything]] before we begin?",
+     "zh": "开始之前还有人需要什么吗？",
+     "more": true,
+     "a": "audio/f-a63388c16b.mp3",
+     "alt": [
+      "Anyone need a hand with anything before we begin?",
+      "Anyone require anything before we begin?"
+     ]
     }
    ],
    "yt": [
@@ -338,6 +598,106 @@
      "alt": [
       "Oops, I was speaking while muted!",
       "Sorry, I had my mic muted the whole time"
+     ]
+    },
+    {
+     "en": "[[Could you speak up]] a little, the audio is faint here.",
+     "zh": "麻烦您大点声，我这边声音很轻。",
+     "more": true,
+     "a": "audio/f-37703053be.mp3",
+     "alt": [
+      "Could you raise your voice a little, the audio is faint here.",
+      "Can you speak louder a little, the audio is faint here."
+     ]
+    },
+    {
+     "en": "I [[will call you back]] right after this drops out.",
+     "zh": "要是掉线了我马上重新打过来。",
+     "more": true,
+     "a": "audio/f-3fa6451db3.mp3",
+     "alt": [
+      "I will ring you back right after this drops out.",
+      "I will dial you back right after this drops out."
+     ]
+    },
+    {
+     "en": "[[Hold on one sec]], while I adjust my microphone.",
+     "zh": "稍等一下，我调下麦克风。",
+     "more": true,
+     "a": "audio/f-72ec074671.mp3",
+     "alt": [
+      "Hang on one sec, while I adjust my microphone.",
+      "Wait one sec, while I adjust my microphone."
+     ]
+    },
+    {
+     "en": "[[Can everyone hear]] me clearly now after switching?",
+     "zh": "我换完设备了，大家现在听得清我说话吗？",
+     "more": true,
+     "a": "audio/f-3ed0e7c8bb.mp3",
+     "alt": [
+      "Is everyone hearing me clearly now after switching?",
+      "Can all of you hear me clearly now after switching?"
+     ]
+    },
+    {
+     "en": "[[Sorry for the delay]], my internet just cut out.",
+     "zh": "不好意思晚了，刚才网断了。",
+     "more": true,
+     "a": "audio/f-6347a58f30.mp3",
+     "alt": [
+      "Apologies for the delay, my internet just cut out.",
+      "Sorry about the delay, my internet just cut out."
+     ]
+    },
+    {
+     "en": "[[Shall we move on]] while they reconnect?",
+     "zh": "他们重连的工夫咱们先继续吧？",
+     "more": true,
+     "a": "audio/f-d79858ec4b.mp3",
+     "alt": [
+      "Should we carry on while they reconnect?",
+      "Shall we continue on while they reconnect?"
+     ]
+    },
+    {
+     "en": "[[Just a moment]], I need to log back in.",
+     "zh": "稍等，我重新登一下。",
+     "more": true,
+     "a": "audio/f-fc37e54743.mp3",
+     "alt": [
+      "One moment please, I need to log back in.",
+      "Hold on a second, I need to log back in."
+     ]
+    },
+    {
+     "en": "[[Does that come through]] okay on your end?",
+     "zh": "我这边的声音画面你们那边正常吗？",
+     "more": true,
+     "a": "audio/f-4a20ae0142.mp3",
+     "alt": [
+      "Is that coming through okay on your end?",
+      "Can you receive that okay on your end?"
+     ]
+    },
+    {
+     "en": "[[Let me check]] what is causing this echo.",
+     "zh": "我看看回声是哪里来的。",
+     "more": true,
+     "a": "audio/f-5beaf2acbe.mp3",
+     "alt": [
+      "Let me see what is causing this echo.",
+      "Let me find what is causing this echo."
+     ]
+    },
+    {
+     "en": "[[Could you resend]] that link in the chat please?",
+     "zh": "麻烦把那个链接再在聊天框发一遍好吗？",
+     "more": true,
+     "a": "audio/f-12a4d345c0.mp3",
+     "alt": [
+      "Could you reshare that link in the chat please?",
+      "Can you resend that link in the chat please?"
      ]
     }
    ],
@@ -461,6 +821,106 @@
       "Next we need to finish QA and get sign-off.",
       "Our next actions are to finish QA and get sign-off."
      ]
+    },
+    {
+     "en": "[[As of today]], all user research has been completed.",
+     "zh": "截至今天，所有用户调研已完成。",
+     "more": true,
+     "a": "audio/f-39aa9df12d.mp3",
+     "alt": [
+      "Up to today, all user research has been completed.",
+      "As of right now, all user research has been completed."
+     ]
+    },
+    {
+     "en": "We [[ran into a small delay]] with the third party.",
+     "zh": "对接第三方这边稍微耽误了一点。",
+     "more": true,
+     "a": "audio/f-ec5bea1eb1.mp3",
+     "alt": [
+      "We hit a small delay with the third party.",
+      "We had a minor delay with the third party."
+     ]
+    },
+    {
+     "en": "[[Just to confirm]], we are still targeting end of month.",
+     "zh": "跟大家确认下，我们目标还是月底完成。",
+     "more": true,
+     "a": "audio/f-5f623014c0.mp3",
+     "alt": [
+      "Just to check, we are still targeting end of month.",
+      "To confirm first, we are still targeting end of month."
+     ]
+    },
+    {
+     "en": "I [[will follow up]] with the ops team this afternoon.",
+     "zh": "我今天下午会跟进运营团队。",
+     "more": true,
+     "a": "audio/f-69bfb18c06.mp3",
+     "alt": [
+      "I will check in with the ops team this afternoon.",
+      "I will follow through with the ops team this afternoon."
+     ]
+    },
+    {
+     "en": "Everything [[is holding steady]] on the deployment front.",
+     "zh": "部署这边目前一切进度正常。",
+     "more": true,
+     "a": "audio/f-d9da0fb23b.mp3",
+     "alt": [
+      "Everything is on track on the deployment front.",
+      "Everything is proceeding steady on the deployment front."
+     ]
+    },
+    {
+     "en": "[[Quick heads up]], we need one extra engineer next week.",
+     "zh": "提前说下，下周我们需要多一名工程师。",
+     "more": true,
+     "a": "audio/f-94fabef129.mp3",
+     "alt": [
+      "Quick note, we need one extra engineer next week.",
+      "Just a heads up, we need one extra engineer next week."
+     ]
+    },
+    {
+     "en": "We [[are waiting on]] approval before moving forward.",
+     "zh": "我们现在等审批，之后才能继续推进。",
+     "more": true,
+     "a": "audio/f-5ed9656134.mp3",
+     "alt": [
+      "We are awaiting approval before moving forward.",
+      "We are waiting for approval before moving forward."
+     ]
+    },
+    {
+     "en": "We [[managed to resolve]] the bug we mentioned last week.",
+     "zh": "上周提到的那个bug我们已经解决了。",
+     "more": true,
+     "a": "audio/f-55e717cd53.mp3",
+     "alt": [
+      "We were able to resolve the bug we mentioned last week.",
+      "We successfully resolved the bug we mentioned last week."
+     ]
+    },
+    {
+     "en": "[[At this point]], we are about 70 percent complete.",
+     "zh": "目前来看，整体完成了大概七成。",
+     "more": true,
+     "a": "audio/f-a683cd1eda.mp3",
+     "alt": [
+      "Right now, we are about 70 percent complete.",
+      "As it stands, we are about 70 percent complete."
+     ]
+    },
+    {
+     "en": "We [[are on track]] to hit our milestone this Wednesday.",
+     "zh": "我们周三的里程碑节点可以正常达成。",
+     "more": true,
+     "a": "audio/f-cc10367c1e.mp3",
+     "alt": [
+      "We are on schedule to hit our milestone this Wednesday.",
+      "We are on course to hit our milestone this Wednesday."
+     ]
     }
    ],
    "video": "video/update.mp4",
@@ -581,6 +1041,106 @@
      "alt": [
       "What can we do to stop this from happening again?",
       "How can we avoid this occurring again?"
+     ]
+    },
+    {
+     "en": "[[Just to call out]], this could delay our user testing phase.",
+     "zh": "提醒一下，这可能会耽误我们的用户测试阶段。",
+     "more": true,
+     "a": "audio/f-82a15ba8ab.mp3",
+     "alt": [
+      "Just to flag up, this could delay our user testing phase.",
+      "Quick heads up, this could delay our user testing phase."
+     ]
+    },
+    {
+     "en": "This [[carries a risk]] of overloading the engineering team.",
+     "zh": "这样有可能导致研发团队负荷过重。",
+     "more": true,
+     "a": "audio/f-13b056e936.mp3",
+     "alt": [
+      "This runs a risk of overloading the engineering team.",
+      "There is a risk this will overload the engineering team."
+     ]
+    },
+    {
+     "en": "[[We should account for]] possible third party approval delays.",
+     "zh": "我们需要把第三方审批的潜在延误考虑在内。",
+     "more": true,
+     "a": "audio/f-8411aff966.mp3",
+     "alt": [
+      "We need to allow for possible third party approval delays.",
+      "We should factor in possible third party approval delays."
+     ]
+    },
+    {
+     "en": "This might [[create a gap]] in our compliance coverage next month.",
+     "zh": "这可能在下个月造成我们的合规覆盖漏洞。",
+     "more": true,
+     "a": "audio/f-ce788d664f.mp3",
+     "alt": [
+      "This might leave a gap in our compliance coverage next month.",
+      "This could open a gap in our compliance coverage next month."
+     ]
+    },
+    {
+     "en": "[[For awareness]], we are running very tight on budget here.",
+     "zh": "同步一下：这边预算已经非常吃紧了。",
+     "more": true,
+     "a": "audio/f-d911e12754.mp3",
+     "alt": [
+      "Just so everyone knows, we are running very tight on budget here.",
+      "For your awareness, we are running very tight on budget here."
+     ]
+    },
+    {
+     "en": "We need to [[mitigate this]] before it impacts other teams.",
+     "zh": "我们得在影响其他团队之前化解这个风险。",
+     "more": true,
+     "a": "audio/f-7c2768f3e4.mp3",
+     "alt": [
+      "We need to address this before it impacts other teams.",
+      "We should resolve this before it impacts other teams."
+     ]
+    },
+    {
+     "en": "[[One thing to note]], the data source is not fully verified.",
+     "zh": "有一点需要注意：这个数据源尚未完成核验。",
+     "more": true,
+     "a": "audio/f-19e584bd98.mp3",
+     "alt": [
+      "One point to note, the data source is not fully verified.",
+      "It is worth noting, the data source is not fully verified."
+     ]
+    },
+    {
+     "en": "[[I should mention]], we have no fallback plan here right now.",
+     "zh": "我得提一句：我们目前还没有备用方案。",
+     "more": true,
+     "a": "audio/f-68a347e693.mp3",
+     "alt": [
+      "I should point out, we have no fallback plan here right now.",
+      "For the record, we have no fallback plan here right now."
+     ]
+    },
+    {
+     "en": "[[Worth highlighting]], this breaks our existing security policy.",
+     "zh": "需要强调的是，这违反了我们现有的安全规范。",
+     "more": true,
+     "a": "audio/f-bf78e340ec.mp3",
+     "alt": [
+      "It is worth noting, this breaks our existing security policy.",
+      "Important to point out, this breaks our existing security policy."
+     ]
+    },
+    {
+     "en": "[[Let me flag]] that we are missing two key resources.",
+     "zh": "我这里提个风险：我们还缺两名核心人员。",
+     "more": true,
+     "a": "audio/f-389c337d45.mp3",
+     "alt": [
+      "Let me call out that we are missing two key resources.",
+      "I would flag that we are missing two key resources."
      ]
     }
    ],
@@ -704,6 +1264,106 @@
       "I'd value your take on this, Jack.",
       "I'd appreciate your thoughts on this, Jack."
      ]
+    },
+    {
+     "en": "[[Just to clarify]], does this apply to all regions?",
+     "zh": "我确认一下，这个适用于所有地区吗？",
+     "more": true,
+     "a": "audio/f-794d3d158e.mp3",
+     "alt": [
+      "Just to confirm, does this apply to all regions?",
+      "To be clear, does this apply to all regions?"
+     ]
+    },
+    {
+     "en": "[[Following up on that]], what risks are we missing here?",
+     "zh": "接着刚才的话题，我们漏了哪些风险？",
+     "more": true,
+     "a": "audio/f-606def5265.mp3",
+     "alt": [
+      "Building on that, what risks are we missing here?",
+      "To follow up, what risks are we missing here?"
+     ]
+    },
+    {
+     "en": "[[On that note]], when will the draft be ready?",
+     "zh": "说到这个，草案什么时候能准备好？",
+     "more": true,
+     "a": "audio/f-b5c65af28e.mp3",
+     "alt": [
+      "Speaking of that, when will the draft be ready?",
+      "While we are on this, when will the draft be ready?"
+     ]
+    },
+    {
+     "en": "[[To make sure I understand]], this replaces the old process?",
+     "zh": "我没理解错的话，这个会替代旧流程对吧？",
+     "more": true,
+     "a": "audio/f-9ba662c34a.mp3",
+     "alt": [
+      "Just to check my understanding, this replaces the old process?",
+      "To confirm I follow, this replaces the old process?"
+     ]
+    },
+    {
+     "en": "[[Going back a bit]], why did we rule out option B?",
+     "zh": "倒回去说，我们当时为什么排除了B方案？",
+     "more": true,
+     "a": "audio/f-699c8ddd8a.mp3",
+     "alt": [
+      "Going back quickly, why did we rule out option B?",
+      "To circle back, why did we rule out option B?"
+     ]
+    },
+    {
+     "en": "[[Quick check]], has anyone already tested this flow?",
+     "zh": "快速确认下，有人测过这个流程了吗？",
+     "more": true,
+     "a": "audio/f-25fba35072.mp3",
+     "alt": [
+      "Quick question, has anyone already tested this flow?",
+      "Just checking, has anyone already tested this flow?"
+     ]
+    },
+    {
+     "en": "[[Another angle]], what happens if this fails?",
+     "zh": "换个角度看，这个出问题的话会怎么样？",
+     "more": true,
+     "a": "audio/f-dcf5de1dd8.mp3",
+     "alt": [
+      "Looking at this differently, what happens if this fails?",
+      "From another view, what happens if this fails?"
+     ]
+    },
+    {
+     "en": "[[Before we move on]], is there any objection here?",
+     "zh": "进入下一项前，有人有异议吗？",
+     "more": true,
+     "a": "audio/f-1dfdb5b283.mp3",
+     "alt": [
+      "Before we proceed, is there any objection here?",
+      "Before we go on, is there any objection here?"
+     ]
+    },
+    {
+     "en": "[[Hold on a second]], did we agree on that timeline?",
+     "zh": "稍等，这个时间线我们确认过吗？",
+     "more": true,
+     "a": "audio/f-ce2418f354.mp3",
+     "alt": [
+      "Wait a moment, did we agree on that timeline?",
+      "Hold on briefly, did we agree on that timeline?"
+     ]
+    },
+    {
+     "en": "[[One more thing]], who will own this task long term?",
+     "zh": "还有一点，这个任务后续由谁负责？",
+     "more": true,
+     "a": "audio/f-0ddd943154.mp3",
+     "alt": [
+      "One quick point, who will own this task long term?",
+      "Also, who will own this task long term?"
+     ]
     }
    ],
    "yt": [
@@ -826,6 +1486,106 @@
       "I prefer starting small over committing big too early.",
       "I'd sooner start small than overcommit early on."
      ]
+    },
+    {
+     "en": "[[Shall we run]] this past the client first?",
+     "zh": "咱们要不要先跟客户过一下这个？",
+     "more": true,
+     "a": "audio/f-9d665aecc9.mp3",
+     "alt": [
+      "Should we run this past the client first?",
+      "Can we run this past the client first?"
+     ]
+    },
+    {
+     "en": "[[Would it help]] to bring someone from operations in?",
+     "zh": "叫运营的同事过来会不会有帮助？",
+     "more": true,
+     "a": "audio/f-b26f0877f3.mp3",
+     "alt": [
+      "Will it help to bring someone from operations in?",
+      "Might it help to bring someone from operations in?"
+     ]
+    },
+    {
+     "en": "[[Maybe we could]] align on the timeline first?",
+     "zh": "要不咱们先把时间节点对齐好吧？",
+     "more": true,
+     "a": "audio/f-aa4f9ba8a1.mp3",
+     "alt": [
+      "Perhaps we could align on the timeline first?",
+      "Maybe we should align on the timeline first?"
+     ]
+    },
+    {
+     "en": "[[What do you think]] about pushing the deadline back?",
+     "zh": "大家觉得把截止日期往后调怎么样？",
+     "more": true,
+     "a": "audio/f-08794f150e.mp3",
+     "alt": [
+      "How do you feel about pushing the deadline back?",
+      "What's your take on pushing the deadline back?"
+     ]
+    },
+    {
+     "en": "[[Could we just]] clarify the scope before we start?",
+     "zh": "咱们开工前能不能先把范围明确清楚？",
+     "more": true,
+     "a": "audio/f-eeeef21ed0.mp3",
+     "alt": [
+      "Can we just clarify the scope before we start?",
+      "Shall we clarify the scope before we start?"
+     ]
+    },
+    {
+     "en": "[[Would anyone mind]] if we adjusted the agenda?",
+     "zh": "咱们改一下议程大家有没有意见？",
+     "more": true,
+     "a": "audio/f-cdf678099d.mp3",
+     "alt": [
+      "Is anyone opposed if we adjusted the agenda?",
+      "Would anyone object if we adjusted the agenda?"
+     ]
+    },
+    {
+     "en": "[[Why don't we]] circle back to this next week?",
+     "zh": "这个问题咱们下周再回头讨论好不好？",
+     "more": true,
+     "a": "audio/f-3c06e132be.mp3",
+     "alt": [
+      "Shall we circle back to this next week?",
+      "How about we circle back to this next week?"
+     ]
+    },
+    {
+     "en": "[[May I propose]] we take a five minute break now?",
+     "zh": "我提议咱们现在休息五分钟可以吗？",
+     "more": true,
+     "a": "audio/f-b3260586b1.mp3",
+     "alt": [
+      "Can I suggest we take a five minute break now?",
+      "May I suggest we take a five minute break now?"
+     ]
+    },
+    {
+     "en": "[[Would it make sense]] to test this internally first?",
+     "zh": "我们先在内部测试一下，合适吗？",
+     "more": true,
+     "a": "audio/f-4bae9957d4.mp3",
+     "alt": [
+      "Does it make sense to test this internally first?",
+      "Would it be good to test this internally first?"
+     ]
+    },
+    {
+     "en": "[[What if we]] assign one owner for this task?",
+     "zh": "咱们给这个任务定一个负责人怎么样？",
+     "more": true,
+     "a": "audio/f-aecf8692c6.mp3",
+     "alt": [
+      "How about we assign one owner for this task?",
+      "Suppose we assign one owner for this task?"
+     ]
     }
    ],
    "yt": [
@@ -946,6 +1706,106 @@
      "alt": [
       "I agree with you on the goal, just not the timing.",
       "I'm on board for the goal, just not the timing."
+     ]
+    },
+    {
+     "en": "That makes sense, [[on paper at least]], but let's check risks.",
+     "zh": "理论上是说得通，但我们先排查下风险吧",
+     "more": true,
+     "a": "audio/f-fc95a2fbae.mp3",
+     "alt": [
+      "That makes sense, in theory at least, but let's check risks.",
+      "That makes sense, on the face of it, but let's check risks."
+     ]
+    },
+    {
+     "en": "[[Fair enough]], though have we thought about the team capacity?",
+     "zh": "有道理，不过咱们考虑过团队承载能力吗？",
+     "more": true,
+     "a": "audio/f-ab06d3c001.mp3",
+     "alt": [
+      "That's fair, though have we thought about the team capacity?",
+      "Fair point, though have we thought about the team capacity?"
+     ]
+    },
+    {
+     "en": "I follow that, [[the only catch is]] our Q3 deadline.",
+     "zh": "我明白你的意思，唯一的问题是我们三季度的截止日期",
+     "more": true,
+     "a": "audio/f-06886e4247.mp3",
+     "alt": [
+      "I follow that, the only issue is our Q3 deadline.",
+      "I follow that, the problem though is our Q3 deadline."
+     ]
+    },
+    {
+     "en": "[[To play devil's advocate]], what if this backfires?",
+     "zh": "咱们换个角度想，万一这个方案搞砸了怎么办？",
+     "more": true,
+     "a": "audio/f-89d47c46c3.mp3",
+     "alt": [
+      "Just to push back a little, what if this backfires?",
+      "For the sake of argument, what if this backfires?"
+     ]
+    },
+    {
+     "en": "Right, [[one thing to flag]] is the compliance requirement.",
+     "zh": "对，这里有一点要提：合规要求这块",
+     "more": true,
+     "a": "audio/f-1924aaf76d.mp3",
+     "alt": [
+      "Right, one point to raise is the compliance requirement.",
+      "Right, something to note is the compliance requirement."
+     ]
+    },
+    {
+     "en": "I agree in principle, [[let me just check]] one thing first.",
+     "zh": "原则上我同意，我先确认一件事",
+     "more": true,
+     "a": "audio/f-b9b64a75d4.mp3",
+     "alt": [
+      "I agree in principle, let me just confirm one thing first.",
+      "I agree in principle, let me just verify one thing first."
+     ]
+    },
+    {
+     "en": "[[Hold on a second]], have we run this by legal?",
+     "zh": "稍等，这个我们跟法务沟通过了吗？",
+     "more": true,
+     "a": "audio/f-382885389a.mp3",
+     "alt": [
+      "Hang on a moment, have we run this by legal?",
+      "Wait just a second, have we run this by legal?"
+     ]
+    },
+    {
+     "en": "That works for phase 1, [[what about]] after that?",
+     "zh": "第一阶段没问题，那之后怎么办呢？",
+     "more": true,
+     "a": "audio/f-a41a606923.mp3",
+     "alt": [
+      "That works for phase 1, how about after that?",
+      "That works for phase 1, and what comes after that?"
+     ]
+    },
+    {
+     "en": "Good call, [[just wondering]] did we test this last year?",
+     "zh": "想法不错，就是想问去年咱们试过这个吗？",
+     "more": true,
+     "a": "audio/f-e6b9ad25eb.mp3",
+     "alt": [
+      "Good call, just out of interest did we test this last year?",
+      "Good call, quick question did we test this last year?"
+     ]
+    },
+    {
+     "en": "[[Before we lock that]], can we run a quick poll?",
+     "zh": "咱们定下来之前，先快速问下大家意见行吗？",
+     "more": true,
+     "a": "audio/f-5953ab581f.mp3",
+     "alt": [
+      "Before we finalise that, can we run a quick poll?",
+      "Before we confirm that, can we run a quick poll?"
      ]
     }
    ],
@@ -1071,6 +1931,106 @@
       "Excuse me for interrupting, but could I add something?",
       "Sorry to cut in, but could I add something?"
      ]
+    },
+    {
+     "en": "[[Quick question]] — does this affect our timeline?",
+     "zh": "插个小问题：这个会影响我们的时间线吗？",
+     "more": true,
+     "a": "audio/f-e22bc8146b.mp3",
+     "alt": [
+      "Quick check — does this affect our timeline?",
+      "Fast question — does this affect our timeline?"
+     ]
+    },
+    {
+     "en": "Actually [[hold that thought]] — we need to cover budgets first.",
+     "zh": "稍等先别说这个，我们先讲预算。",
+     "more": true,
+     "a": "audio/f-612ded9ed9.mp3",
+     "alt": [
+      "Actually pause there — we need to cover budgets first.",
+      "Actually hold that point — we need to cover budgets first."
+     ]
+    },
+    {
+     "en": "[[On that note]], — when do we expect the data?",
+     "zh": "说到这个，我们什么时候能拿到数据？",
+     "more": true,
+     "a": "audio/f-17dbb9cb83.mp3",
+     "alt": [
+      "Speaking of that — when do we expect the data?",
+      "While we are on this — when do we expect the data?"
+     ]
+    },
+    {
+     "en": "Sorry [[one second]] — I didn't catch that last part.",
+     "zh": "抱歉等一下，刚才最后那段我没听清。",
+     "more": true,
+     "a": "audio/f-926bf1ea27.mp3",
+     "alt": [
+      "Sorry one moment — I didn't catch that last part.",
+      "Sorry hold on — I didn't catch that last part."
+     ]
+    },
+    {
+     "en": "[[Putting that aside]] — can we talk about next steps?",
+     "zh": "这个先放一放，我们聊下后续动作行吗？",
+     "more": true,
+     "a": "audio/f-a762954af6.mp3",
+     "alt": [
+      "Leaving that aside — can we talk about next steps?",
+      "Setting that aside — can we talk about next steps?"
+     ]
+    },
+    {
+     "en": "[[Correct me if I'm wrong]] — but that was agreed last time?",
+     "zh": "我没记错的话，这个上次已经定了对吧？",
+     "more": true,
+     "a": "audio/f-5d09384ae1.mp3",
+     "alt": [
+      "If I recall correctly — but that was agreed last time?",
+      "Unless I am mistaken — but that was agreed last time?"
+     ]
+    },
+    {
+     "en": "[[Just to flag]] — there is a risk here we missed.",
+     "zh": "我提个醒：这里有个我们没注意到的风险。",
+     "more": true,
+     "a": "audio/f-0d2e9bcf64.mp3",
+     "alt": [
+      "Just to note — there is a risk here we missed.",
+      "Just to point out — there is a risk here we missed."
+     ]
+    },
+    {
+     "en": "[[Before we move on]], — can we confirm this point?",
+     "zh": "往下进行之前，我们先把这点确认下行吗？",
+     "more": true,
+     "a": "audio/f-0e1a6624bc.mp3",
+     "alt": [
+      "Before we go on — can we confirm this point?",
+      "Before we proceed — can we confirm this point?"
+     ]
+    },
+    {
+     "en": "Sorry [[real quick]] — who owns that action item?",
+     "zh": "抱歉插一句：这个事项是谁负责？",
+     "more": true,
+     "a": "audio/f-c97dca2976.mp3",
+     "alt": [
+      "Sorry very quick — who owns that action item?",
+      "Sorry quick one — who owns that action item?"
+     ]
+    },
+    {
+     "en": "[[To circle back]] — we still need approval for this.",
+     "zh": "说回刚才的事：这个我们还需要走审批。",
+     "more": true,
+     "a": "audio/f-b8f08c4602.mp3",
+     "alt": [
+      "Coming back to that — we still need approval for this.",
+      "To go back — we still need approval for this."
+     ]
     }
    ],
    "video": "video/jump.mp4",
@@ -1191,6 +2151,106 @@
      "alt": [
       "What exactly do you mean by 'phase two'?",
       "Could you explain what you mean by 'phase two'?"
+     ]
+    },
+    {
+     "en": "Sorry, [[can I stop you]] there for one second?",
+     "zh": "不好意思，我打断一下可以吗？",
+     "more": true,
+     "a": "audio/f-bb59a0af12.mp3",
+     "alt": [
+      "Sorry, can I interrupt you there for one second?",
+      "Sorry, may I jump in there for one second?"
+     ]
+    },
+    {
+     "en": "[[Let me check]] – that applies to all regions too?",
+     "zh": "我确认下，这个是所有区域都适用对吧？",
+     "more": true,
+     "a": "audio/f-f5174d9a83.mp3",
+     "alt": [
+      "Let me confirm – that applies to all regions too?",
+      "Just to check – that applies to all regions too?"
+     ]
+    },
+    {
+     "en": "Sorry, [[did you say]] end of next week for this?",
+     "zh": "抱歉，您刚才说是下周末之前对吧？",
+     "more": true,
+     "a": "audio/f-b8fdff225e.mp3",
+     "alt": [
+      "Sorry, did you mention end of next week for this?",
+      "Sorry, were you saying end of next week for this?"
+     ]
+    },
+    {
+     "en": "[[Hold on]], did we agree that was our responsibility?",
+     "zh": "等一下，咱们定了这个归我们负责吗？",
+     "more": true,
+     "a": "audio/f-eef8463ba1.mp3",
+     "alt": [
+      "Wait a second, did we agree that was our responsibility?",
+      "Hang on, did we agree that was our responsibility?"
+     ]
+    },
+    {
+     "en": "[[Just to confirm]], this overrides the earlier guidance?",
+     "zh": "我再确认下，这个替代之前的要求对吧？",
+     "more": true,
+     "a": "audio/f-64ae91a449.mp3",
+     "alt": [
+      "Just to clarify, this overrides the earlier guidance?",
+      "To confirm first, this overrides the earlier guidance?"
+     ]
+    },
+    {
+     "en": "Sorry, [[I lost you]] when you talked about the budget.",
+     "zh": "不好意思，刚才预算那块我没跟上。",
+     "more": true,
+     "a": "audio/f-97d015bb50.mp3",
+     "alt": [
+      "Sorry, I missed that when you talked about the budget.",
+      "Sorry, I didn't follow when you talked about the budget."
+     ]
+    },
+    {
+     "en": "[[Just to be clear]], there are no exceptions to this?",
+     "zh": "我确认清楚下，这个没有例外对吧？",
+     "more": true,
+     "a": "audio/f-6c041a9f80.mp3",
+     "alt": [
+      "Just to make sure, there are no exceptions to this?",
+      "To be clear first, there are no exceptions to this?"
+     ]
+    },
+    {
+     "en": "Sorry, [[could you repeat]] the number you just gave?",
+     "zh": "不好意思，您刚说的数字能再说一遍吗？",
+     "more": true,
+     "a": "audio/f-f1d3ed3169.mp3",
+     "alt": [
+      "Sorry, could you restate the number you just gave?",
+      "Sorry, can you go over the number you just gave?"
+     ]
+    },
+    {
+     "en": "So [[does that mean]] we won't need the vendor now?",
+     "zh": "那也就是说咱们现在不需要那个供应商了？",
+     "more": true,
+     "a": "audio/f-d44118a550.mp3",
+     "alt": [
+      "So does that imply we won't need the vendor now?",
+      "So does that mean that we won't need the vendor now?"
+     ]
+    },
+    {
+     "en": "[[Can I rephrase that]] to make sure I got it right?",
+     "zh": "我换个说法复述下，看看我理解对不对？",
+     "more": true,
+     "a": "audio/f-770a32f9d3.mp3",
+     "alt": [
+      "Can I restate that to make sure I got it right?",
+      "Shall I paraphrase that to make sure I got it right?"
      ]
     }
    ],
@@ -1313,6 +2373,76 @@
       "Let's put it on our action items list.",
       "Let's add it to our pending items list."
      ]
+    },
+    {
+     "en": "Let's [[hold that thought]] and stay on our agenda.",
+     "zh": "这个先放一放，咱们先按议程走。",
+     "more": true,
+     "a": "audio/f-876c36ad63.mp3",
+     "alt": [
+      "Let's park that point and stay on our agenda.",
+      "Let's set that aside and stay on our agenda."
+     ]
+    },
+    {
+     "en": "Great, [[let's circle back]] to that after this item.",
+     "zh": "好，这一项结束后咱们回头聊这个。",
+     "more": true,
+     "a": "audio/f-9ae590d915.mp3",
+     "alt": [
+      "Great, let's come back to that after this item.",
+      "Great, let's return to that after this item."
+     ]
+    },
+    {
+     "en": "Shall we [[stick to]] the original topic for now?",
+     "zh": "咱们先围绕原定主题讨论可以吗？",
+     "more": true,
+     "a": "audio/f-68aa91a255.mp3",
+     "alt": [
+      "Shall we keep to the original topic for now?",
+      "Shall we remain on the original topic for now?"
+     ]
+    },
+    {
+     "en": "Can we [[put a pin]] in that one for later?",
+     "zh": "这个我们先搁下，之后再说行吗？",
+     "more": true,
+     "a": "audio/f-364a9d6b32.mp3",
+     "alt": [
+      "Can we hold that one for later?",
+      "Can we table that one for later?"
+     ]
+    },
+    {
+     "en": "Let's [[stay focused]] on what we came here for.",
+     "zh": "咱们还是集中在本次会议的目标上。",
+     "more": true,
+     "a": "audio/f-9833218bb0.mp3",
+     "alt": [
+      "Let's keep focused on what we came here for.",
+      "Let's stay on track for what we came here for."
+     ]
+    },
+    {
+     "en": "Happy to [[follow up]] with you separately after this.",
+     "zh": "散会后我单独找你跟进这件事。",
+     "more": true,
+     "a": "audio/f-1622563d41.mp3",
+     "alt": [
+      "Happy to check in with you separately after this.",
+      "Happy to go over this with you separately after this."
+     ]
+    },
+    {
+     "en": "We can [[park this]] properly on the backlog.",
+     "zh": "这个我们先正式归入待处理清单。",
+     "more": true,
+     "a": "audio/f-2fec92f445.mp3",
+     "alt": [
+      "We can log this properly on the backlog.",
+      "We can place this properly on the backlog."
+     ]
     }
    ],
    "video": "video/park.mp4",
@@ -1431,6 +2561,106 @@
      "alt": [
       "Let's recap what we know and what still needs checking.",
       "Let's outline what we know and what still needs verifying."
+     ]
+    },
+    {
+     "en": "Revenue [[came in line]] with our forecast this period.",
+     "zh": "本期营收刚好符合我们的预期",
+     "more": true,
+     "a": "audio/f-689d14d413.mp3",
+     "alt": [
+      "Revenue matched our forecast this period.",
+      "Revenue landed on forecast this period."
+     ]
+    },
+    {
+     "en": "Churn [[held steady]] right at two percent.",
+     "zh": "客户流失率稳定维持在2%",
+     "more": true,
+     "a": "audio/f-99111a8227.mp3",
+     "alt": [
+      "Churn stayed flat right at two percent.",
+      "Churn remained stable right at two percent."
+     ]
+    },
+    {
+     "en": "We [[missed the mark]] slightly on new signups.",
+     "zh": "我们的新增注册量差一点达标",
+     "more": true,
+     "a": "audio/f-385cd952b3.mp3",
+     "alt": [
+      "We fell slightly short on new signups.",
+      "We just missed target on new signups."
+     ]
+    },
+    {
+     "en": "Supply costs [[trended up]] across all categories.",
+     "zh": "所有品类的供货成本都在走高",
+     "more": true,
+     "a": "audio/f-dff5195b7c.mp3",
+     "alt": [
+      "Supply costs moved up across all categories.",
+      "Supply costs rose across all categories."
+     ]
+    },
+    {
+     "en": "Can you [[break this down]] by region please?",
+     "zh": "麻烦你按地区拆分这个数据好吗？",
+     "more": true,
+     "a": "audio/f-db5a282dc8.mp3",
+     "alt": [
+      "Can you split this by region please?",
+      "Can you segment this by region please?"
+     ]
+    },
+    {
+     "en": "This is [[well ahead]] of where we were last year.",
+     "zh": "这个数字比去年同期好很多",
+     "more": true,
+     "a": "audio/f-a7a0ef964e.mp3",
+     "alt": [
+      "This is far above where we were last year.",
+      "This is way ahead of where we were last year."
+     ]
+    },
+    {
+     "en": "We [[saw a spike]] after the campaign launched.",
+     "zh": "活动上线后数值出现了猛增",
+     "more": true,
+     "a": "audio/f-0ca9698a75.mp3",
+     "alt": [
+      "We saw a jump after the campaign launched.",
+      "Numbers surged after the campaign launched."
+     ]
+    },
+    {
+     "en": "Gross margin [[came in at]] thirty-four percent.",
+     "zh": "毛利率最终报34%",
+     "more": true,
+     "a": "audio/f-8c0f58c133.mp3",
+     "alt": [
+      "Gross margin landed at thirty-four percent.",
+      "Gross margin finished at thirty-four percent."
+     ]
+    },
+    {
+     "en": "Traffic has [[tailed off]] since quarter end.",
+     "zh": "季末之后流量就逐步回落了",
+     "more": true,
+     "a": "audio/f-b8eccab9fa.mp3",
+     "alt": [
+      "Traffic has dropped off since quarter end.",
+      "Traffic has slowed down since quarter end."
+     ]
+    },
+    {
+     "en": "We need to [[factor in]] the delayed shipments here.",
+     "zh": "这里我们得把延迟发货的影响算进去",
+     "more": true,
+     "a": "audio/f-06c059bc56.mp3",
+     "alt": [
+      "We need to account for the delayed shipments here.",
+      "We need to include the delayed shipments here."
      ]
     }
    ],
@@ -1554,6 +2784,106 @@
       "Let's confirm what is feasible before we commit.",
       "Let's check what is doable first before we commit."
      ]
+    },
+    {
+     "en": "Let me [[check my load]] before I confirm this.",
+     "zh": "我先确认下手头工作量再答复。",
+     "more": true,
+     "a": "audio/f-ad3ca6a997.mp3",
+     "alt": [
+      "Let me check my bandwidth before I confirm this.",
+      "Let me review my workload before I confirm this."
+     ]
+    },
+    {
+     "en": "Can we [[split this task]] across two people?",
+     "zh": "这个任务能不能分给两个人做？",
+     "more": true,
+     "a": "audio/f-8c7d98f6db.mp3",
+     "alt": [
+      "Can we divide this task across two people?",
+      "Can we share this task across two people?"
+     ]
+    },
+    {
+     "en": "I can [[prioritise this]] if we drop the other item.",
+     "zh": "把另一项拿掉的话我可以先做这个。",
+     "more": true,
+     "a": "audio/f-12988115f4.mp3",
+     "alt": [
+      "I can put this first if we drop the other item.",
+      "I can make this a priority if we drop the other item."
+     ]
+    },
+    {
+     "en": "What is the [[hard deadline]] for this deliverable?",
+     "zh": "这个交付物的最终截止时间是哪天？",
+     "more": true,
+     "a": "audio/f-32d3a650b4.mp3",
+     "alt": [
+      "What is the firm deadline for this deliverable?",
+      "What is the final deadline for this deliverable?"
+     ]
+    },
+    {
+     "en": "I can [[take this on]] starting next week.",
+     "zh": "我从下周开始可以接这个活。",
+     "more": true,
+     "a": "audio/f-0ef44dcf5c.mp3",
+     "alt": [
+      "I can pick this up starting next week.",
+      "I can handle this starting next week."
+     ]
+    },
+    {
+     "en": "We need to [[push this out]] by at least three days.",
+     "zh": "这个我们至少得往后延三天。",
+     "more": true,
+     "a": "audio/f-a1495ff919.mp3",
+     "alt": [
+      "We need to move this back by at least three days.",
+      "We need to delay this by at least three days."
+     ]
+    },
+    {
+     "en": "Is anyone [[available right now]] to support this?",
+     "zh": "现在有没有人有空能搭把手？",
+     "more": true,
+     "a": "audio/f-a73ae5ebaa.mp3",
+     "alt": [
+      "Is anyone free right now to support this?",
+      "Is anyone at capacity right now to support this?"
+     ]
+    },
+    {
+     "en": "Can we [[phase the delivery]] instead of doing all at once?",
+     "zh": "我们能不能分阶段交付，不用一次做完？",
+     "more": true,
+     "a": "audio/f-4b1982bc1c.mp3",
+     "alt": [
+      "Can we stage the delivery instead of doing all at once?",
+      "Can we roll out the delivery instead of doing all at once?"
+     ]
+    },
+    {
+     "en": "My plate is [[completely full]] for the next five days.",
+     "zh": "接下来五天我已经排满了。",
+     "more": true,
+     "a": "audio/f-cc02afe1d8.mp3",
+     "alt": [
+      "My plate is totally maxed for the next five days.",
+      "My plate is fully booked for the next five days."
+     ]
+    },
+    {
+     "en": "We cannot [[commit to]] that date right now.",
+     "zh": "我们现在没法答应那个时间。",
+     "more": true,
+     "a": "audio/f-e0be82f563.mp3",
+     "alt": [
+      "We cannot promise that date right now.",
+      "We cannot sign off on that date right now."
+     ]
     }
    ],
    "yt": [
@@ -1675,6 +3005,106 @@
       "I think we have enough to decide now.",
       "I think we can call this now."
      ]
+    },
+    {
+     "en": "Let me [[wrap this up]] so we can decide now.",
+     "zh": "我先把讨论收个尾，咱们现在定下来",
+     "more": true,
+     "a": "audio/f-668904bf56.mp3",
+     "alt": [
+      "Let me sum this up so we can decide now.",
+      "Let me close this out so we can decide now."
+     ]
+    },
+    {
+     "en": "[[At the end of the day]], we have to pick one.",
+     "zh": "说到底，咱们总得选一个",
+     "more": true,
+     "a": "audio/f-5deb2174d5.mp3",
+     "alt": [
+      "When all is said and done, we have to pick one.",
+      "When it comes down to it, we have to pick one."
+     ]
+    },
+    {
+     "en": "Shall we [[put this to a vote]] right now?",
+     "zh": "咱们现在就投票定这个？",
+     "more": true,
+     "a": "audio/f-7441ef9850.mp3",
+     "alt": [
+      "Shall we take a vote on this right now?",
+      "Shall we vote on this right now?"
+     ]
+    },
+    {
+     "en": "We can always [[course correct]] later if needed.",
+     "zh": "真有问题之后咱们随时调整就行",
+     "more": true,
+     "a": "audio/f-6e56936de8.mp3",
+     "alt": [
+      "We can always adjust later if needed.",
+      "We can always make changes later if needed."
+     ]
+    },
+    {
+     "en": "Is there [[any remaining objection]] to this call?",
+     "zh": "对这个决定还有人有异议吗？",
+     "more": true,
+     "a": "audio/f-08c2fe4363.mp3",
+     "alt": [
+      "Is there any further objection to this call?",
+      "Are there any outstanding objections to this call?"
+     ]
+    },
+    {
+     "en": "Let's [[lock this in]] before we move on.",
+     "zh": "先把这个定下来，咱们再继续往下",
+     "more": true,
+     "a": "audio/f-d10e6294a8.mp3",
+     "alt": [
+      "Let's finalise this before we move on.",
+      "Let's confirm this before we move on."
+     ]
+    },
+    {
+     "en": "We've [[circled this enough]] already today.",
+     "zh": "这个事儿咱们今天已经讨论够了",
+     "more": true,
+     "a": "audio/f-5dd5fefa5e.mp3",
+     "alt": [
+      "We've gone over this enough already today.",
+      "We've discussed this enough already today."
+     ]
+    },
+    {
+     "en": "[[For the record]], we are choosing option A.",
+     "zh": "正式说明一下：咱们最终选A方案",
+     "more": true,
+     "a": "audio/f-28a8c36e75.mp3",
+     "alt": [
+      "Just for the notes, we are choosing option A.",
+      "For the meeting minutes, we are choosing option A."
+     ]
+    },
+    {
+     "en": "Let's [[table this]] if we can't decide now.",
+     "zh": "现在定不下来的话咱们先搁置",
+     "more": true,
+     "a": "audio/f-ad95db22c6.mp3",
+     "alt": [
+      "Let's park this if we can't decide now.",
+      "Let's put this aside if we can't decide now."
+     ]
+    },
+    {
+     "en": "Does this [[sit okay with everyone]] on the call?",
+     "zh": "线上各位都能接受这个方案吗？",
+     "more": true,
+     "a": "audio/f-705b382883.mp3",
+     "alt": [
+      "Does this work for everyone on the call?",
+      "Is this okay with everyone on the call?"
+     ]
     }
    ],
    "yt": [
@@ -1792,6 +3222,166 @@
       "Nice work, everyone. This was a big push.",
       "Well done, everyone. This was a big push."
      ]
+    },
+    {
+     "en": "[[Full credit goes]] to the team that ran the pilot.",
+     "zh": "这全部要归功于负责试点的团队",
+     "more": true,
+     "a": "audio/f-ab87fa93d6.mp3",
+     "alt": [
+      "All credit belongs to the team that ran the pilot.",
+      "Full recognition goes to the team that ran the pilot."
+     ]
+    },
+    {
+     "en": "I [[could not have pulled]] this off without your support.",
+     "zh": "没有你的支持我绝对搞不定这件事",
+     "more": true,
+     "a": "audio/f-f5a5af8e20.mp3",
+     "alt": [
+      "I could never have pulled this off without your support.",
+      "I would not have pulled this off without your support."
+     ]
+    },
+    {
+     "en": "[[Just want to call out]] how solid that analysis was.",
+     "zh": "这里必须表扬一下，这份分析做得非常扎实",
+     "more": true,
+     "a": "audio/f-656d925764.mp3",
+     "alt": [
+      "I just want to note how solid that analysis was.",
+      "I would like to point out how solid that analysis was."
+     ]
+    },
+    {
+     "en": "That catch [[saved us from]] a pretty major problem later.",
+     "zh": "你发现的这个问题帮我们避开了后面的大坑",
+     "more": true,
+     "a": "audio/f-53c9d37f7c.mp3",
+     "alt": [
+      "That catch kept us from a pretty major problem later.",
+      "That catch spared us a pretty major problem later."
+     ]
+    },
+    {
+     "en": "[[Hats off to]] everyone who pulled the late nights.",
+     "zh": "向所有熬夜赶工的各位致敬，辛苦了",
+     "more": true,
+     "a": "audio/f-c283c2f284.mp3",
+     "alt": [
+      "Big respect to everyone who pulled the late nights.",
+      "Kudos to everyone who pulled the late nights."
+     ]
+    },
+    {
+     "en": "We [[owe a huge thanks]] for clearing that bottleneck.",
+     "zh": "非常感谢大家打通了这个瓶颈",
+     "more": true,
+     "a": "audio/f-a7366d0e42.mp3",
+     "alt": [
+      "We owe a big thank you for clearing that bottleneck.",
+      "We are very grateful for clearing that bottleneck."
+     ]
+    },
+    {
+     "en": "[[It bears mentioning]] nobody saw this risk except them.",
+     "zh": "必须说明，当时只有他们发现了这个风险",
+     "more": true,
+     "a": "audio/f-70da6771cf.mp3",
+     "alt": [
+      "It is worth noting nobody saw this risk except them.",
+      "We should mention nobody saw this risk except them."
+     ]
+    },
+    {
+     "en": "That input [[made all the difference]] for our final version.",
+     "zh": "你提出的意见对最终版本起到了关键作用",
+     "more": true,
+     "a": "audio/f-d1b41ede75.mp3",
+     "alt": [
+      "That input made a huge difference for our final version.",
+      "That input changed everything for our final version."
+     ]
+    },
+    {
+     "en": "[[I want to highlight]] how well that handover went.",
+     "zh": "我要特别提一下，这次交接完成得非常出色",
+     "more": true,
+     "a": "audio/f-57140aeefb.mp3",
+     "alt": [
+      "I would like to note how well that handover went.",
+      "I want to point out how well that handover went."
+     ]
+    },
+    {
+     "en": "Nobody [[could have handled]] that situation better than you.",
+     "zh": "没人能比你把这个情况处理得更好",
+     "more": true,
+     "a": "audio/f-3b7abfbc19.mp3",
+     "alt": [
+      "Nobody would have handled that situation better than you.",
+      "No one could have managed that situation better than you."
+     ]
+    },
+    {
+     "en": "[[For the record]], this success came from the frontline team.",
+     "zh": "在此明确，这次的成果来自一线团队",
+     "more": true,
+     "a": "audio/f-22a734c22e.mp3",
+     "alt": [
+      "To be clear, this success came from the frontline team.",
+      "For clarity, this success came from the frontline team."
+     ]
+    },
+    {
+     "en": "[[I really value]] the perspective you brought today.",
+     "zh": "我非常认可你今天提出的思路",
+     "more": true,
+     "a": "audio/f-8552fd2e6c.mp3",
+     "alt": [
+      "I really appreciate the perspective you brought today.",
+      "I greatly respect the perspective you brought today."
+     ]
+    },
+    {
+     "en": "We [[would have missed]] this without your reminder.",
+     "zh": "要不是你提醒，我们肯定漏掉这件事了",
+     "more": true,
+     "a": "audio/f-ba7f540e54.mp3",
+     "alt": [
+      "We would have overlooked this without your reminder.",
+      "We would have skipped this without your reminder."
+     ]
+    },
+    {
+     "en": "[[Special mention]] for getting that sign-off over the line.",
+     "zh": "特别表扬一下，这次审批能下来全靠你跟进",
+     "more": true,
+     "a": "audio/f-7215261a66.mp3",
+     "alt": [
+      "Big shoutout for getting that sign-off over the line.",
+      "Special recognition for getting that sign-off over the line."
+     ]
+    },
+    {
+     "en": "You [[stepped up]] exactly when we needed it most.",
+     "zh": "在我们最需要的时候你顶了上来",
+     "more": true,
+     "a": "audio/f-a61b19ca56.mp3",
+     "alt": [
+      "You stepped in exactly when we needed it most.",
+      "You rose up exactly when we needed it most."
+     ]
+    },
+    {
+     "en": "[[It means a lot]] that you stayed to resolve this.",
+     "zh": "你留下来解决这件事，真的帮了大忙",
+     "more": true,
+     "a": "audio/f-7129684782.mp3",
+     "alt": [
+      "It really helps that you stayed to resolve this.",
+      "It matters so much that you stayed to resolve this."
+     ]
     }
    ],
    "yt": [
@@ -1810,10 +3400,413 @@
    ]
   },
   {
-   "id": "retro",
-   "name": "复盘：进度与人力",
-   "en": "Retrospective",
-   "tip": "按“做得好的 → 没做好的 → 原因 → 下次怎么做”说；进度和人力问题直接给数字。",
+   "id": "progress",
+   "name": "进度 Review",
+   "en": "Progress review",
+   "tip": "先给结论（on track / behind / ahead），再给数字和原因，最后说要什么支持。",
+   "phrases": [
+    {
+     "en": "We're [[on track]] for most items, but the dashboard [[slipped]] by a week.",
+     "zh": "大部分事项按计划推进，但看板晚了一周。",
+     "core": true,
+     "yt": true,
+     "a": "audio/f-7ce3de78a3.mp3",
+     "alt": [
+      "Most items are on schedule, but the dashboard ran a week late.",
+      "Most items are progressing fine, but the dashboard slipped one week."
+     ]
+    },
+    {
+     "en": "We [[hit our target]] of 120 sign-ups two weeks early.",
+     "zh": "我们提前两周达成了 120 个注册的目标。",
+     "core": true,
+     "yt": true,
+     "a": "audio/f-280e674328.mp3",
+     "alt": [
+      "We hit our 120 sign-up goal two full weeks ahead.",
+      "We reached our 120 sign-up target two weeks early."
+     ]
+    },
+    {
+     "en": "We [[missed the deadline]] because of a late dependency.",
+     "zh": "因为上游依赖交付晚了，我们错过了截止时间。",
+     "core": true,
+     "yt": true,
+     "a": "audio/f-28679fdbdd.mp3",
+     "alt": [
+      "We failed the deadline due to a delayed dependency.",
+      "We did not meet the deadline because of a late dependency."
+     ]
+    },
+    {
+     "en": "We are [[slightly behind]] due to unplanned server downtime.",
+     "zh": "因服务器突发停机，我们进度略滞后。",
+     "more": true,
+     "a": "audio/f-eb42ba8393.mp3",
+     "alt": [
+      "We are a little behind due to unplanned server downtime.",
+      "We are slightly off track due to unplanned server downtime."
+     ]
+    },
+    {
+     "en": "[[As of today]], we have completed 78% of this phase.",
+     "zh": "截至今天，本阶段已完成78%。",
+     "more": true,
+     "a": "audio/f-6efa79482b.mp3",
+     "alt": [
+      "Up to today, we have completed 78% of this phase.",
+      "As of right now, we have completed 78% of this phase."
+     ]
+    },
+    {
+     "en": "This workstream is [[running ahead]] by three full days.",
+     "zh": "这条工作线目前超前整整三天。",
+     "more": true,
+     "a": "audio/f-a64b61d492.mp3",
+     "alt": [
+      "This workstream is ahead of schedule by three full days.",
+      "This workstream is running early by three full days."
+     ]
+    },
+    {
+     "en": "[[Quick update]]: user testing wrapped up yesterday.",
+     "zh": "同步个近况：用户测试昨天已完成。",
+     "more": true,
+     "a": "audio/f-8649de59b0.mp3",
+     "alt": [
+      "Quick check-in: user testing wrapped up yesterday.",
+      "Fast update: user testing wrapped up yesterday."
+     ]
+    },
+    {
+     "en": "We will [[need support]] from the security team next week.",
+     "zh": "下周我们需要安全团队提供支持。",
+     "more": true,
+     "a": "audio/f-4d86fb1968.mp3",
+     "alt": [
+      "We will require support from the security team next week.",
+      "We will need assistance from the security team next week."
+     ]
+    },
+    {
+     "en": "All milestones are [[on track]] as per the original plan.",
+     "zh": "所有里程碑均按原计划正常推进。",
+     "more": true,
+     "a": "audio/f-97aff8bbc7.mp3",
+     "alt": [
+      "All milestones are on schedule as per the original plan.",
+      "All milestones are proceeding well as per the original plan."
+     ]
+    },
+    {
+     "en": "[[One blocker]] is holding back the final deployment.",
+     "zh": "有一个卡点阻碍最终上线。",
+     "more": true,
+     "a": "audio/f-93ecdd3c5d.mp3",
+     "alt": [
+      "One bottleneck is holding back the final deployment.",
+      "An open blocker is holding back the final deployment."
+     ]
+    },
+    {
+     "en": "[[Nothing to flag]] from my side this week.",
+     "zh": "我这边这周没什么需要特别提的。",
+     "more": true,
+     "a": "audio/f-3f3191e3ce.mp3",
+     "alt": [
+      "No updates to flag from my side this week.",
+      "Nothing to raise from my side this week."
+     ]
+    },
+    {
+     "en": "We [[expect to hit]] the target by next Friday.",
+     "zh": "我们预计下周五可达成目标。",
+     "more": true,
+     "a": "audio/f-075ce13df0.mp3",
+     "alt": [
+      "We expect to reach the target by next Friday.",
+      "We are on track to hit the target by next Friday."
+     ]
+    },
+    {
+     "en": "The integration work is [[taking longer]] than estimated.",
+     "zh": "联调工作耗时超出预估。",
+     "more": true,
+     "a": "audio/f-4c8efc1f34.mp3",
+     "alt": [
+      "The integration work is running longer than estimated.",
+      "The integration work is taking more time than estimated."
+     ]
+    },
+    {
+     "en": "[[For context]], we reworked the logic last week.",
+     "zh": "补充背景：我们上周重写了这部分逻辑。",
+     "more": true,
+     "a": "audio/f-7a1127cc43.mp3",
+     "alt": [
+      "For background, we reworked the logic last week.",
+      "To add context, we reworked the logic last week."
+     ]
+    },
+    {
+     "en": "This module remains [[at risk]] for the launch date.",
+     "zh": "该模块仍存在赶不上上线的风险。",
+     "more": true,
+     "a": "audio/f-4d3465ada4.mp3",
+     "alt": [
+      "This module remains on track to miss the launch date.",
+      "This module is still at risk of missing the launch date.",
+      "This module still threatens the target launch date."
+     ]
+    },
+    {
+     "en": "We [[pulled forward]] the code freeze by two days.",
+     "zh": "我们将代码冻结时间提前了两天。",
+     "more": true,
+     "a": "audio/f-ad950e0daa.mp3",
+     "alt": [
+      "We moved forward the code freeze by two days.",
+      "We brought forward the code freeze by two days."
+     ]
+    },
+    {
+     "en": "[[Flagging that]] documentation is still outstanding.",
+     "zh": "提醒一下：文档目前仍未交付。",
+     "more": true,
+     "a": "audio/f-614b46a657.mp3",
+     "alt": [
+      "Just noting that documentation is still outstanding.",
+      "Pointing out that documentation is still outstanding."
+     ]
+    },
+    {
+     "en": "This task will [[slip by]] two working days at most.",
+     "zh": "这个任务最多延后两个工作日。",
+     "more": true,
+     "a": "audio/f-c5a18c33c5.mp3",
+     "alt": [
+      "This task will be delayed by two working days at most.",
+      "This task will slip up to two working days at most."
+     ]
+    },
+    {
+     "en": "[[Next step]], we will run the full performance test.",
+     "zh": "下一步我们将运行完整性能测试。",
+     "more": true,
+     "a": "audio/f-bca499857f.mp3",
+     "alt": [
+      "Next up, we will run the full performance test.",
+      "Moving forward, we will run the full performance test."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "capacity",
+   "name": "人力与资源",
+   "en": "Capacity & staffing",
+   "tip": "说清三件事：现在谁在做什么、缺多少人或多少时间、需要谁拍板取舍。",
+   "phrases": [
+    {
+     "en": "Honestly, we [[didn't have the bandwidth]] to finish the migration this sprint.",
+     "zh": "说实话，这个冲刺我们没有精力把迁移做完。",
+     "core": true,
+     "yt": true,
+     "a": "audio/f-751c51be7b.mp3",
+     "alt": [
+      "Honestly, we lacked the bandwidth to finish migration this sprint.",
+      "To be frank, we had no spare capacity for this sprint's migration."
+     ]
+    },
+    {
+     "en": "The team was [[spread too thin]] across three projects.",
+     "zh": "团队同时做三个项目，人手太分散了。",
+     "core": true,
+     "yt": true,
+     "a": "audio/f-abcbcc26dd.mp3",
+     "alt": [
+      "The team was stretched too thin over three separate projects.",
+      "The team was spread too thin across three active projects."
+     ]
+    },
+    {
+     "en": "We [[don't have the capacity]] to take this on until Q1.",
+     "zh": "Q1 之前我们没有人力接这个。",
+     "core": true,
+     "yt": true,
+     "a": "audio/f-2983baf7f7.mp3",
+     "alt": [
+      "We lack the capacity to take this on before Q1.",
+      "We do not have the bandwidth to accept this until Q1."
+     ]
+    },
+    {
+     "en": "Right now [[only two engineers]] are working on this pipeline.",
+     "zh": "目前这条链路只有两名工程师在跟进",
+     "more": true,
+     "a": "audio/f-1c7c0b953a.mp3",
+     "alt": [
+      "Right now just two engineers are working on this pipeline.",
+      "Right now only two devs are working on this pipeline."
+     ]
+    },
+    {
+     "en": "We [[need one more analyst]] to hit the March deadline.",
+     "zh": "我们还需要一名分析师才能赶上3月的截止节点",
+     "more": true,
+     "a": "audio/f-7c84b0701f.mp3",
+     "alt": [
+      "We need an extra analyst to hit the March deadline.",
+      "We require one more analyst to hit the March deadline."
+     ]
+    },
+    {
+     "en": "[[Nobody owns this]] on our side right now.",
+     "zh": "我们这边目前没人负责这件事。",
+     "more": true,
+     "a": "audio/f-b2e1756641.mp3",
+     "alt": [
+      "No one owns this on our side right now.",
+      "Nobody is assigned this on our side right now."
+     ]
+    },
+    {
+     "en": "Our QA lead [[is fully booked]] for the next four weeks.",
+     "zh": "我们的测试负责人接下来四周档期全满了",
+     "more": true,
+     "a": "audio/f-b1e337ecb9.mp3",
+     "alt": [
+      "Our QA lead is completely booked for the next four weeks.",
+      "Our QA lead is at full capacity for the next four weeks."
+     ]
+    },
+    {
+     "en": "We [[need approval]] before reallocating anyone here.",
+     "zh": "调人过来之前我们需要先获得批准",
+     "more": true,
+     "a": "audio/f-3e38ae8f5c.mp3",
+     "alt": [
+      "We need sign-off before reallocating anyone here.",
+      "We require approval before reallocating anyone here."
+     ]
+    },
+    {
+     "en": "Three people [[are on leave]] during this release window.",
+     "zh": "这个发版周期里有三个人要休假",
+     "more": true,
+     "a": "audio/f-bbf57ff033.mp3",
+     "alt": [
+      "Three people are out of office during this release window.",
+      "Three people are taking leave during this release window."
+     ]
+    },
+    {
+     "en": "We [[lack the senior resource]] to run this review.",
+     "zh": "我们没有足够的资深人员来主持这次评审",
+     "more": true,
+     "a": "audio/f-9a3ff78250.mp3",
+     "alt": [
+      "We don't have senior resource to run this review.",
+      "We lack senior staff to run this review."
+     ]
+    },
+    {
+     "en": "This will [[tie up half the team]] for two weeks.",
+     "zh": "做这个会占用我们半组人整整两周时间",
+     "more": true,
+     "a": "audio/f-4c9c0195ea.mp3",
+     "alt": [
+      "This will occupy half the team for two weeks.",
+      "This will take up half the team for two weeks."
+     ]
+    },
+    {
+     "en": "[[We won't have anyone free]] next sprint.",
+     "zh": "下个迭代我们抽不出人。",
+     "more": true,
+     "a": "audio/f-064bf95625.mp3",
+     "alt": [
+      "We will have no one available next sprint.",
+      "No one will be free on our side next sprint."
+     ]
+    },
+    {
+     "en": "We'll [[have to choose between]] scope and the delivery date.",
+     "zh": "范围和交付时间，我们只能二选一。",
+     "more": true,
+     "a": "audio/f-0261dddc2c.mp3",
+     "alt": [
+      "We will have to pick between scope and the delivery date.",
+      "We must decide between scope and the delivery date."
+     ]
+    },
+    {
+     "en": "The onboarding [[will take three weeks]] minimum.",
+     "zh": "新人上手最少也要三周时间",
+     "more": true,
+     "a": "audio/f-5e4c95f6da.mp3",
+     "alt": [
+      "The onboarding will take at least three weeks.",
+      "The onboarding needs a minimum three weeks."
+     ]
+    },
+    {
+     "en": "No one on the team [[has this skill set]] right now.",
+     "zh": "我们组目前没有人具备这项技能",
+     "more": true,
+     "a": "audio/f-cc50f61de3.mp3",
+     "alt": [
+      "No one on the team holds this skill set right now.",
+      "Nobody on the team has this expertise right now."
+     ]
+    },
+    {
+     "en": "This workload [[is not sustainable]] past this month.",
+     "zh": "这个工作强度撑不过这个月",
+     "more": true,
+     "a": "audio/f-8a8fb85733.mp3",
+     "alt": [
+      "This workload cannot continue past this month.",
+      "This workload is not viable past this month."
+     ]
+    },
+    {
+     "en": "We [[can only commit]] to two of these three items.",
+     "zh": "这三项我们最多只能保证完成两个",
+     "more": true,
+     "a": "audio/f-5b9c2f1c95.mp3",
+     "alt": [
+      "We can only deliver two of these three items.",
+      "We can only promise two of these three items."
+     ]
+    },
+    {
+     "en": "The new hire [[won't start]] until the middle of April.",
+     "zh": "新招的人四月中旬才能到岗",
+     "more": true,
+     "a": "audio/f-5013b1104c.mp3",
+     "alt": [
+      "The new hire won't join until the middle of April.",
+      "The new hire will not start until mid April."
+     ]
+    },
+    {
+     "en": "We [[require sign-off]] before pulling people off support.",
+     "zh": "把人从运维岗调走之前必须先获批",
+     "more": true,
+     "a": "audio/f-37b520fc10.mp3",
+     "alt": [
+      "We need sign-off before pulling people off support.",
+      "We require approval before pulling people off support."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "retro_run",
+   "name": "复盘会：开场与流程",
+   "en": "Running a retro",
+   "tip": "主持人先讲规则和时间，再按“做得好的 → 没做好的 → 可改进的”逐块过。",
    "phrases": [
     {
      "en": "Let's start with [[what went well]], then [[what didn't go well]].",
@@ -1827,90 +3820,9 @@
      ]
     },
     {
-     "en": "We're [[on track]] for most items, but the dashboard [[slipped]] by a week.",
-     "zh": "大部分事项按计划推进，但看板晚了一周。",
-     "core": true,
-     "yt": true,
-     "a": "audio/f-7ce3de78a3.mp3",
-     "alt": [
-      "Most items are on schedule, but the dashboard ran a week late.",
-      "Most items are progressing fine, but the dashboard slipped one week."
-     ]
-    },
-    {
-     "en": "Honestly, we [[didn't have the bandwidth]] to finish the migration this sprint.",
-     "zh": "说实话，这个冲刺我们没有精力把迁移做完。",
-     "core": true,
-     "yt": true,
-     "a": "audio/f-751c51be7b.mp3",
-     "alt": [
-      "Honestly, we lacked the bandwidth to finish migration this sprint.",
-      "To be frank, we had no spare capacity for this sprint's migration."
-     ]
-    },
-    {
-     "en": "We [[hit our target]] of 120 sign-ups two weeks early.",
-     "zh": "我们提前两周达成了 120 个注册的目标。",
-     "yt": true,
-     "a": "audio/f-280e674328.mp3",
-     "alt": [
-      "We hit our 120 sign-up goal two full weeks ahead.",
-      "We reached our 120 sign-up target two weeks early."
-     ]
-    },
-    {
-     "en": "We [[missed the deadline]] because of a late dependency.",
-     "zh": "因为上游依赖交付晚了，我们错过了截止时间。",
-     "yt": true,
-     "a": "audio/f-28679fdbdd.mp3",
-     "alt": [
-      "We failed the deadline due to a delayed dependency.",
-      "We did not meet the deadline because of a late dependency."
-     ]
-    },
-    {
-     "en": "The team was [[spread too thin]] across three projects.",
-     "zh": "团队同时做三个项目，人手太分散了。",
-     "yt": true,
-     "a": "audio/f-abcbcc26dd.mp3",
-     "alt": [
-      "The team was stretched too thin over three separate projects.",
-      "The team was spread too thin across three active projects."
-     ]
-    },
-    {
-     "en": "We [[don't have the capacity]] to take this on until Q1.",
-     "zh": "Q1 之前我们没有人力接这个。",
-     "yt": true,
-     "a": "audio/f-2983baf7f7.mp3",
-     "alt": [
-      "We lack the capacity to take this on before Q1.",
-      "We do not have the bandwidth to accept this until Q1."
-     ]
-    },
-    {
-     "en": "[[We underestimated]] how long testing would take.",
-     "zh": "我们低估了测试要花的时间。",
-     "yt": true,
-     "a": "audio/f-e33ebf915b.mp3",
-     "alt": [
-      "We underrated how much time testing would require.",
-      "We miscalculated how long the testing phase would take."
-     ]
-    },
-    {
-     "en": "[[The main takeaway is]] we need to lock the scope earlier.",
-     "zh": "最主要的收获是：要更早锁定范围。",
-     "yt": true,
-     "a": "audio/f-2c75071572.mp3",
-     "alt": [
-      "The key lesson here is we must lock scope earlier.",
-      "The main point is we need to finalise scope sooner."
-     ]
-    },
-    {
      "en": "[[Big shout-out to]] Lisa for jumping in on testing.",
      "zh": "特别感谢 Lisa 临时顶上测试。",
+     "core": true,
      "yt": true,
      "a": "audio/f-bb00091282.mp3",
      "alt": [
@@ -1919,28 +3831,523 @@
      ]
     },
     {
+     "en": "[[First off]], we'll stick to the 45 minute timebox today.",
+     "zh": "首先，今天咱们会议控制在45分钟内。",
+     "more": true,
+     "a": "audio/f-e57b21020c.mp3",
+     "alt": [
+      "First up, we'll stick to the 45 minute timebox today.",
+      "To start, we'll stick to the 45 minute timebox today."
+     ]
+    },
+    {
+     "en": "Please [[hold questions]] until we finish each section.",
+     "zh": "每个模块结束前请先不要提问。",
+     "more": true,
+     "a": "audio/f-2a1226e052.mp3",
+     "alt": [
+      "Please keep questions until we finish each section.",
+      "Please hold comments until we finish each section."
+     ]
+    },
+    {
+     "en": "[[To kick us off]], I'll walk through the agenda first.",
+     "zh": "开场我先跟大家过一下今天的流程。",
+     "more": true,
+     "a": "audio/f-6e55cec3ae.mp3",
+     "alt": [
+      "To start us off, I'll walk through the agenda first.",
+      "To open things up, I'll walk through the agenda first."
+     ]
+    },
+    {
+     "en": "Feel free [[to chime in]] whenever you have input.",
+     "zh": "有想法随时开口补充就好。",
+     "more": true,
+     "a": "audio/f-cef20c66f5.mp3",
+     "alt": [
+      "Feel free to speak up whenever you have input.",
+      "Feel free to jump in whenever you have input."
+     ]
+    },
+    {
+     "en": "We'll [[move on]] once this section is wrapped up.",
+     "zh": "这块聊完我们就进到下一部分。",
+     "more": true,
+     "a": "audio/f-6f536be877.mp3",
+     "alt": [
+      "We'll proceed once this section is wrapped up.",
+      "We'll carry on once this section is wrapped up."
+     ]
+    },
+    {
+     "en": "[[Keep it specific]] when you share your points today.",
+     "zh": "大家发言请尽量讲具体事项。",
+     "more": true,
+     "a": "audio/f-eac1ac17a2.mp3",
+     "alt": [
+      "Be specific when you share your points today.",
+      "Keep things concrete when you share your points today."
+     ]
+    },
+    {
+     "en": "Let's [[circle back]] to this at the end if we have time.",
+     "zh": "这个点有时间的话我们最后再聊。",
+     "more": true,
+     "a": "audio/f-319a4a9c94.mp3",
+     "alt": [
+      "Let's come back to this at the end if we have time.",
+      "Let's return to this at the end if we have time."
+     ]
+    },
+    {
+     "en": "This is a [[no-blame]] session; it's just about getting better.",
+     "zh": "今天不追责，只为了下次做得更好。",
+     "more": true,
+     "a": "audio/f-7646f6ce88.mp3",
+     "alt": [
+      "This is a blame-free session; it's just about getting better.",
+      "This is no fault session; it's just about getting better."
+     ]
+    },
+    {
+     "en": "I'll [[note that down]] as we go through each item.",
+     "zh": "每一条我都会同步记录下来。",
+     "more": true,
+     "a": "audio/f-ad81bcda9c.mp3",
+     "alt": [
+      "I'll log that down as we go through each item.",
+      "I'll jot that down as we go through each item."
+     ]
+    },
+    {
+     "en": "[[Quick recap]], of the ground rules before we start.",
+     "zh": "开始前我快速重申下会议规则。",
+     "more": true,
+     "a": "audio/f-ff357eb341.mp3",
+     "alt": [
+      "Quick run-through of the ground rules before we start.",
+      "Quick review of the ground rules before we start."
+     ]
+    },
+    {
+     "en": "Does anyone [[have anything]] to add for this section?",
+     "zh": "这部分还有人要补充吗？",
+     "more": true,
+     "a": "audio/f-34445a7f4e.mp3",
+     "alt": [
+      "Does anyone have anything else for this section?",
+      "Does anyone have more to add for this section?"
+     ]
+    },
+    {
+     "en": "Let's [[stay focused]] on this sprint only today.",
+     "zh": "今天我们只聊本次迭代的内容。",
+     "more": true,
+     "a": "audio/f-54afc70e53.mp3",
+     "alt": [
+      "Let's keep focused on this sprint only today.",
+      "Let's stay on topic for this sprint only today."
+     ]
+    },
+    {
+     "en": "[[For context]], this was our target for the cycle.",
+     "zh": "先说明背景：这是本周期原定目标。",
+     "more": true,
+     "a": "audio/f-fb9c8d570c.mp3",
+     "alt": [
+      "For background, this was our target for the cycle.",
+      "To set context, this was our target for the cycle."
+     ]
+    },
+    {
+     "en": "We will [[wrap up]] right on time at four thirty.",
+     "zh": "我们四点半会准时结束会议。",
+     "more": true,
+     "a": "audio/f-d967e3779f.mp3",
+     "alt": [
+      "We will finish up right on time at four thirty.",
+      "We will close out right on time at four thirty."
+     ]
+    },
+    {
+     "en": "[[Go ahead]] whenever you are ready to speak.",
+     "zh": "准备好了就直接说就行。",
+     "more": true,
+     "a": "audio/f-a13ed83677.mp3",
+     "alt": [
+      "Go right ahead whenever you are ready to speak.",
+      "Feel free whenever you are ready to speak."
+     ]
+    },
+    {
+     "en": "Let's [[step through]] each area one by one now.",
+     "zh": "现在我们一项一项挨着过。",
+     "more": true,
+     "a": "audio/f-7453f1f4cf.mp3",
+     "alt": [
+      "Let's go through each area one by one now.",
+      "Let's work through each area one by one now."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "rootcause",
+   "name": "复盘归因",
+   "en": "Root cause",
+   "tip": "对事不对人：先说发生了什么，再说为什么，区分直接原因和根本原因。",
+   "phrases": [
+    {
+     "en": "[[We underestimated]] how long testing would take.",
+     "zh": "我们低估了测试要花的时间。",
+     "core": true,
+     "yt": true,
+     "a": "audio/f-e33ebf915b.mp3",
+     "alt": [
+      "We underrated how much time testing would require.",
+      "We miscalculated how long the testing phase would take."
+     ]
+    },
+    {
+     "en": "Let's first [[stick to facts]] before assigning blame.",
+     "zh": "咱们先摆事实，别急着追责。",
+     "more": true,
+     "a": "audio/f-6fa83e8ee1.mp3",
+     "alt": [
+      "Let's first stick to the facts before assigning blame.",
+      "Let's first stay with facts before assigning blame."
+     ]
+    },
+    {
+     "en": "This was the [[immediate trigger]] for the delay.",
+     "zh": "这就是延期的直接导火索。",
+     "more": true,
+     "a": "audio/f-88fc103c8e.mp3",
+     "alt": [
+      "This was the direct trigger for the delay.",
+      "This was the immediate cause for the delay."
+     ]
+    },
+    {
+     "en": "We need to [[dig deeper]] than just surface issues.",
+     "zh": "不能只看表面问题，得深挖根源。",
+     "more": true,
+     "a": "audio/f-0669f3e9eb.mp3",
+     "alt": [
+      "We need to look deeper than just surface issues.",
+      "We need to go deeper than just surface issues."
+     ]
+    },
+    {
+     "en": "Let me [[walk through]] the timeline step by step.",
+     "zh": "我来把整个时间线一步步捋一遍。",
+     "more": true,
+     "a": "audio/f-819148c1e1.mp3",
+     "alt": [
+      "Let me go through the timeline step by step.",
+      "Let me run through the timeline step by step."
+     ]
+    },
+    {
+     "en": "No one [[dropped the ball]] here intentionally.",
+     "zh": "这边没有人是故意掉链子的。",
+     "more": true,
+     "a": "audio/f-2e4174ba55.mp3",
+     "alt": [
+      "No one messed up here intentionally.",
+      "No one dropped the ball here on purpose."
+     ]
+    },
+    {
+     "en": "Our risk checklist [[had a blind spot]] here.",
+     "zh": "我们的风险清单在这一块有盲区。",
+     "more": true,
+     "a": "audio/f-d371f466ce.mp3",
+     "alt": [
+      "Our risk checklist had a gap here.",
+      "Our risk checklist missed this point here."
+     ]
+    },
+    {
+     "en": "Can we [[separate causes]] into direct and root?",
+     "zh": "咱们能不能把原因分成直接原因和根本原因？",
+     "more": true,
+     "a": "audio/f-f9b5b5a454.mp3",
+     "alt": [
+      "Can we split causes into direct and root?",
+      "Can we categorise causes into direct and root?"
+     ]
+    },
+    {
+     "en": "First, let's [[agree on]] what actually occurred.",
+     "zh": "首先咱们先对齐到底发生了什么事。",
+     "more": true,
+     "a": "audio/f-76c84ed70d.mp3",
+     "alt": [
+      "First, let's align on what actually occurred.",
+      "First, let's confirm what actually occurred."
+     ]
+    },
+    {
+     "en": "This is actually [[a systemic issue]] not human error.",
+     "zh": "这其实是体系问题，不是人为失误。",
+     "more": true,
+     "a": "audio/f-8917b66915.mp3",
+     "alt": [
+      "This is actually a system issue not human error.",
+      "This is actually a process issue not human error."
+     ]
+    },
+    {
+     "en": "Let's not [[jump to conclusions]] just yet.",
+     "zh": "咱们先别急着下结论。",
+     "more": true,
+     "a": "audio/f-da8461d621.mp3",
+     "alt": [
+      "Let's not rush to conclusions just yet.",
+      "Let's not hurry to conclusions just yet."
+     ]
+    },
+    {
+     "en": "We failed to [[escalate early]] when we hit blocks.",
+     "zh": "遇到阻碍的时候我们没有及早上报。",
+     "more": true,
+     "a": "audio/f-e6029f3352.mp3",
+     "alt": [
+      "We failed to flag early when we hit blocks.",
+      "We failed to escalate promptly when we hit blocks."
+     ]
+    },
+    {
+     "en": "What [[led up to]] this decision being made?",
+     "zh": "做出这个决定的前因是什么？",
+     "more": true,
+     "a": "audio/f-7619ab1428.mp3",
+     "alt": [
+      "What preceded this decision being made?",
+      "What came before this decision being made?"
+     ]
+    },
+    {
+     "en": "What was [[the root cause]] here, in your view?",
+     "zh": "你觉得这件事的根本原因是什么？",
+     "more": true,
+     "a": "audio/f-4421721689.mp3",
+     "alt": [
+      "What was the underlying cause here, in your view?",
+      "What was the real cause here, in your view?"
+     ]
+    },
+    {
+     "en": "There was [[a breakdown]] in cross-team communication.",
+     "zh": "当时跨团队沟通出了断层。",
+     "more": true,
+     "a": "audio/f-f636fc3e7f.mp3",
+     "alt": [
+      "There was a failure in cross-team communication.",
+      "There was a gap in cross-team communication."
+     ]
+    },
+    {
+     "en": "Can we [[trace back]] to when this first slipped?",
+     "zh": "咱们能不能倒推是从哪里开始出岔的。",
+     "more": true,
+     "a": "audio/f-60a847a978.mp3",
+     "alt": [
+      "Can we work back to when this first slipped?",
+      "Can we track back to when this first slipped?"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "improve",
+   "name": "经验与改进",
+   "en": "Lessons & next steps",
+   "tip": "每条教训落到一个具体动作：谁、做什么、从什么时候开始。",
+   "phrases": [
+    {
+     "en": "[[The main takeaway is]] we need to lock the scope earlier.",
+     "zh": "最主要的收获是：要更早锁定范围。",
+     "core": true,
+     "yt": true,
+     "a": "audio/f-2c75071572.mp3",
+     "alt": [
+      "The key lesson here is we must lock scope earlier.",
+      "The main point is we need to finalise scope sooner."
+     ]
+    },
+    {
      "en": "[[Going forward]], let's [[flag blockers]] in the daily stand-up.",
      "zh": "以后有阻碍就在每日站会上提出来。",
+     "core": true,
      "yt": true,
      "a": "audio/f-67a76a5b07.mp3",
      "alt": [
       "Moving forward, let's raise blockers at daily stand-ups.",
       "From now on, flag blockers during the daily stand-up."
      ]
-    }
-   ],
-   "yt": [
-    {
-     "id": "6Aqi9WQ4t8Y",
-     "t": "How To Talk About Project Progress - Business English",
-     "c": "Derek Callan",
-     "len": "7:26"
     },
     {
-     "id": "8oYIn4xvIRU",
-     "t": "English Lesson - 8 Ways to Say \"I'm busy.\"",
-     "c": "Learn English with Bob the Canadian",
-     "len": "7:44"
+     "en": "[[Let's document]] all assumptions before kickoff next week.",
+     "zh": "下周启动前咱们把所有前提假设都记录下来",
+     "more": true,
+     "a": "audio/f-5341e1a65a.mp3",
+     "alt": [
+      "We should log all assumptions before kickoff next week.",
+      "Let's note down all assumptions before kickoff next week."
+     ]
+    },
+    {
+     "en": "[[From now on]], run draft timelines by the ops team.",
+     "zh": "往后时间表草稿都先过运营团队审核",
+     "more": true,
+     "a": "audio/f-d502f1824d.mp3",
+     "alt": [
+      "Going forward, run draft timelines by the ops team.",
+      "From this point, run draft timelines by the ops team."
+     ]
+    },
+    {
+     "en": "[[We should align]] on success metrics before we start.",
+     "zh": "开工前咱们先对齐成功衡量标准",
+     "more": true,
+     "a": "audio/f-e9cec4836d.mp3",
+     "alt": [
+      "We need to agree on success metrics before we start.",
+      "Let us align on success metrics before we start."
+     ]
+    },
+    {
+     "en": "[[Next time]], loop in support at the planning stage.",
+     "zh": "下次规划阶段就把客服团队拉进来",
+     "more": true,
+     "a": "audio/f-94942afa1d.mp3",
+     "alt": [
+      "Next round, loop in support at the planning stage.",
+      "In future, loop in support at the planning stage."
+     ]
+    },
+    {
+     "en": "[[Let's agree]] one single owner for this workflow.",
+     "zh": "咱们给这个流程定好唯一负责人",
+     "more": true,
+     "a": "audio/f-5836f4734d.mp3",
+     "alt": [
+      "Let's assign one single owner for this workflow.",
+      "We should define one single owner for this workflow."
+     ]
+    },
+    {
+     "en": "[[Going forward]], share test results within 24 hours.",
+     "zh": "之后测试结果需在24小时内同步",
+     "more": true,
+     "a": "audio/f-d722336c07.mp3",
+     "alt": [
+      "From now on, share test results within 24 hours.",
+      "Moving forward, share test results within 24 hours."
+     ]
+    },
+    {
+     "en": "[[I propose we]] schedule a pre-launch check every time.",
+     "zh": "我建议每次都安排上线前检查",
+     "more": true,
+     "a": "audio/f-5b82680095.mp3",
+     "alt": [
+      "I suggest we schedule a pre-launch check every time.",
+      "I recommend we schedule a pre-launch check every time."
+     ]
+    },
+    {
+     "en": "[[First step]], is map all dependencies by Friday.",
+     "zh": "第一步：周五前梳理完所有依赖项",
+     "more": true,
+     "a": "audio/f-07afbd0474.mp3",
+     "alt": [
+      "First off, map all dependencies by Friday.",
+      "To start, map all dependencies by Friday."
+     ]
+    },
+    {
+     "en": "We should [[make it standard practice]] to use handover checklists.",
+     "zh": "交接清单要变成固定流程。",
+     "more": true,
+     "a": "audio/f-5301df832b.mp3",
+     "alt": [
+      "make it standard policy to use handover checklists.",
+      "make it standard routine to use handover checklists."
+     ]
+    },
+    {
+     "en": "[[Let's avoid]] last minute changes to the final spec.",
+     "zh": "最终需求定稿后请勿临时改动",
+     "more": true,
+     "a": "audio/f-f3cfd193ad.mp3",
+     "alt": [
+      "We should skip last minute changes to the final spec.",
+      "Let's skip last minute changes to the final spec."
+     ]
+    },
+    {
+     "en": "[[Moving forward]], flag risks as soon as you spot them.",
+     "zh": "往后发现风险请立刻同步提出",
+     "more": true,
+     "a": "audio/f-16554eb220.mp3",
+     "alt": [
+      "From now on, flag risks as soon as you spot them.",
+      "Going forward, flag risks as soon as you spot them."
+     ]
+    },
+    {
+     "en": "[[Next we will]] run a pilot before full rollout.",
+     "zh": "接下来全面上线前先做小范围试点",
+     "more": true,
+     "a": "audio/f-1bbdb2befb.mp3",
+     "alt": [
+      "After this we will run a pilot before full rollout.",
+      "Next we shall run a pilot before full rollout."
+     ]
+    },
+    {
+     "en": "[[Make sure we get]] budget approval before ordering materials.",
+     "zh": "订物料前先确认预算批下来了。",
+     "more": true,
+     "a": "audio/f-d4023485b9.mp3",
+     "alt": [
+      "Confirm we get budget approval before ordering materials.",
+      "Ensure we get budget approval before ordering materials."
+     ]
+    },
+    {
+     "en": "[[Let's build]] buffer time into all project schedules.",
+     "zh": "所有项目排期都要预留缓冲时间",
+     "more": true,
+     "a": "audio/f-c7178380b4.mp3",
+     "alt": [
+      "We should add buffer time into all project schedules.",
+      "Let's add buffer time into all project schedules."
+     ]
+    },
+    {
+     "en": "[[Let's capture the lessons]] from each team by Wednesday.",
+     "zh": "周三前把各团队的经验教训收集起来。",
+     "more": true,
+     "a": "audio/f-6267cc123f.mp3",
+     "alt": [
+      "Let's collect the lessons from each team by Wednesday.",
+      "We should gather the lessons from each team by Wednesday."
+     ]
+    },
+    {
+     "en": "[[Let's make sure we]] hold a retro after this launch.",
+     "zh": "这次上线后一定要开个复盘会。",
+     "more": true,
+     "a": "audio/f-57421064ab.mp3",
+     "alt": [
+      "We must ensure we hold a retro after this launch.",
+      "Let's ensure we hold a retro after this launch."
+     ]
     }
    ]
   },
@@ -2048,6 +4455,106 @@
      "alt": [
       "That's all for today. Thanks for coming.",
       "That wraps up today. Thanks for joining."
+     ]
+    },
+    {
+     "en": "[[Just to lock in]], Sarah will draft the agenda by Friday.",
+     "zh": "最后确认下：Sarah周五前完成议程初稿",
+     "more": true,
+     "a": "audio/f-1063a88c53.mp3",
+     "alt": [
+      "Just to confirm, Sarah will draft the agenda by Friday.",
+      "Just to finalise, Sarah will draft the agenda by Friday."
+     ]
+    },
+    {
+     "en": "Could everyone [[flag blockers]] by end of day today?",
+     "zh": "请各位今天下班前同步遇到的阻碍",
+     "more": true,
+     "a": "audio/f-a449b4abd7.mp3",
+     "alt": [
+      "Could everyone flag issues by end of day today?",
+      "Could everyone raise blockers by end of day today?"
+     ]
+    },
+    {
+     "en": "[[Quick check]], does anyone need support on this task?",
+     "zh": "快速确认下：这项任务有人需要协助吗？",
+     "more": true,
+     "a": "audio/f-4d5b20193d.mp3",
+     "alt": [
+      "Quick check-in, does anyone need support on this task?",
+      "Quick confirm, does anyone need support on this task?"
+     ]
+    },
+    {
+     "en": "I will [[circle back]] on this by tomorrow afternoon.",
+     "zh": "这件事我明天下午之前给大家反馈",
+     "more": true,
+     "a": "audio/f-35737e6de6.mp3",
+     "alt": [
+      "I will get back on this by tomorrow afternoon.",
+      "I will follow up on this by tomorrow afternoon."
+     ]
+    },
+    {
+     "en": "Please [[tag me]] if you run into any issues here.",
+     "zh": "这边遇到任何问题麻烦@我一下",
+     "more": true,
+     "a": "audio/f-ecb3eaf4dd.mp3",
+     "alt": [
+      "Please ping me if you run into any issues here.",
+      "Please message me if you run into any issues here."
+     ]
+    },
+    {
+     "en": "[[One last thing]], we need to confirm the time slot.",
+     "zh": "最后还有一件事：我们要敲定会议时段",
+     "more": true,
+     "a": "audio/f-2679ce2997.mp3",
+     "alt": [
+      "One final point, we need to confirm the time slot.",
+      "Last thing first, we need to confirm the time slot."
+     ]
+    },
+    {
+     "en": "Can we [[align on]] the delivery date for this phase?",
+     "zh": "我们把这一阶段的交付日期定下来可以吗？",
+     "more": true,
+     "a": "audio/f-3f9d8f56a7.mp3",
+     "alt": [
+      "Can we agree on the delivery date for this phase?",
+      "Can we lock in the delivery date for this phase?"
+     ]
+    },
+    {
+     "en": "I will [[follow up]] with the vendor first thing tomorrow.",
+     "zh": "我明天一上班就跟进供应商那边",
+     "more": true,
+     "a": "audio/f-4be6d30280.mp3",
+     "alt": [
+      "I will check in with the vendor first thing tomorrow.",
+      "I will chase up the vendor first thing tomorrow."
+     ]
+    },
+    {
+     "en": "[[To wrap up]], all actions are logged in the sheet now.",
+     "zh": "最后说明：所有待办事项都已记录在表格中",
+     "more": true,
+     "a": "audio/f-4bc09f52f7.mp3",
+     "alt": [
+      "To close out, all actions are logged in the sheet now.",
+      "Wrapping up, all actions are logged in the sheet now."
+     ]
+    },
+    {
+     "en": "[[Great work]] everyone, we made good progress today.",
+     "zh": "大家做得很好，今天咱们进展很顺利",
+     "more": true,
+     "a": "audio/f-019bcc7cb1.mp3",
+     "alt": [
+      "Good job everyone, we made good progress today.",
+      "Nice work everyone, we made good progress today."
      ]
     }
    ],
@@ -2732,7 +5239,7 @@
   },
   {
    "title": "复盘会：没做完 + 人力不够",
-   "scene": "retro",
+   "scene": "capacity",
    "lines": [
     {
      "s": "Manager",
@@ -3091,12 +5598,12 @@
    "date": "2026-12-09",
    "title": "v2.0 内容扩充 + 关键短语高亮",
    "items": [
-    "场景从 9 个扩到 17 个，新增会前寒暄、线上会议状况、提问与追问、提建议、截止时间与资源、推动决定、认可与感谢",
+    "场景从 9 个扩到 21 个，新增会前寒暄、线上会议状况、提问与追问、提建议、截止时间与资源、推动决定、认可与感谢",
     "表达从 54 句扩到 171 句，每句的关键短语用颜色标出",
     "从 13 支 YouTube 会议英语视频的字幕（约 4.6 万词）中筛出母语者高频说法，标注“视频高频”",
     "完整对话从 4 段扩到 17 段，口头禅从 20 条扩到 40 条，全部 Seed Speech 录音",
     "播放支持 0.75 倍慢速跟读",
-    "新增 17 条场景跟读音轨（每句后留白跟读）和 17 条对话整段音轨"
+    "新增 21 条场景跟读音轨（每句后留白跟读）和 17 条对话整段音轨"
    ]
   }
  ],
