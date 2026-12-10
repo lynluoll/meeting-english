@@ -5625,5 +5625,56 @@
    "c": "Practice Makes Fluent",
    "len": "38:47"
   }
+ ],
+ "groups": [
+  {
+   "id": "general",
+   "name": "所有会议通用",
+   "desc": "开场、寒暄、线上状况、提问、插话、收尾，任何会议都用得上。",
+   "scenes": [
+    "open",
+    "smalltalk",
+    "online",
+    "ask",
+    "clarify",
+    "jump",
+    "park",
+    "close"
+   ]
+  },
+  {
+   "id": "weekly",
+   "name": "周会 / 进度同步",
+   "desc": "例会、站会、项目周会：报进度、讲数据、提风险、谈人力和截止时间。",
+   "scenes": [
+    "update",
+    "progress",
+    "data",
+    "risk",
+    "deadline",
+    "capacity"
+   ]
+  },
+  {
+   "id": "discuss",
+   "name": "讨论 / 决策会",
+   "desc": "方案讨论、评审会：提建议、提不同意见、推动拍板。",
+   "scenes": [
+    "suggest",
+    "disagree",
+    "decide"
+   ]
+  },
+  {
+   "id": "retro",
+   "name": "复盘会",
+   "desc": "项目或冲刺复盘：主持流程、归因、经验改进、认可同事。",
+   "scenes": [
+    "retro_run",
+    "rootcause",
+    "improve",
+    "credit"
+   ]
+  }
  ]
 }
